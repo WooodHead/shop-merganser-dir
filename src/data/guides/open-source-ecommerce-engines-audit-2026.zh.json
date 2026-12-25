@@ -1,0 +1,364 @@
+{
+  "slug": "open-source-ecommerce-engines-audit-2026",
+  "title": "2026 年开源电商引擎核查报告：12 个明确 SPDX 仓库、许可条款与维护风险",
+  "subtitle": "完整核查 12 个合计 196,963 颗 GitHub 星标的开源电商仓库，对比 SPDX 许可条件、相对 2026-12-25 的最近更新间隔、技术栈与商业托管方案。",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "仅供参考的软件定价资料，不构成 PCI-DSS 合规认证、销售税关联法律意见或收单商户审核批准。开源许可说明仅概括公开的 SPDX 条款供信息参考，不构成法律意见。刷卡费率、许可义务与正式合同条款请直接向供应商及具备资质的法律顾问确认。",
+  "sections": [
+    {
+      "heading": "核查范围：168 款电商软件中的 12 个明确 SPDX 开源仓库",
+      "paragraphs": [
+        "截至 2026-12-25，ShopMerganser 共收录 168 款电商平台，覆盖五个分类：店面系统（38 款）、订阅与加购（37 款）、无头电商（34 款）、退货与售后（32 款）以及 B2B 批发（27 款）。按收费方式划分，公开商业报价 28 款，免费增值 10 款，定制询价 118 款，其余 12 款是具备明确 SPDX 许可标识的 GitHub 开源仓库，全部归入无头电商分类，与 Medusa Cloud、Swell、Crystallize 等托管产品同列。这 12 个开源仓库在 2026-12-25 核实的总星标数合计为 196,963。",
+        "本文完整列出并核对全部 12 个仓库，无一遗漏：woocommerce/woocommerce、magento/magento2、spree/spree、solidusio/solidus、bagisto/bagisto、Sylius/Sylius、evershopcommerce/evershop、mercurjs/mercur、shopware/shopware、cezerin/cezerin、reactioncommerce/reaction 与 macrozheng/mall。唯有在 GitHub 上标有清晰 SPDX 许可标签的仓库才纳入这 12 个项目池。下表中每个仓库名、SPDX 许可证名称、星标数及最近推送日期，均与 2026-12-25 的核验记录完全一致。",
+        "选择开源方案可以省去每月固定软件许可月租（0 美元），但不代表没有风险或零成本。许可证类型决定了二次修改、分发或对外提供托管服务时是否需要公开源代码；最近推送时间则能帮助工程团队避开已停更或已宣布终止的项目。本次核查中最需要警惕的两个项目是 reactioncommerce/reaction（仓库明确说明项目已停止维护，最后推送于 2026-03-01）以及 cezerin/cezerin（最后推送于 2024-06-12，距核查日已隔 926 天）。借助下列对比表，团队可以先把仍在活跃更新且许可宽松的项目与高约束或停更项目区分开来。"
+      ],
+      "bullets": [
+        "核实仓库数量与星标总和：12 个明确 SPDX 标识的 GitHub 仓库，合计 196,963 颗星标（核验日期 2026-12-25）。",
+        "目录占比：12 个开源条目占 168 款总目录的 7.14%，占 50 款公开价格加开源条目（28 商业 + 10 免费增值 + 12 开源）的 24.0%。",
+        "明确终止提醒：reactioncommerce/reaction（12,389 星标，GPL-3.0，推送日期 2026-03-01）已明确注明项目停止维护，不应作为新项目选型。",
+        "长期停更提醒：cezerin/cezerin（2,016 星标，MIT，推送日期 2024-06-12）距 2026-12-25 已满 926 天没有更新记录。",
+        "非法律意见声明：所有许可条款解释仅按公开 SPDX 文本做事实概括，供早期筛查使用，正式商用请咨询专业律师。"
+      ],
+      "table": {
+        "headers": [
+          "仓库名",
+          "展示名称",
+          "SPDX 许可证",
+          "GitHub 星标",
+          "占 196,963 比例",
+          "最近推送日期",
+          "距核查日天数",
+          "核查状态"
+        ],
+        "rows": [
+          ["macrozheng/mall", "macrozheng/mall", "Apache-2.0", "85,130", "43.22%", "2026-09-15", "101", "更新间隔较长（3 个月+）"],
+          ["bagisto/bagisto", "Bagisto", "MIT", "28,632", "14.54%", "2026-12-24", "1", "活跃（8 天内）"],
+          ["spree/spree", "Spree Commerce", "BSD-3-Clause", "15,903", "8.07%", "2026-12-24", "1", "活跃（8 天内）"],
+          ["reactioncommerce/reaction", "Reaction Commerce", "GPL-3.0", "12,389", "6.29%", "2026-03-01", "299", "项目已停止维护"],
+          ["magento/magento2", "Magento Open Source", "OSL-3.0", "12,250", "6.22%", "2026-12-17", "8", "活跃（8 天内）"],
+          ["woocommerce/woocommerce", "WooCommerce OSS", "GPL-2.0", "10,643", "5.40%", "2026-12-25", "0", "活跃（当日推送）"],
+          ["evershopcommerce/evershop", "EverShop", "GPL-3.0", "10,601", "5.38%", "2026-12-01", "24", "活跃（30 天内）"],
+          ["Sylius/Sylius", "Sylius", "MIT", "8,587", "4.36%", "2026-12-25", "0", "活跃（当日推送）"],
+          ["solidusio/solidus", "Solidus", "BSD-3-Clause", "5,352", "2.72%", "2026-12-23", "2", "活跃（8 天内）"],
+          ["shopware/shopware", "Shopware Community", "MIT", "3,493", "1.77%", "2026-12-25", "0", "活跃（当日推送）"],
+          ["cezerin/cezerin", "Cezerin", "MIT", "2,016", "1.02%", "2024-06-12", "926", "长期停更（超过 2.5 年）"],
+          ["mercurjs/mercur", "Mercur", "MIT", "1,967", "1.00%", "2026-12-23", "2", "活跃（8 天内）"]
+        ]
+      }
+    },
+    {
+      "heading": "星标集中度分析：为什么 196,963 总星标需要拆开来看",
+      "paragraphs": [
+        "看到 196,963 颗总星标时，非技术背景的决策者容易把它直接等同于欧美线上店铺的市场占有率。实际上这 12 个仓库的星标高度集中在极少数项目手里：单是 macrozheng/mall（85,130 星标，Apache-2.0，Spring Boot 与 MyBatis 套件）就占去了全部星标的 43.22%。如果加上排名第二的 bagisto/bagisto（28,632 星标，14.54%），前两大项目合计 113,762 星标，占到总数的 57.76%。前五大项目（再加上 spree/spree、reactioncommerce/reaction 与 magento/magento2）则合计 154,304 星标，占 78.34%。",
+        "如此强烈的偏斜让均值和中位数拉开了很大差距。12 个仓库的算术平均星标是 16,413.6，但其中 10 个项目都在均值以下。真正的中位数是 10,622.0，即 evershopcommerce/evershop（10,601）和 woocommerce/woocommerce（10,643）的平均值。WooCommerce OSS 的例子尤其说明问题：尽管它在 WordPress 建站商家中知名度很高，但 GitHub 仓库只有 10,643 颗星标（占 5.40%），大约只有 macrozheng/mall 的八分之一。原因在于大量 WordPress 店铺直接通过插件市场安装打包版本，很少专门去 GitHub 点星标。",
+        "剔除特殊状态项目后，参考基数会更加务实。若剔除已明确终止维护的 reactioncommerce/reaction（12,389 星标），剩余 11 个仓库合计 184,574 星标。再剔除已停更 926 天的 cezerin/cezerin（2,016 星标），剩余 10 个项目合计 182,558 星标。若进一步单独剔除极端高星标的 macrozheng/mall，其余 11 个仓库合计 111,833 星标，更适合用于横向比较面向全球独立站、B2B 和接口分离式建站的常见开源框架。",
+        "做选型汇报时，建议把这几个统计分组同时放进决策文档。只报 196,963 容易高估小众框架的社区规模，也容易忽略已停更仓库占掉的那 14,405 颗历史星标（reactioncommerce/reaction 的 12,389 加上 cezerin/cezerin 的 2,016）。反过来看，只盯星标排名还会低估 woocommerce/woocommerce、shopware/shopware 与 solidusio/solidus 等持续活跃更新的成熟项目；对比实际代码维护情况时，最近推送间隔与版本发布规律远比累计星标更有参考价值。"
+      ],
+      "bullets": [
+        "星标加法核验：85,130 + 28,632 + 15,903 + 12,389 + 12,250 + 10,643 + 10,601 + 8,587 + 5,352 + 3,493 + 2,016 + 1,967 = 196,963。",
+        "单一仓库拉高幅度：macrozheng/mall 独自占 43.22%，约为 woocommerce/woocommerce 的近 8.0 倍、mercurjs/mercur 的 43.3 倍。",
+        "表一各行百分比均四舍五入至两位小数，12 项相加为 99.99%，误差仅来自小数舍入。",
+        "GitHub 星标只反映开发者收藏与学习热度，不代表真实成交额、在线商店数量、插件营收或线上稳定性。"
+      ],
+      "table": {
+        "headers": [
+          "统计分组",
+          "包含仓库说明",
+          "仓库数",
+          "星标合计",
+          "占 196,963 比例",
+          "解读提示"
+        ],
+        "rows": [
+          ["全部明确 SPDX 仓库", "全部 12 个仓库", "12", "196,963", "100.00%", "2026-12-25 核实总数"],
+          ["排名第 1 仓库", "macrozheng/mall", "1", "85,130", "43.22%", "Apache-2.0 的 Spring Boot 高星项目"],
+          ["前 2 大仓库", "mall + bagisto", "2", "113,762", "57.76%", "超过半数星标集中在两个仓库"],
+          ["前 5 大仓库", "mall、bagisto、spree、reaction、magento2", "5", "154,304", "78.34%", "其中包含已停止维护的 reaction"],
+          ["剔除 macrozheng/mall", "其余 11 个仓库", "11", "111,833", "56.78%", "剔除极值后便于横向比较常见框架"],
+          ["剔除已终止项目", "剔除 reactioncommerce/reaction", "11", "184,574", "93.71%", "扣除 12,389 颗历史星标"],
+          ["剔除已终止及长期停更", "剔除 reaction 与 cezerin", "10", "182,558", "92.69%", "2026 年 9 至 12 月仍有推送记录"],
+          ["30 天内活跃（<=30 天）", "8 个近期活跃仓库 + evershop（24 天）", "9", "97,428", "49.47%", "占仓库总数 75%，但星标不到一半"],
+          ["8 天内活跃（<=8 天）", "woo、magento2、spree、solidus、bagisto、sylius、mercur、shopware", "8", "86,827", "44.08%", "2026-12-25 当时更新最密集的一组"],
+          ["算术均值 / 中位数", "12 项平均数与第 6、7 项中点", "12", "16,413.6 / 10,622.0", "不适用", "受极端值影响，均值比中位数高 54.5%"]
+        ]
+      }
+    },
+    {
+      "heading": "SPDX 许可证分布：宽松许可与著佐权许可占比",
+      "paragraphs": [
+        "这 12 个仓库一共涉及 6 种 SPDX 许可证，可分为宽松许可（Apache-2.0、MIT、BSD-3-Clause）与著佐权许可（GPL-2.0、GPL-3.0、OSL-3.0）两大阵营。按仓库数量统计，宽松许可占 8 个、著佐权许可占 4 个（66.7% 对比 33.3%）。若按总计 196,963 颗星标统计，宽松许可占 151,080 颗星标（76.70%），著佐权许可占 45,883 颗星标（23.30%）。",
+        "剔除 macrozheng/mall（85,130 星标，Apache-2.0）后，分布比例会明显改变。在其余 11 个仓库、合计 111,833 颗星标中，宽松许可降至 65,950 颗（58.97%）：MIT 居首位，共 5 个仓库、44,695 颗星标（占剔除后总量的 39.97%）；其次是 BSD-3-Clause，共 2 个仓库、21,255 颗星标（19.01%）。著佐权许可升至 45,883 颗（41.03%）：GPL-3.0 占 22,990 颗（20.56%，分布在 evershopcommerce/evershop 与已停止维护的 reactioncommerce/reaction），OSL-3.0 占 12,250 颗（10.95%，magento/magento2），GPL-2.0 占 10,643 颗（9.52%，woocommerce/woocommerce）。",
+        "这种比例差异体现了现代建站服务商与开发者团队的常见取舍。外包机构和商业软件公司往往偏向 MIT 或 BSD-3-Clause（例如 bagisto/bagisto、Sylius/Sylius、shopware/shopware、mercurjs/mercur、spree/spree、solidusio/solidus），因为基于它们开发私有扩展或贴牌商城时，面临的源代码公开义务相对较少。而历史悠久的大型社区如 woocommerce/woocommerce（GPL-2.0，随 WordPress 主程序）和 magento/magento2（OSL-3.0），则依赖著佐权条款保障对外分发或修改部署的核心代码继续保持开放。"
+      ],
+      "bullets": [
+        "宽松许可组（8 个仓库，151,080 星标，76.70%）：Apache-2.0（1 个，85,130）、MIT（5 个，44,695）、BSD-3-Clause（2 个，21,255）。",
+        "著佐权许可组（4 个仓库，45,883 星标，23.30%）：GPL-3.0（2 个，22,990）、OSL-3.0（1 个，12,250）、GPL-2.0（1 个，10,643）。",
+        "按项目个数计算，MIT 是最常见的许可证（12 个中占 5 个），其中 4 个在 2026-12-25 前两天内仍有更新推送。",
+        "BSD-3-Clause 全部集中在两个 Ruby 电商引擎上：spree/spree（15,903 星标）与 solidusio/solidus（5,352 星标）。"
+      ],
+      "table": {
+        "headers": [
+          "SPDX 许可证",
+          "许可类别",
+          "仓库数",
+          "星标合计",
+          "占 196,963 比例",
+          "剔除 mall 后占比 (111,833)",
+          "对应已核实仓库"
+        ],
+        "rows": [
+          ["Apache-2.0", "宽松许可", "1", "85,130", "43.22%", "不适用（已剔除）", "macrozheng/mall"],
+          ["MIT", "宽松许可", "5", "44,695", "22.69%", "39.97%", "bagisto/bagisto、Sylius/Sylius、shopware/shopware、cezerin/cezerin、mercurjs/mercur"],
+          ["GPL-3.0", "强著佐权", "2", "22,990", "11.67%", "20.56%", "reactioncommerce/reaction（已终止）、evershopcommerce/evershop"],
+          ["BSD-3-Clause", "宽松许可", "2", "21,255", "10.79%", "19.01%", "spree/spree、solidusio/solidus"],
+          ["OSL-3.0", "网络范围著佐权", "1", "12,250", "6.22%", "10.95%", "magento/magento2"],
+          ["GPL-2.0", "强著佐权", "1", "10,643", "5.40%", "9.52%", "woocommerce/woocommerce"]
+        ]
+      }
+    },
+    {
+      "heading": "SPDX 许可义务事实摘要（仅作信息参考，不构成法律意见）",
+      "paragraphs": [
+        "上表中的每一种 SPDX 名称都对应一份正式的开源法律文本，既给予使用权限，也规定相应条件。下表仅以事实方式概括这 6 种许可证中公开且常见的条款，帮助技术选型人员和财务团队识别法务审查时要问的关键问题。本节内容绝对不构成法律意见、版权清查结论，也不针对任何具体店铺部署、SaaS 包装产品或私有插件架构给出合法性判断。",
+        "宽松许可（MIT、BSD-3-Clause、Apache-2.0）与著佐权许可（GPL-2.0、GPL-3.0、OSL-3.0）在商业使用中最主要的区别，在于是否触发修改后源代码的公开义务。在 MIT、BSD-3-Clause 与 Apache-2.0 下，使用者通常可以修改代码并放入私有商业产品或服务中，前提是保留原有的版权声明、许可全文，以及（对 Apache-2.0 而言）保留 NOTICE 文件并标明改过哪些文件。Apache-2.0 另外包含明确的专利授权条款及针对专利诉讼的终止规则；BSD-3-Clause 则额外写明了禁止未经允许借贡献者姓名做宣传的条款。",
+        "著佐权许可则在特定行为下要求以同样许可回馈源代码。在 GPL-2.0 与 GPL-3.0 下，对外分发受覆盖软件或衍生作品时，通常需要以相同 GPL 条款提供对应源代码；GPL-3.0 较 GPL-2.0 增加了明确的专利授权条款与反硬件限制条款。而对于托管型网站与电商 SaaS 运营方来说，magento/magento2 采用的 OSL-3.0 需要格外注意：它在条文中明确把「通过计算机网络向外部用户提供修改后软件的托管使用」纳入了触发提供修改源码的条件。由于自建单店、主题修改与第三方插件对核心代码的影响各不相同，凡是打算做商业 SaaS 封装或转售改造版本的团队，务必先请具备资质的知识产权律师审核。"
+      ],
+      "bullets": [
+        "自营单店与对外 SaaS 差别很大：自己开一家网上商店与把代码打包卖给付费客户使用，触发的许可义务截然不同。",
+        "宽松许可同样需要保留声明：随意删掉 MIT、BSD-3-Clause 或 Apache-2.0 文件头部的版权信息，仍然违反公开许可条件。",
+        "ShopMerganser 仅核验核心仓库的 SPDX 标识，不包含各个第三方插件、主题或依赖包；安装插件前请逐一核对其自身许可。",
+        "任何打算基于 GPL-2.0、GPL-3.0 或 OSL-3.0 开发闭源商业产品的企业，请直接核对 SPDX 官方原文并咨询专业法律顾问。",
+        "真实工程中常混用核心仓库、自研私有结账接口、第三方支付插件与前端模板；建议在项目初期就维护一份标明各组件 SPDX 标识的依赖清单，减少上线审查与客户尽调时的返工。"
+      ],
+      "table": {
+        "headers": [
+          "SPDX 标识",
+          "是否允许商用",
+          "声明与署名要求",
+          "源码公开触发条件（事实概括）",
+          "明确专利授权条款",
+          "其他关键条款"
+        ],
+        "rows": [
+          ["MIT", "是（需保留声明）", "需保留版权与许可全文", "私有分支或修改一般不强制公开源码", "无明确专利授权条文", "按现状提供、无担保；文本简短"],
+          ["BSD-3-Clause", "是（需保留声明）", "需保留版权与免责声明", "私有分支或修改一般不强制公开源码", "无明确专利授权条文", "禁止未经许可借贡献者名义宣传"],
+          ["Apache-2.0", "是（需保留声明）", "需保留许可、NOTICE 与修改说明", "私有分支或修改一般不强制公开源码；需记录文件改动", "有（明确授权及诉讼终止）", "不授予商标使用权"],
+          ["GPL-2.0", "是（需遵守著佐权）", "需保留版权与许可全文", "对外分发受覆盖程序或衍生作品时触发源码公开", "无明确专利授权条文", "WordPress 常见许可；条文未单独写纯网络使用触发"],
+          ["GPL-3.0", "是（需遵守著佐权）", "需保留版权与许可全文", "对外传达受覆盖或修改作品时触发源码公开", "有（明确专利许可授权）", "含反硬件限制条款与更新后的终止规则"],
+          ["OSL-3.0", "是（需遵守著佐权）", "需保留署名与许可声明", "通过网络向外部用户部署修改版本时触发源码提供义务", "有（明确专利授权与互惠）", "明确覆盖托管及网络服务场景（请咨询律师）"]
+        ]
+      }
+    },
+    {
+      "heading": "维护活跃度与停更风险：相对 2026-12-25 的推送间隔",
+      "paragraphs": [
+        "哪怕软件授权费为 0 美元，一旦上游维护者停止修复安全漏洞、更新支付接口开发包或跟进运行环境版本，免费代码很快就会变成沉重的技术包袱。按各仓库已核实的最近推送日期（pushedAt）与核查日 2026-12-25 相隔的天数计算，12 个项目清晰分成五个活跃层级。",
+        "第一层级包含 8 个在 0 至 8 天内有推送记录的仓库，合计 86,827 颗星标（占 44.08%）：woocommerce/woocommerce、Sylius/Sylius 与 shopware/shopware 都在 2026-12-25 当天更新（0 天）；bagisto/bagisto 与 spree/spree 于 2026-12-24 更新（1 天）；solidusio/solidus 与 mercurjs/mercur 于 2026-12-23 更新（2 天）；magento/magento2 于 2026-12-17 更新（8 天）。第二层级仅有 evershopcommerce/evershop（2026-12-01 推送，隔 24 天，10,601 星标）。这两层合计 9 个 30 天内活跃项目，占仓库数量的 75.0%，星标占 49.47%。",
+        "另外 3 个项目在立项审查时需要特别标记。第三层级是 macrozheng/mall（2026-09-15 推送，隔 101 天，85,130 星标），虽未废弃，但最近更新频率明显低于每日推进的主流框架。第四层级是 reactioncommerce/reaction（2026-03-01 推送，隔 299 天，12,389 星标），仓库已明确说明项目停止维护；现有老商家应优先制定迁移计划而不是继续加功能，新项目则应直接剔除。第五层级是 cezerin/cezerin（2024-06-12 推送，隔 926 天，2,016 星标），已经超过两年半没有更新，采用方必须自行承担所有 Node.js 和 React 依赖升级与漏洞修补。"
+      ],
+      "bullets": [
+        "当日有推送更新（0 天间隔，2026-12-25）：woocommerce/woocommerce、Sylius/Sylius 与 shopware/shopware。",
+        "高频更新（1 至 8 天间隔）：bagisto/bagisto、spree/spree、solidusio/solidus、mercurjs/mercur 与 magento/magento2。",
+        "终止维护警示：reactioncommerce/reaction 明确注明项目终止，切勿被 12,389 颗历史星标或 2026-03-01 的最后一次推送误导。",
+        "长期失修警示：cezerin/cezerin 自 2024-06-12 起已沉默 926 天，安全修补与版本兼容工作全部要靠团队内部消化。"
+      ],
+      "table": {
+        "headers": [
+          "活跃层级",
+          "距 2026-12-25 间隔",
+          "仓库数",
+          "星标合计",
+          "占 196,963 比例",
+          "包含仓库与推送日期",
+          "维护风险评估"
+        ],
+        "rows": [
+          ["第一层级：高频活跃", "0 至 8 天", "8", "86,827", "44.08%", "woocommerce (12-25)、Sylius (12-25)、shopware (12-25)、bagisto (12-24)、spree (12-24)、solidus (12-23)、mercur (12-23)、magento2 (12-17)", "上游更新密集；上线前仍需单独检查稳定发行分支"],
+          ["第二层级：月度活跃", "9 至 30 天", "1", "10,601", "5.38%", "evershopcommerce/evershop (2026-12-01, 24 天)", "处于 30 天更新窗口内；关注小版本发布频率"],
+          ["第三层级：季度间隔", "31 至 180 天", "1", "85,130", "43.22%", "macrozheng/mall (2026-09-15, 101 天)", "星标最高但近期推送较慢；建议查看问题与合并积压"],
+          ["第四层级：已停止维护", "299 天", "1", "12,389", "6.29%", "reactioncommerce/reaction (2026-03-01, 299 天)", "项目已明确终止；新项目避开，旧站点规划迁移"],
+          ["第五层级：长期停更", "926 天", "1", "2,016", "1.02%", "cezerin/cezerin (2024-06-12, 926 天)", "超过 2.5 年无更新；使用方需自行维护全部代码与依赖"]
+        ]
+      }
+    },
+    {
+      "heading": "核心技术栈分布与团队招聘匹配度",
+      "paragraphs": [
+        "编程语言和生态体系对招聘难度、日常运维与插件复用的影响，远比 GitHub 星标数直接得多。按 ShopMerganser 目录记录的已核实技术栈划分，12 个项目可分为四个语言阵营：PHP 相关体系（5 个项目）、JavaScript / TypeScript / 市场栈（4 个项目）、Ruby（2 个项目）与 Java（1 个项目）。",
+        "PHP 阵营在本期核查中活跃度最整齐。woocommerce/woocommerce（WordPress）、magento/magento2（Magento 2 核心）、bagisto/bagisto（Laravel）、Sylius/Sylius（PHP、Symfony 与 API Platform）以及 shopware/shopware（Symfony 与 Vue）全部在 0 至 8 天内有更新推送。而且其中三款（Bagisto、Sylius、Shopware Community）采用宽松的 MIT 许可，适合希望避开 GPL-2.0 或 OSL-3.0 限制的 Symfony 与 Laravel 团队。",
+        "相比之下，JavaScript/Node.js 阵营的新旧状态分化剧烈。仅 evershopcommerce/evershop（TypeScript 与 GraphQL，GPL-3.0，隔 24 天）和 mercurjs/mercur（MIT 开源多商户市场套件，含商家后台、店面与总控台，隔 2 天）处于 30 天活跃窗口内；其余两款老牌项目 reactioncommerce/reaction（Node.js、React 与 GraphQL，已明确停止维护）与 cezerin/cezerin（React 与 Node.js，停更 926 天）都存在显著生命周期风险。Ruby 团队拥有两款活跃的 BSD-3-Clause 框架（spree/spree 与 solidusio/solidus）；Java 团队则对应 macrozheng/mall（Spring Boot 与 MyBatis，Apache-2.0）。",
+        "真实用人成本同样常常重于星标数。外部市场上 PHP、Laravel 与 WordPress 承包团队选择最多，因此维护 woocommerce/woocommerce、bagisto/bagisto、Sylius/Sylius 与 shopware/shopware 相对容易找到替补人手；Ruby 电商开发人员数量集中在较窄圈层，更适合原本就具备 Ruby 经验并能长期保留内部团队的公司选用 spree/spree 或 solidusio/solidus；而 Java 团队评估 macrozheng/mall 时，则应在出海部署前仔细检查文档语言、本地化能力以及海外支付适配情况。最稳妥的原则是：选择未来三年团队最容易招到并留住维护者的技术栈，而不是某次原型验证时顺手选中的语言。"
+      ],
+      "bullets": [
+        "PHP / Symfony / Laravel / WordPress（5 个均在 8 天内活跃）：woocommerce/woocommerce、magento/magento2、bagisto/bagisto、Sylius/Sylius、shopware/shopware。",
+        "Ruby（2 个均在 2 天内活跃，均为 BSD-3-Clause）：spree/spree（15,903 星标，REST API 与 Next.js 店面）与 solidusio/solidus（5,352 星标，定制结账与大商品量目录）。",
+        "JavaScript / TypeScript / 多商户栈（2 活跃、2 失活）：evershopcommerce/evershop 与 mercurjs/mercur 活跃；reactioncommerce/reaction 已终止，cezerin/cezerin 已停更。",
+        "Java（1 套完整套件）：macrozheng/mall（85,130 星标，Spring Boot 与 MyBatis，Apache-2.0）。"
+      ],
+      "table": {
+        "headers": [
+          "仓库名",
+          "已核实技术栈",
+          "主要适用定位",
+          "SPDX 许可证",
+          "星标",
+          "活跃状态"
+        ],
+        "rows": [
+          ["woocommerce/woocommerce", "WordPress (PHP)", "基于 WordPress 的实物与数字商品店", "GPL-2.0", "10,643", "0 天 (2026-12-25)"],
+          ["magento/magento2", "Magento 2 核心 (PHP)", "自建型中大型定制电商核心", "OSL-3.0", "12,250", "8 天 (2026-12-17)"],
+          ["bagisto/bagisto", "Laravel (PHP)", "电商及多商户市场，支持大 SKU", "MIT", "28,632", "1 天 (2026-12-24)"],
+          ["Sylius/Sylius", "PHP、Symfony、API Platform", "接口分离型开源电商框架", "MIT", "8,587", "0 天 (2026-12-25)"],
+          ["shopware/shopware", "Symfony 与 Vue", "扩展生态活跃的开源电商引擎", "MIT", "3,493", "0 天 (2026-12-25)"],
+          ["spree/spree", "Ruby、REST API、Next.js", "DTC、B2B 与多商户市场框架", "BSD-3-Clause", "15,903", "1 天 (2026-12-24)"],
+          ["solidusio/solidus", "Ruby", "定制结账与高单量商品目录", "BSD-3-Clause", "5,352", "2 天 (2026-12-23)"],
+          ["evershopcommerce/evershop", "TypeScript 与 GraphQL", "模块化扩展型 TypeScript 电商", "GPL-3.0", "10,601", "24 天 (2026-12-01)"],
+          ["mercurjs/mercur", "开源多商户市场套件", "含商家端、店面与管理后台", "MIT", "1,967", "2 天 (2026-12-23)"],
+          ["macrozheng/mall", "Spring Boot 与 MyBatis", "前台商城与管理后台套件", "Apache-2.0", "85,130", "101 天 (2026-09-15)"],
+          ["reactioncommerce/reaction", "Node.js、React、GraphQL", "旧一代接口分离商城（已终止）", "GPL-3.0", "12,389", "299 天（已终止）"],
+          ["cezerin/cezerin", "React 与 Node.js", "旧一代 API 与店面商城引擎", "MIT", "2,016", "926 天（停更）"]
+        ]
+      }
+    },
+    {
+      "heading": "零软件授权费的开源引擎对比已核实商业托管价格",
+      "paragraphs": [
+        "在零授权费的开源引擎和商用托管平台之间做取舍时，应当只对比双方公开的真实软件租金，不要凭空编造缺乏依据的服务器或外包工时数字。下表把 12 个开源仓库的 $0/月 软件授权成本，与 ShopMerganser 在 2026-12-25 核实的店面、无头电商和 B2B 批发商业公开报价放在一起。云主机、运维人力、PCI-DSS 安全评估与刷卡手续费因公司规模差异极大，需结合自身情况单独编制。",
+        "实际观察后会发现，托管型无头电商的入门价并不像很多买家想的那么遥不可及。Medusa Cloud 公开标价 Develop 每月 29 美元起（年计 348 美元）、Launch 每月 99 美元起（年计 1,188 美元）、Scale 每月 299 美元起（年计 3,588 美元），企业版另行询价。Swell Starter 年付每月 29 美元，覆盖年销售额 5 万美元以内（更高档按 25 万、100 万和 500 万美元分阶）。高端定位的 Crystallize Atom 则从每月 949 美元（年计 11,388 美元）起，外加按单计费（依档位每多一单 2.50 美元降至 0.10 美元）。主流建站平台方面，Shopify Basic 年付每月 29 美元（月付 39 美元）加 2.9% + 0.30 美元线上刷卡费，往上依次为 Grow 89 美元、Advanced 359 美元、Plus 每月 2,300 美元起；BigCommerce Standard 公开首年年付半价活动价 19.50 美元，常规价 39 美元。",
+        "放到 B2B 批发场景里，自建 WooCommerce OSS 还可以搭配 B2BKing 等商业插件：Startup 每年 199 美元（折合每月约 16.58 美元，标价 299.50 美元）、Business 每年 299 美元、Developer 每年 449 美元。对比独立的 B2B SaaS 插件如 SparkLayer（Starter/Pulse 每月 49 美元、Growth 149 美元、Pro 299 美元，另加每名销售代表每月 39 美元）或专做批发的门户系统 Zoey（基础版每月 600 美元，扩展版每月 1,400 美元），就能直观看到什么时候适合用开源 core 省租金、什么时候适合直接买托管省运维。通常只有当高成交额让平台抽成变得沉重、定制规则突破 SaaS 限制、且团队自带运维能力时，开源自建才真正省钱。"
+      ],
+      "bullets": [
+        "不虚构总拥有成本：本表只列出供应商公开可查的软件费率；自建团队请自行补充云资源、CDN、监控、支付网关及工程师日常维护预算。",
+        "合规与税务边界：自建开源意味着安全补丁、刷卡令牌化接入以及销售税计算接口都要由商家自己把关，软件开源本身不构成任何 PCI 合规认证。",
+        "低门槛商用无头选项：Medusa Cloud Develop（$29/月）与 Swell Starter（$29/月，限年销 5 万美元内）免去初期服务器搭建。",
+        "开源核心加付费插件示范：WooCommerce OSS（$0、GPL-2.0）配 B2BKing（年付 $199 至 $449），是低预算启动批发业务常见组合。"
+      ],
+      "table": {
+        "headers": [
+          "平台 / 参考基准",
+          "分类与模式",
+          "公开基础月费",
+          "折合全年基础费",
+          "高阶档位 / 变动说明",
+          "对比参考重点"
+        ],
+        "rows": [
+          ["12 个明确 SPDX 开源引擎", "headless-commerce / 开源", "$0.00", "$0.00", "服务器、补丁与支付费用另计", "零软件许可租金；需核查许可与维护周期"],
+          ["B2BKing（WooCommerce 插件）", "b2b-wholesale / 商业", "$16.58（折算）", "$199.00/年", "原标价 $299.50；Business $299/年；Developer $449/年", "叠加在 GPL-2.0 WooCommerce 上的低价 B2B 方案"],
+          ["BigCommerce Standard", "storefronts / 商业", "$19.50 首年（常规 $39）", "首年 $234 / 常规 $468", "按年销档位扩容（Core/Growth/Scale）", "首年年付 5 折活动；0% 平台交易费"],
+          ["Shopify Basic", "storefronts / 商业", "$29.00 年付（月付 $39）", "$348 基础 + 刷卡费", "加 2.9%+$0.30；Grow $89；Adv $359；Plus $2,300+", "Plus 年底租 $27,600+，可与自建开源对比"],
+          ["Medusa Cloud", "headless-commerce / 商业", "$29.00（Develop）", "$348.00", "Launch $99/月；Scale $299/月；企业版询价", "无头架构的托管云入门路径"],
+          ["Swell Starter", "headless-commerce / 商业", "$29.00 年付", "$348.00", "限年销 $50K 内；上档为 $250K/$1M/$5M", "替代自建 Ruby/PHP 的托管接口方案"],
+          ["SparkLayer", "b2b-wholesale / 商业", "$49.00（Starter/Pulse）", "$588.00", "Growth $149；Pro $299；销售席位 $39/人/月", "B2B 插件订阅对比自建规则成本"],
+          ["Zoey B2B Base", "b2b-wholesale / 商业", "$600.00", "$7,200.00", "扩展版标价每月 $1,400（年计 $16,800）", "独立托管 B2B 批发门户参考"],
+          ["Crystallize Atom", "headless-commerce / 商业", "$949.00", "$11,388.00", "另按单加收 $2.50 降至 $0.10/超额订单", "高端内容加接口电商商业基准"]
+        ]
+      }
+    },
+    {
+      "heading": "商业尽职调查清单与部署前核查表",
+      "paragraphs": [
+        "正式围绕这 12 个开源仓库启动研发排期之前，建议按四个维度做一次书面评估：上游停更风险、许可证合规范围、第三方插件许可独立性，以及现有工程师团队的技术栈匹配程度。下表逐一列出每个项目的重点审查项，不掺杂未经核实的预算估算。",
+        "准备从已终止项目（如 reactioncommerce/reaction）或长期停更项目（如 cezerin/cezerin）迁出的商家，通常会遇到三块主要工作：历史商品与订单导出、会员账号与密码格式兼容，以及支付网关的银行卡令牌迁移。由于绑定的复购扣款令牌往往不能在没有收单机构批准的情况下跨渠道直接搬运，提前安排迁移验证能保护持续营收，防止结账中断。类似地，准备从 Shopify Basic（年付每月 29 美元加 2.9% + 0.30 美元）或 BigCommerce Standard（首年活动价 19.50 美元、常规价 39 美元）切到自建开源系统的商家，除了对比软件月费差价，还应盘点值班监控、数据库备份、证书续期、反欺诈检查以及每季度依赖包升级的持续工作量。",
+        "如果某商业托管服务商或插件厂商想更新公开报价，可通过 ShopMerganser 的精选展示服务申请核验（一次性 29 美元，48 小时审核，提供核验徽章与 dofollow 链接）。需要横向筛选全部 168 款产品与 12 个开源仓库的架构师或采购人员，可查看 ShopMerganser Pro Excel 工作簿（一次性 12 美元）中的 OpenSource 与 Catalog 工作表。"
+      ],
+      "bullets": [
+        "先确认项目生死：新项目直接排除明确终止维护的 reactioncommerce/reaction；若仍评估 cezerin/cezerin（自 2024-06-12 起停更 926 天），必须接受团队自担全部安全维护。",
+        "核查实际部署版本标签下的 LICENSE 与 NOTICE 文件，并用扫描工具检查 npm、Composer、Bundler 或 Maven 的全部间接依赖许可。",
+        "若计划对外提供托管 SaaS 或打包转售，把 GPL-2.0、GPL-3.0 尤其是带网络部署披露条款的 OSL-3.0 提交给专业法律顾问审核。",
+        "用人条件优先：没有稳定的 Ruby（Spree/Solidus）、Java（macrozheng/mall）或 Symfony（Sylius/Shopware）维护力量时，不要贸然选型。",
+        "借助支付网关托管输入框或令牌化技术缩小 PCI-DSS 评估范围，并独立向收单机构与税务顾问确认审核要求与销售税规则。",
+        "每季度复查一次 GitHub 推送时间：今天 0 至 8 天内高频更新的仓库，将来也可能像 reactioncommerce/reaction 一样转为停止维护。"
+      ],
+      "table": {
+        "headers": [
+          "仓库名",
+          "许可审查面",
+          "维护风险等级",
+          "核心生态或架构检查点",
+          "建议核查动作"
+        ],
+        "rows": [
+          ["bagisto/bagisto", "低（保留 MIT 声明）", "低（距今 1 天）", "多商户模块与 Laravel 版本兼容", "单独核查付费插件许可"],
+          ["Sylius/Sylius", "低（保留 MIT 声明）", "低（距今 0 天）", "Symfony 与 API Platform 升级路径", "核对社区版与商业扩展边界"],
+          ["shopware/shopware", "低（保留 MIT 声明）", "低（距今 0 天）", "扩展市场许可与 Vue 前端技术栈", "区分核心社区版与付费扩展条款"],
+          ["mercurjs/mercur", "低（保留 MIT 声明）", "低（距今 2 天）", "星标基数较小（1,967）；多商户流程", "评估贡献者数量与版本稳定性"],
+          ["spree/spree", "低（BSD-3-Clause 加禁借名宣传）", "低（距今 1 天）", "REST API 与 Next.js 前端及 Ruby 运维", "品牌宣传避开未经授权的贡献者名义"],
+          ["solidusio/solidus", "低（BSD-3-Clause 加禁借名宣传）", "低（距今 2 天）", "Ruby 结账定制与版本升级工作量", "确认内部具备 Ruby 持续维护人力"],
+          ["macrozheng/mall", "低（Apache-2.0 加 NOTICE 与专利条款）", "中（间隔 101 天）", "Spring Boot/MyBatis 套件；星标极值 85,130", "检查近期提交速度与多语言适配"],
+          ["woocommerce/woocommerce", "中（GPL-2.0 著佐权）", "低（距今 0 天）", "WordPress 主程序与第三方插件生态", "若对外分发修改版本请审核 GPL 义务"],
+          ["evershopcommerce/evershop", "中（GPL-3.0 著佐权）", "低（距今 24 天）", "TypeScript/GraphQL 模块化扩展机制", "闭源 SaaS 场景请审核 GPL-3.0 条款"],
+          ["magento/magento2", "偏高（OSL-3.0 网络触发）", "低（距今 8 天）", "Magento 2 资源消耗与商业插件栈", "对外托管或修改版必须经法律顾问审查"],
+          ["reactioncommerce/reaction", "中（GPL-3.0）叠加终止风险", "极高（已停止维护）", "仓库明确说明项目已终止（间隔 299 天）", "新项目避开；老系统安排迁移预算"],
+          ["cezerin/cezerin", "低（保留 MIT 声明）", "高（停更 926 天）", "老旧 React/Node.js 依赖安全隐患", "未经完整内部安全审计前切勿上线"]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "ShopMerganser 一共核实了多少个明确 SPDX 标识的开源电商仓库？",
+      "a": "截至 2026-12-25，共核实 12 个明确 SPDX 标识的 GitHub 开源电商仓库，总星标数为 196,963。这 12 个仓库全部归类在无头电商分类下，与 Medusa Cloud、Swell、Crystallize 等商业平台一同展示。"
+    },
+    {
+      "q": "为什么说 macrozheng/mall 明显拉高了 196,963 这个总星标数？",
+      "a": "macrozheng/mall（Apache-2.0）一个仓库就拥有 85,130 颗星标，占全部 12 个仓库总星标的 43.22%。去掉它之后，其余 11 个仓库合计为 111,833 颗星标，远低于包含极值后的 12 仓库算术平均值 16,413.6（12 个仓库的中位数仅为 10,622.0）。"
+    },
+    {
+      "q": "2026 年做新电商项目还能选 reactioncommerce/reaction 吗？",
+      "a": "不建议。尽管它仍保留 12,389 颗历史星标，且最后推送日期为 2026-03-01（距 2026-12-25 为 299 天），但仓库已明确注明项目停止维护。应将其视为需要规划迁出的旧系统，而不是新立项候选。"
+    },
+    {
+      "q": "12 个仓库中哪个停更时间最长？",
+      "a": "cezerin/cezerin（MIT，2,016 颗星标）最后一次推送是在 2024-06-12，距 2026-12-25 已有 926 天。任何继续使用 Cezerin 的团队，都要独自承担依赖升级、漏洞修补和 React / Node.js 兼容维护。"
+    },
+    {
+      "q": "MIT、BSD-3-Clause 与 Apache-2.0 在实际使用中有哪些事实区别？",
+      "a": "仅作信息概括（不构成法律意见）：三者都属于宽松许可，通常允许商业修改与私有分发，前提是保留版权与许可声明。BSD-3-Clause 额外限制未经允许借贡献者名义做宣传推荐；Apache-2.0 额外包含明确的专利授权、诉讼终止规则以及修改文件与 NOTICE 文件的保留要求。"
+    },
+    {
+      "q": "magento/magento2 的 OSL-3.0 与 GPL-2.0、GPL-3.0 有什么区别？",
+      "a": "仅作事实概括（不构成法律意见）：GPL-2.0（woocommerce/woocommerce）与 GPL-3.0（evershopcommerce/evershop、reactioncommerce/reaction）主要在对外分发或传达受覆盖作品及其衍生版本时触发公开源代码的义务；而 OSL-3.0 在条文中明确把通过网络向外部用户提供修改版部署也列为提供源码的触发条件，因此托管 SaaS 团队应特别请律师审核。"
+    },
+    {
+      "q": "哪些仓库既属于宽松许可，又在 2026-12-25 前 8 天内有更新？",
+      "a": "共有 6 个仓库同时满足这两个条件：bagisto/bagisto（MIT，28,632 星标，2026-12-24）、spree/spree（BSD-3-Clause，15,903 星标，2026-12-24）、Sylius/Sylius（MIT，8,587 星标，2026-12-25）、solidusio/solidus（BSD-3-Clause，5,352 星标，2026-12-23）、shopware/shopware（MIT，3,493 星标，2026-12-25）以及 mercurjs/mercur（MIT，1,967 星标，2026-12-23）。"
+    },
+    {
+      "q": "为什么 WooCommerce OSS 的知名程度很高，但 GitHub 星标只有 10,643？",
+      "a": "因为 GitHub 星标反映的是开发者收藏和查阅代码的热度，不是实际线上店铺数量。大量 WordPress 商家直接从官方插件目录安装打包版本，几乎不会打开 GitHub 仓库点星标，因此它在 196,963 总星标中仅占 5.40%。"
+    },
+    {
+      "q": "使用开源电商引擎上线运营就真的免费吗？",
+      "a": "不是。免费的只是每月 $0 的软件许可授权费。自建运营仍需承担云主机、数据库维护、安全补丁、监控、CDN、刷卡手续费及工程师投入，以及可能的付费插件费用（例如 WooCommerce 常用的 B2BKing 年付 $199 起，折合每月约 $16.58）。建议同时对比 Medusa Cloud（$29 至 $299/月）、Swell Starter（$29/月）或 Shopify Basic（$29/月 + 2.9% + $0.30）。"
+    },
+    {
+      "q": "选用明确 SPDX 标识的开源引擎能直接免除 PCI-DSS 合规工作吗？",
+      "a": "不能。开源许可证只规定软件版权使用权限，绝不构成 PCI-DSS 合规认证、销售税关联法律意见或收单商户审核批准。自建站运营方必须自行配合支付网关做好令牌化接入、传输加密及定期安全更新。"
+    }
+  ],
+  "sources": [
+    { "label": "GitHub: woocommerce/woocommerce (GPL-2.0)", "url": "https://github.com/woocommerce/woocommerce" },
+    { "label": "GitHub: magento/magento2 (OSL-3.0)", "url": "https://github.com/magento/magento2" },
+    { "label": "GitHub: spree/spree (BSD-3-Clause)", "url": "https://github.com/spree/spree" },
+    { "label": "GitHub: solidusio/solidus (BSD-3-Clause)", "url": "https://github.com/solidusio/solidus" },
+    { "label": "GitHub: bagisto/bagisto (MIT)", "url": "https://github.com/bagisto/bagisto" },
+    { "label": "GitHub: Sylius/Sylius (MIT)", "url": "https://github.com/Sylius/Sylius" },
+    { "label": "GitHub: evershopcommerce/evershop (GPL-3.0)", "url": "https://github.com/evershopcommerce/evershop" },
+    { "label": "GitHub: mercurjs/mercur (MIT)", "url": "https://github.com/mercurjs/mercur" },
+    { "label": "GitHub: shopware/shopware (MIT)", "url": "https://github.com/shopware/shopware" },
+    { "label": "GitHub: cezerin/cezerin (MIT)", "url": "https://github.com/cezerin/cezerin" },
+    { "label": "GitHub: reactioncommerce/reaction (GPL-3.0, 已停止维护)", "url": "https://github.com/reactioncommerce/reaction" },
+    { "label": "GitHub: macrozheng/mall (Apache-2.0)", "url": "https://github.com/macrozheng/mall" },
+    { "label": "SPDX 官方许可文本：MIT", "url": "https://spdx.org/licenses/MIT.html" },
+    { "label": "SPDX 官方许可文本：BSD-3-Clause", "url": "https://spdx.org/licenses/BSD-3-Clause.html" },
+    { "label": "SPDX 官方许可文本：Apache-2.0", "url": "https://spdx.org/licenses/Apache-2.0.html" },
+    { "label": "SPDX 官方许可文本：GPL-2.0-only", "url": "https://spdx.org/licenses/GPL-2.0-only.html" },
+    { "label": "SPDX 官方许可文本：GPL-3.0-only", "url": "https://spdx.org/licenses/GPL-3.0-only.html" },
+    { "label": "SPDX 官方许可文本：OSL-3.0", "url": "https://spdx.org/licenses/OSL-3.0.html" },
+    { "label": "Medusa Cloud 官方定价页", "url": "https://medusajs.com/pricing/" },
+    { "label": "Swell 官方定价页", "url": "https://www.swell.is/pricing" },
+    { "label": "Shopify 官方定价页", "url": "https://www.shopify.com/pricing" },
+    { "label": "B2BKing 官方定价页", "url": "https://woocommerce-b2b-plugin.com/pricing/" }
+  ]
+}

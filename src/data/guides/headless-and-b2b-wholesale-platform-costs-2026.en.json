@@ -1,0 +1,312 @@
+{
+  "slug": "headless-and-b2b-wholesale-platform-costs-2026",
+  "title": "Headless Commerce & B2B Wholesale Platform Cost Guide 2026: Rate Cards, Rep-Seat Math, and Quote-Tier Realities",
+  "subtitle": "Procurement analysis of Medusa Cloud, Swell, Crystallize, SparkLayer, Zoey, and B2BKing — plus multi-store scaling, metered order exposure, and 43 custom-quote platforms verified December 25, 2026.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. Not PCI-DSS compliance certification, sales-tax nexus legal advice, or merchant underwriting approval. Confirm card processing rates and binding contracts directly with vendors.",
+  "sections": [
+    {
+      "heading": "1. Executive Overview: Public Price Scarcity in Headless and B2B Wholesale",
+      "paragraphs": [
+        "Once a business moves beyond a single-store consumer template into API-first headless commerce or B2B wholesale ordering, public pricing practically vanishes. Across the 61 combined platforms tracked by ShopMerganser in headless commerce (34 platforms) and B2B wholesale (27 platforms) as of December 25, 2026, only 6 commercial SaaS or plugin vendors — 9.8 percent of the combined set — publish verifiable USD entry rate cards.",
+        "The other 55 platforms divide into two very different procurement paths: 43 custom-quote vendors (70.5 percent combined) that withhold pricing until sales discovery, and 12 clean-SPDX open-source commerce repositories (19.7 percent combined, all inside headless commerce) with 196,963 combined GitHub stars that replace recurring SaaS licenses with engineering, cloud infrastructure, and maintenance costs.",
+        "Within B2B wholesale specifically, price opacity is extreme: 24 out of 27 platforms (88.9 percent) require a custom quote, leaving just three published USD rate cards — B2BKing (annual WooCommerce plugin), SparkLayer (modular B2B add-on with per-rep seats), and Zoey (dedicated wholesale portal). In headless commerce, 19 of 34 platforms (55.9 percent) require custom quotes, leaving three published SaaS cards — Medusa Cloud, Swell, and Crystallize — alongside the 12 open-source engines.",
+        "That wide price spread makes benchmarking critical. Between B2BKing Startup ($199.00 per year, about $16.58 per month amortized) and Zoey's expanded tier ($1,400.00 per month, or $16,800.00 per year), public software license costs alone span an 84-fold range before counting implementation engineering, ERP connectors, frontend hosting, or card processing.",
+        "The table below summarizes all six verified public USD rate cards across both categories, followed by the category transparency split across the entire 168-platform ShopMerganser directory."
+      ],
+      "bullets": [
+        "Headless commerce directory (34 platforms): 3 published commercial SaaS cards (8.8%), 12 clean-SPDX open-source engines (35.3%), and 19 custom-quote vendors (55.9%).",
+        "B2B wholesale directory (27 platforms): 3 published commercial rate cards (11.1%) and 24 custom-quote vendors (88.9%) — the least price-transparent category in the entire 168-platform catalog.",
+        "Overall ShopMerganser directory reference (168 platforms): 28 commercial, 10 freemium, 12 open-source, and 118 custom-quote platforms (70.2% quote-only).",
+        "Lowest published entry license in this guide: B2BKing Startup at $199.00/yr (~$16.58/mo amortized, vs. $299.50 list price) — note that WooCommerce hosting, payment processing, and plugins sit outside this fee.",
+        "Highest published entry SaaS license in this guide: Crystallize Atom at $949.00/mo base plus metered extra orders ($2.50 down to $0.10 per extra order depending on tier), followed by Zoey B2B Base at $600.00/mo."
+      ],
+      "table": {
+        "headers": ["Platform", "Category", "Entry Plan", "Annual / Mo", "Monthly / Mo", "Primary Scaling Driver", "Verified Tier & Pricing Notes"],
+        "rows": [
+          ["Medusa Cloud", "Headless", "Develop (Cloud)", "$29.00", "$29.00", "Infrastructure tier & Enterprise", "Develop $29/mo, Launch $99/mo, Scale $299/mo; Enterprise custom"],
+          ["Swell", "Headless", "Starter", "$29.00", "$29.00", "Annual GMV sales bands", "$29/mo billed yearly up to $50K/yr; scales at $250K, $1M, $5M"],
+          ["Crystallize", "Headless", "Atom", "$949.00", "$949.00", "Metered extra orders", "$949/mo base + $2.50 down to $0.10 per extra order by tier"],
+          ["B2BKing", "B2B Wholesale", "Startup (annualized)", "$16.58", "$16.58", "Plugin license tier / sites", "$199/yr (~$16.58/mo; list $299.50); Business $299/yr, Developer $449/yr"],
+          ["SparkLayer", "B2B Wholesale", "Starter / Pulse", "$49.00", "$49.00", "Tier + Sales Agent seats", "Starter/Pulse $49/mo, Growth $149/mo, Pro $299/mo; reps $39/rep/mo"],
+          ["Zoey", "B2B Wholesale", "B2B Base", "$600.00", "$600.00", "Portal tier & expanded scope", "B2B Base $600/mo; expanded tier listed at $1,400/mo"]
+        ]
+      }
+    },
+    {
+      "heading": "2. Headless SaaS Pricing Architectures: Medusa Cloud, Swell, and Crystallize",
+      "paragraphs": [
+        "Even among just three public headless SaaS rate cards, vendors rely on completely incompatible pricing units. Picking the wrong unit creates severe budget surprises once traffic, catalogs, or order counts accelerate.",
+        "Medusa Cloud uses flat infrastructure-tier pricing: Develop starts at $29.00 per month, Launch at $99.00 per month, and Scale at $299.00 per month, with Enterprise priced by custom quote. Notice that none of Medusa Cloud's published tiers tie the base bill directly to a percentage of GMV or a per-order surcharge. Instead, teams move upward as store scale, hosting capacity, and team requirements grow — and can inspect the underlying ecosystem without paying SaaS taxes on every SKU.",
+        "Swell ties licensing directly to annual sales volume. Its Starter tier costs $29.00 per month billed yearly ($348.00 per year) for up to $50,000 in annual sales — an average of $4,166.67 per month. Above $50,000 per year, Swell's verified pricing page lists scaling bands at $250,000, $1,000,000, and $5,000,000 in annual sales. Because sales-band pricing is step-based, mid-year promotional surges can push a growing brand into the next annual band well before a contract renewal date — buyers should verify exact monthly rates for the $250K, $1M, and $5M bands directly on Swell's pricing page prior to launch.",
+        "Crystallize takes an enterprise-oriented, content-and-commerce approach built around a high fixed floor plus metered order volume. Its Atom tier starts at $949.00 per month ($11,388.00 per year base) plus metered usage fees ranging from $2.50 down to $0.10 per extra order depending on tier. That structure works best for high-margin, lower-order-count businesses (such as custom B2B equipment, complex subscriptions, or luxury goods) where rich product modeling justifies nearly $1,000 monthly before order overages — and works poorly for high-volume, low-AOV consumer brands unless unit-price tiers drop close to $0.10.",
+        "Crucially, headless SaaS never covers the whole technology bill. Unlike all-in-one storefronts such as Shopify Basic ($29.00/mo annual) or BigCommerce Standard ($19.50/mo yr-1 promo), headless architectures separate the commerce API from the frontend storefront, search index, CMS, email engine, and payment processor. Engineering budgets must always add frontend build/hosting, QA, and ongoing API maintenance on top of every row in this section."
+      ],
+      "bullets": [
+        "Three verified headless pricing models side by side: flat tier (Medusa Cloud), annual GMV band (Swell), and high base plus metered extra order (Crystallize).",
+        "Medusa Cloud Develop ($29/mo) and Swell Starter ($29/mo) start identically, but scale differently: Medusa rises to Launch ($99/mo) and Scale ($299/mo) by tier; Swell scales at $50K, $250K, $1M, and $5M annual GMV bands.",
+        "Crystallize Atom ($949/mo) costs 32.7 times Medusa Cloud Develop or Swell Starter in fixed monthly base license fees before counting a single extra metered order.",
+        "Verify external cost layers before approving any headless proposal: custom storefront frontend development, CDN/edge hosting, search, tax engine, ERP integration, and card processing (standard online rates often start near 2.9% + $0.30).",
+        "Category reference check: 19 of 34 headless platforms (55.9%) publish custom quotes only, meaning Medusa Cloud, Swell, and Crystallize represent the rare transparent minority."
+      ],
+      "table": {
+        "headers": ["Comparison Dimension", "Medusa Cloud", "Swell", "Crystallize", "Procurement Check"],
+        "rows": [
+          ["Verified entry price", "$29.00/mo (Develop)", "$29.00/mo yearly (Starter)", "$949.00/mo (Atom)", "Check annual vs. monthly prepayment terms"],
+          ["Published upper tiers", "Launch $99/mo, Scale $299/mo, Enterprise custom", "GMV bands: $250K, $1M, $5M annual sales", "Custom tiers lowering per-order meter", "Confirm written pricing for next 2 bands up"],
+          ["Per-order / GMV fee", "0% recorded on published tiers", "0% recorded (band-based upgrades)", "$2.50 down to $0.10 per extra order", "Model peak holiday month, not annual average"],
+          ["Included sales cap", "Tier infrastructure / custom Enterprise", "$50,000/yr ($4,166.67/mo avg) on Starter", "Confirm included-order quota directly", "Ask when overage bills trigger (monthly vs annual)"],
+          ["Frontend included?", "Separate headless storefront build", "API-first; verify storefront hosting", "Headless API + content modeling", "Budget React/Next/edge hosting separately"],
+          ["Best business fit", "Dev-led brands wanting custom commerce API", "Growing DTC/API brands predictable to $50K–$1M+", "High-AOV, content-rich catalog & B2B brands", "Match pricing unit to AOV & order count"]
+        ]
+      }
+    },
+    {
+      "heading": "3. Metered Order Exposure: Crystallize Atom Sensitivity and Sales-Band Ceilings",
+      "paragraphs": [
+        "Metered per-order pricing creates asymmetric downside risk during flash sales, influencer drops, or fast B2B adoption. ShopMerganser's December 25, 2026 verification records Crystallize Atom at $949.00 per month base plus metered usage from $2.50 down to $0.10 per extra order depending on tier. Because exact included-order allowances and tier cutoffs vary by contract or plan, procurement teams must confirm the exact allowance in writing and stress-test extra-order sensitivity before signing.",
+        "The table below isolates monthly software license bills on Crystallize Atom across seven extra-order scenarios — 0, 100, 500, 1,000, 2,500, 5,000, and 10,000 extra orders above the included quota — at four unit rates within the verified $0.10–$2.50 span: $2.50, $1.00, $0.50, and $0.10 per extra order.",
+        "Look at the divergence at just 1,000 extra monthly orders: at $2.50 per order, the bill reaches $3,449.00 per month ($41,388.00 annualized) — more than Shopify Plus's published $2,300.00/mo starting base. At $0.50 per order, the same 1,000 extra orders total $1,449.00 per month; at $0.10 per order, the bill is just $1,049.00 per month. At 5,000 extra orders, the gap between $2.50 ($13,449.00/mo) and $0.10 ($1,449.00/mo) widens to $12,000.00 per month ($144,000.00 per year).",
+        "Now contrast metered extra-order exposure with step-function sales-band ceilings on Swell and fixed tier jumps on Medusa Cloud. On Swell Starter ($29.00/mo), crossing $50,000 in annual sales ($4,166.67/mo average) moves a business out of Starter into the $250,000/yr ($20,833.33/mo) band, then $1M/yr ($83,333.33/mo) and $5M/yr ($416,666.67/mo). On Medusa Cloud, Develop ($29.00), Launch ($99.00), and Scale ($299.00) step up cleanly in $70 and $200 increments — predictability that CFOs generally prefer unless an operation crosses into custom Enterprise."
+      ],
+      "bullets": [
+        "Every 1,000 extra metered orders at $2.50 adds $2,500/mo ($30,000/yr) — exceeding the entire base fee difference between Shopify Advanced ($359/mo) and Plus ($2,300/mo).",
+        "Every 1,000 extra metered orders at $0.10 adds only $100/mo ($1,200/yr), keeping Crystallize Atom ($1,049/mo) well below Zoey Expanded ($1,400/mo).",
+        "Always check order-count definitions in metered contracts: do zero-dollar warranty replacements, split shipments, B2B quote requests, or cancelled/refunded orders count toward extra metered orders?",
+        "For low-AOV stores ($20–$40 baskets), a $2.50 extra-order meter acts like a 6.25% to 12.5% platform transaction tax — unworkable unless negotiated down to $0.10–$0.25.",
+        "For high-AOV B2B equipment or wholesale orders ($1,000+ tickets), even $2.50 per extra order represents only 0.25% of GMV — very manageable compared to percentage-of-revenue fees."
+      ],
+      "table": {
+        "headers": ["Extra Orders / Mo (above quota)", "Crystallize Atom @ $2.50/ord", "Crystallize Atom @ $1.00/ord", "Crystallize Atom @ $0.50/ord", "Crystallize Atom @ $0.10/ord", "Ref: Medusa Scale ($299) / Shopify Plus ($2,300)"],
+        "rows": [
+          ["0 extra orders", "$949.00/mo ($11,388/yr)", "$949.00/mo ($11,388/yr)", "$949.00/mo ($11,388/yr)", "$949.00/mo ($11,388/yr)", "Below Plus ($2,300); 3.2× Medusa Scale"],
+          ["100 extra orders", "$1,199.00/mo ($14,388/yr)", "$1,049.00/mo ($12,588/yr)", "$999.00/mo ($11,988/yr)", "$959.00/mo ($11,508/yr)", "Still below Plus base at all 4 rates"],
+          ["500 extra orders", "$2,199.00/mo ($26,388/yr)", "$1,449.00/mo ($17,388/yr)", "$1,199.00/mo ($14,388/yr)", "$999.00/mo ($11,988/yr)", "@ $2.50 nears Plus $2,300 base"],
+          ["1,000 extra orders", "$3,449.00/mo ($41,388/yr)", "$1,949.00/mo ($23,388/yr)", "$1,449.00/mo ($17,388/yr)", "$1,049.00/mo ($12,588/yr)", "@ $2.50 exceeds Plus by $1,149/mo"],
+          ["2,500 extra orders", "$7,199.00/mo ($86,388/yr)", "$3,449.00/mo ($41,388/yr)", "$2,199.00/mo ($26,388/yr)", "$1,199.00/mo ($14,388/yr)", "@ $1.00+ exceeds Plus base"],
+          ["5,000 extra orders", "$13,449.00/mo ($161,388/yr)", "$5,949.00/mo ($71,388/yr)", "$3,449.00/mo ($41,388/yr)", "$1,449.00/mo ($17,388/yr)", "Only @ $0.10 stays below Plus base"],
+          ["10,000 extra orders", "$25,949.00/mo ($311,388/yr)", "$10,949.00/mo ($131,388/yr)", "$5,949.00/mo ($71,388/yr)", "$1,949.00/mo ($23,388/yr)", "Negotiate capped volume tier before launch"]
+        ]
+      }
+    },
+    {
+      "heading": "4. B2B Wholesale Rate Cards: B2BKing, SparkLayer, and Zoey Compared",
+      "paragraphs": [
+        "Only three B2B wholesale platforms in ShopMerganser's 27-platform wholesale directory publish verifiable USD rate cards as of December 25, 2026 — yet those three options neatly represent the three dominant software deployment models in wholesale commerce: an extension plugin, a modular B2B storefront overlay, and a standalone wholesale portal.",
+        "B2BKing sits at the plugin end of the market, built exclusively for WooCommerce stores. Its verified annual license tiers are Startup at $199.00 per year (approximately $16.58 per month amortized — note the higher list price of $299.50 per year), Business at $299.00 per year (about $24.92/mo amortized), and Developer at $449.00 per year (about $37.42/mo amortized). Buyers must never mistake $199.00/yr for total wholesale ownership cost: B2BKing runs on top of self-hosted WordPress and WooCommerce, so server hosting, backups, security patching, SSL/CDN, SMTP, payment processing, and developer upkeep belong in the real TCO column.",
+        "SparkLayer operates as a modular B2B layer that adds wholesale pricing lists, quick-order tables, net-term workflows, and rep portals onto an existing commerce store. Verified base pricing starts at $49.00 per month (Starter / Pulse), rising to $149.00 per month (Growth) and $299.00 per month (Pro). Critically, SparkLayer prices Sales Agent seats separately at $39.00 per rep per month — meaning field sales organizations with 10 to 30 reps will quickly see seat charges outweigh the base platform fee. Remember also to add the underlying storefront subscription (for example, Shopify Basic $29/$39, Grow $89, Advanced $359, or BigCommerce Standard $19.50/$39) to calculate true all-in monthly SaaS spend.",
+        "Zoey represents the dedicated, standalone B2B wholesale portal tier. Published pricing starts at $600.00 per month ($7,200.00 per year) for B2B Base, with its expanded tier listed at $1,400.00 per month ($16,800.00 per year). While $600.00/mo looks dramatically higher than $16.58/mo or $49.00/mo on day one, standalone wholesale portals consolidate ordering, account hierarchies, and wholesale portal workflows under one vendor contract rather than splitting support across a consumer storefront plus an overlay plugin or self-hosted WordPress stack."
+      ],
+      "bullets": [
+        "Plugin-plus-OSS model (B2BKing): $199/yr Startup (~$16.58/mo), $299/yr Business (~$24.92/mo), $449/yr Developer (~$37.42/mo) — budget $199 promo vs. $299.50 list renewal risk.",
+        "Overlay SaaS model (SparkLayer): $49/mo Starter/Pulse, $149/mo Growth, $299/mo Pro — plus $39.00/rep/mo for Sales Agent seats AND your base storefront platform fee.",
+        "Standalone B2B SaaS model (Zoey): $600/mo B2B Base ($7,200/yr), $1,400/mo expanded tier ($16,800/yr) — confirm exact user/rep seats, order limits, and ERP connectors directly with Zoey.",
+        "Support accountability difference: when a B2B checkout fails on a layered stack (WooCommerce + B2BKing, or Storefront + SparkLayer), IT must diagnose which vendor owns the bug; standalone portals provide one accountable vendor contract — though switching off later takes more migration planning.",
+        "Verify B2B invoice payment fees separately: ACH/bank transfer, net-30 credit underwriting, and B2B corporate cards carry different processing structures than 2.9% + $0.30 consumer cards."
+      ],
+      "table": {
+        "headers": ["Dimension", "B2BKing (Plugin)", "SparkLayer (Overlay)", "Zoey (Standalone Portal)"],
+        "rows": [
+          ["Published entry price", "$199/yr (~$16.58/mo; list $299.50)", "$49.00/mo (Starter / Pulse)", "$600.00/mo (B2B Base)"],
+          ["Published higher tiers", "Business $299/yr; Developer $449/yr", "Growth $149/mo; Pro $299/mo", "Expanded tier $1,400.00/mo"],
+          ["Extra seat / rep fees", "Verify per-site & add-on limits", "$39.00/rep/mo Sales Agent seats", "Confirm included reps & admins directly"],
+          ["Base platform needed?", "Yes: WordPress + WooCommerce OSS + hosting", "Yes: existing storefront subscription", "No: dedicated standalone B2B portal"],
+          ["Renewal / promo risk", "Startup $199 promo vs. $299.50 list (+50.5%)", "Headcount growth multiplies $39/rep/mo", "High fixed base if wholesale GMV lags"],
+          ["Ideal buyer profile", "Cost-sensitive SMB already on WooCommerce", "DTC brands adding wholesale + small rep team", "Dedicated distributors & mid-market wholesale"]
+        ]
+      }
+    },
+    {
+      "heading": "5. Sales-Rep Seat Scaling and Crossover Math (SparkLayer vs. Zoey)",
+      "paragraphs": [
+        "Per-seat pricing looks harmless when a wholesale brand employs two inside sales coordinators. Add a regional field sales force, independent agency reps, or customer-service order takers, and $39.00 per rep per month compounds rapidly — turning a $49.00 or $299.00 monthly add-on into a $10,000 to $17,000+ annual line item before counting base storefront software.",
+        "The matrix below models SparkLayer Starter/Pulse ($49.00), Growth ($149.00), and Pro ($299.00) across 0, 2, 5, 10, 15, 20, 25, and 30 paid Sales Agent seats at $39.00 per rep per month, with annual totals shown alongside monthly bills.",
+        "Comparing SparkLayer directly against Zoey's published flat portal tiers ($600.00/mo Base and $1,400.00/mo Expanded) reveals exact headcount crossover thresholds — keeping in mind that buyers must verify how many sales-rep seats Zoey includes inside $600 and $1,400 before relying purely on seat math, AND remember SparkLayer still requires an underlying storefront subscription.",
+        "Here are the exact mathematical crossover points on license price alone: SparkLayer Pro ($299.00 + $39.00 × reps) crosses Zoey B2B Base ($600.00/mo) between 7 reps ($572.00/mo) and 8 reps ($611.00/mo). SparkLayer Growth ($149.00) crosses Zoey Base between 11 reps ($578.00/mo) and 12 reps ($617.00/mo). Even SparkLayer Starter/Pulse ($49.00) crosses Zoey Base between 14 reps ($595.00/mo) and 15 reps ($634.00/mo). Against Zoey's expanded tier ($1,400.00/mo), SparkLayer Pro crosses between 28 reps ($1,391.00/mo) and 29 reps ($1,430.00/mo).",
+        "If your wholesale operation also pays $89/mo (Shopify Grow) or $359/mo (Shopify Advanced) underneath SparkLayer, those crossovers arrive 2 to 9 reps sooner — making an all-in standalone comparison essential once sales headcount passes 6 to 10 reps."
+      ],
+      "bullets": [
+        "Exact crossover formula: SparkLayer tier crosses Zoey Base ($600) at (600 − SparkLayer base) ÷ 39 reps -> Starter: 14.13 reps; Growth: 11.56 reps; Pro: 7.72 reps.",
+        "SparkLayer Pro ($299) crosses Zoey Expanded ($1,400) at (1,400 − 299) ÷ 39 = 28.23 reps (28 reps = $1,391/mo; 29 reps = $1,430/mo).",
+        "With 20 reps on SparkLayer Pro, standalone SparkLayer fees alone hit $1,079.00/mo ($12,948.00/yr) — add Shopify Grow ($89) and you spend $1,168.00/mo ($14,016/yr).",
+        "Contract audit question: clarify whether seasonal, part-time, inactive, or independent broker logins count toward billable $39/rep/mo Sales Agent seats.",
+        "If buyers place orders self-serve without needing Sales Agent logins, SparkLayer remains dramatically cheaper than Zoey ($49–$299/mo vs. $600/mo)."
+      ],
+      "table": {
+        "headers": ["Paid Sales Reps (@ $39/rep)", "SparkLayer Starter/Pulse ($49)", "SparkLayer Growth ($149)", "SparkLayer Pro ($299)", "vs. Zoey Base ($600/mo)", "vs. Zoey Expanded ($1,400/mo)"],
+        "rows": [
+          ["0 reps (self-serve)", "$49/mo ($588/yr)", "$149/mo ($1,788/yr)", "$299/mo ($3,588/yr)", "SparkLayer saves $301–$551/mo", "SparkLayer saves $1,101–$1,351/mo"],
+          ["2 reps", "$127/mo ($1,524/yr)", "$227/mo ($2,724/yr)", "$377/mo ($4,524/yr)", "SparkLayer saves $223–$473/mo", "SparkLayer saves $1,023–$1,273/mo"],
+          ["5 reps", "$244/mo ($2,928/yr)", "$344/mo ($4,128/yr)", "$494/mo ($5,928/yr)", "SparkLayer saves $106–$356/mo", "SparkLayer saves $906–$1,156/mo"],
+          ["7 reps", "$322/mo ($3,864/yr)", "$422/mo ($5,064/yr)", "$572/mo ($6,864/yr)", "Pro just $28 below Zoey Base", "All tiers well below $1,400"],
+          ["8 reps", "$361/mo ($4,332/yr)", "$461/mo ($5,532/yr)", "$611/mo ($7,332/yr)", "Pro exceeds Zoey Base (+$11/mo)", "All tiers well below $1,400"],
+          ["10 reps", "$439/mo ($5,268/yr)", "$539/mo ($6,468/yr)", "$689/mo ($8,268/yr)", "Pro exceeds (+$89); Growth -$61", "SparkLayer saves $711–$961/mo"],
+          ["12 reps", "$517/mo ($6,204/yr)", "$617/mo ($7,404/yr)", "$767/mo ($9,204/yr)", "Growth (+$17) & Pro (+$167) exceed", "SparkLayer saves $633–$883/mo"],
+          ["15 reps", "$634/mo ($7,608/yr)", "$734/mo ($8,808/yr)", "$884/mo ($10,608/yr)", "All 3 SparkLayer tiers exceed Zoey", "SparkLayer saves $516–$766/mo"],
+          ["20 reps", "$829/mo ($9,948/yr)", "$929/mo ($11,148/yr)", "$1,079/mo ($12,948/yr)", "Zoey Base saves $229–$479/mo", "SparkLayer saves $321–$571/mo"],
+          ["25 reps", "$1,024/mo ($12,288/yr)", "$1,124/mo ($13,488/yr)", "$1,274/mo ($15,288/yr)", "Zoey Base saves $424–$674/mo", "Pro just $126 below $1,400"],
+          ["30 reps", "$1,219/mo ($14,628/yr)", "$1,319/mo ($15,828/yr)", "$1,469/mo ($17,628/yr)", "Zoey Base saves $619–$869/mo", "Pro exceeds Zoey Expanded (+$69)"]
+        ]
+      }
+    },
+    {
+      "heading": "6. Multi-Store Scaling and Three-Year License Total Cost of Ownership",
+      "paragraphs": [
+        "Regional wholesalers, holding groups, and multi-brand consumer operators rarely run just one storefront. Regional tax entities, separate brand catalogs, distributor portals, and EU/UK/North America pricing currencies often multiply licensing requirements linearly unless a vendor explicitly includes multi-storefronts under one contract.",
+        "The first table below calculates simple linear per-store multiplication across 1, 2, 3, 5, and 10 stores using verified entry and mid-tier published rates. Notice how quickly a manageable single-store SaaS invoice expands: five regional storefronts on Zoey B2B Base equal $3,000.00 per month ($36,000.00 per year), and ten equal $6,000.00 per month ($72,000.00 per year). Five SparkLayer Pro stores (before any rep seats!) reach $1,495.00 per month ($17,940.00 per year). Five Medusa Cloud Launch instances hit $495.00 per month ($5,940.00 per year). Note carefully for B2BKing: always confirm multi-site activation terms for Business ($299/yr) and Developer ($449/yr) directly on B2BKing's pricing page rather than assuming Developer includes unlimited stores, and confirm multi-store discount bundles with Medusa, Swell, SparkLayer, and Zoey before scaling past two sites.",
+        "The second table shows 1-year and 3-year (36-month) license-only totals for single-store deployments — deliberately excluding custom engineering, frontend hosting, ERP middleware, and card processing — benchmarked against Shopify Plus's published $2,300.00/mo starting base ($27,600/yr, $82,800 over 3 years). Even at zero extra metered orders, Crystallize Atom totals $34,164.00 over 36 months, and Zoey Expanded reaches $50,400.00 over 36 months. Those numbers give finance leaders a clean ceiling when evaluating custom-quote proposals."
+      ],
+      "bullets": [
+        "Linear multi-store warning: at 10 stores, Zoey Base reaches $6,000/mo ($72,000/yr) and Medusa Scale / SparkLayer Pro reach $2,990/mo ($35,880/yr) unless volume discounts are negotiated.",
+        "In multi-brand groups, ask vendors whether staging, dev, sandbox, and regional currency storefronts count as billable stores.",
+        "B2BKing linear 10-license figures ($1,990/yr Startup, $2,990/yr Business, $4,490/yr Developer) represent worst-case per-site licensing; verify multi-site entitlements on the Developer tier directly with the vendor.",
+        "3-year single-store license spread spans from $597 (B2BKing Startup promo annualized; $898.50 at $299.50 list) to $34,164 (Crystallize Atom zero-overage base), $50,400 (Zoey Expanded), and $82,800 (Shopify Plus base reference).",
+        "Remember that low license-only TCO (such as B2BKing or Medusa Develop) typically shifts budget toward engineering, cloud hosting, and internal support headcount — compare total loaded 3-year cost including staffing."
+      ],
+      "table": {
+        "headers": ["Platform / Tier (Linear Per-Store)", "1 Store / Mo", "2 Stores / Mo", "3 Stores / Mo", "5 Stores / Mo", "10 Stores / Mo", "3-Yr License-Only (1 Store)"],
+        "rows": [
+          ["B2BKing Startup ($199/yr, per-site)", "$16.58 ($199/yr)", "$33.17 ($398/yr)", "$49.75 ($597/yr)", "$82.92 ($995/yr)", "$165.83 ($1,990/yr)", "$597.00 (1-yr promo rate)"],
+          ["B2BKing Business ($299/yr, per-site)", "$24.92 ($299/yr)", "$49.83 ($598/yr)", "$74.75 ($897/yr)", "$124.58 ($1,495/yr)", "$249.17 ($2,990/yr)", "$897.00"],
+          ["B2BKing Developer ($449/yr, verify sites)", "$37.42 ($449/yr)", "$74.83 ($898/yr)", "$112.25 ($1,347/yr)", "$187.08 ($2,245/yr)", "$374.17 ($4,490/yr)", "$1,347.00"],
+          ["Medusa Cloud Develop ($29)", "$29.00", "$58.00", "$87.00", "$145.00", "$290.00", "$1,044.00"],
+          ["Swell Starter ($29, $50K/yr cap)", "$29.00", "$58.00", "$87.00", "$145.00", "$290.00", "$1,044.00"],
+          ["SparkLayer Starter/Pulse ($49)", "$49.00", "$98.00", "$147.00", "$245.00", "$490.00", "$1,764.00"],
+          ["Medusa Cloud Launch ($99)", "$99.00", "$198.00", "$297.00", "$495.00", "$990.00", "$3,564.00"],
+          ["SparkLayer Growth ($149)", "$149.00", "$298.00", "$447.00", "$745.00", "$1,490.00", "$5,364.00"],
+          ["Medusa Cloud Scale ($299)", "$299.00", "$598.00", "$897.00", "$1,495.00", "$2,990.00", "$10,764.00"],
+          ["SparkLayer Pro ($299, excl. reps)", "$299.00", "$598.00", "$897.00", "$1,495.00", "$2,990.00", "$10,764.00"],
+          ["Zoey B2B Base ($600)", "$600.00", "$1,200.00", "$1,800.00", "$3,000.00", "$6,000.00", "$21,600.00"],
+          ["Crystallize Atom base ($949, 0 extra)", "$949.00", "$1,898.00", "$2,847.00", "$4,745.00", "$9,490.00", "$34,164.00"],
+          ["Zoey Expanded ($1,400)", "$1,400.00", "$2,800.00", "$4,200.00", "$7,000.00", "$14,000.00", "$50,400.00"],
+          ["Ref: Shopify Plus base ($2,300)", "$2,300.00", "$4,600.00", "$6,900.00", "$11,500.00", "$23,000.00", "$82,800.00"]
+        ]
+      }
+    },
+    {
+      "heading": "7. Quote-Tier Reality and the 12 Clean-SPDX Open-Source Alternatives",
+      "paragraphs": [
+        "Most well-known headless and B2B names sit behind sales-gated custom quotes. In ShopMerganser's December 25, 2026 catalog, 19 headless platforms (55.9 percent) — including commercetools, Kibo Commerce, fabric, Spryker, Commerce Layer, Centra, SCAYLE, Shopify Hydrogen, Vendure, Alokai (Vue Storefront), Nacelle, and Optimizely Commerce — publish no public USD rate card. In B2B wholesale, 24 platforms (88.9 percent) — including NuORDER, Faire, JOOR, Sana Commerce, Znode, Pepperi, WizCommerce, Brandboom, Candid Wholesale, Balance, TreviPay, and Resolve Pay — are custom-quote or negotiated-commission models.",
+        "Why do these vendors withhold public pricing? Enterprise headless vendors price around API call volume, peak checkout throughput, multi-region compliance SLAs, and custom professional services. B2B wholesale portals and marketplaces frequently bundle ERP connectors, trade credit underwriting, net-terms financing, or marketplace commissions into deal-specific contracts that cannot fit onto a $29/mo card.",
+        "To keep vendor quotes realistic during RFP negotiations, technical teams routinely put one or more clean-SPDX open-source engines onto their shortlist. ShopMerganser audits 12 open-source commerce repositories totaling 196,963 GitHub stars — all carrying recognizable permissive or standard copyleft SPDX licenses (MIT, BSD-3-Clause, Apache-2.0, GPL-2.0, GPL-3.0, or OSL-3.0).",
+        "Pay close attention to maintenance freshness and license obligations inside the table below. Ten repositories pushed commits during 2026 (including WooCommerce OSS, Sylius, and Shopware Community on December 25, 2026; Spree Commerce, Bagisto, and Mercur in late December 2026; Magento Open Source and Solidus in mid-to-late December 2026; EverShop on December 1, 2026; and macrozheng/mall on September 15, 2026). Reaction Commerce pushed March 1, 2026, while Cezerin has not pushed since June 12, 2024 — a clear maintenance risk warning before selecting it for new builds. Likewise, legal teams should verify copyleft redistribution requirements on GPL-2.0, GPL-3.0, and OSL-3.0 if shipping closed commercial modifications, whereas MIT, BSD-3-Clause, and Apache-2.0 impose lighter commercial obligations."
+      ],
+      "bullets": [
+        "12 verified clean-SPDX OSS repos in headless commerce total 196,963 GitHub stars as of December 25, 2026 — led by macrozheng/mall (85,130 stars, Apache-2.0) and Bagisto (28,632 stars, MIT).",
+        "Most actively maintained permissive options (MIT / BSD-3-Clause / Apache-2.0) with December 2026 pushes: Bagisto, Spree Commerce, Sylius, Solidus, Shopware Community, and Mercur.",
+        "Note copyleft license obligations: WooCommerce OSS (GPL-2.0), EverShop (GPL-3.0), Reaction Commerce (GPL-3.0), and Magento Open Source (OSL-3.0) carry stronger sharing obligations for modified distributions.",
+        "Maintenance signal: Cezerin's last verified push was June 12, 2024 — audit dependency security and fork status before starting any production build on it.",
+        "Open-source removes vendor license fees ($0/mo), not total cost: compare internal DevOps, cloud servers, security patching, and custom B2B engineering honestly against Zoey ($7,200/yr) or Medusa Cloud ($348–$3,588/yr)."
+      ],
+      "table": {
+        "headers": ["Open-Source Engine", "GitHub Repo", "SPDX License", "GitHub Stars", "Last Push Verified", "License / Maintenance Note"],
+        "rows": [
+          ["macrozheng/mall", "macrozheng/mall", "Apache-2.0", "85,130", "2026-09-15", "Permissive; largest star count in catalog"],
+          ["Bagisto", "bagisto/bagisto", "MIT", "28,632", "2026-12-24", "Permissive; active late-2026 commits"],
+          ["Spree Commerce", "spree/spree", "BSD-3-Clause", "15,903", "2026-12-24", "Permissive; active late-2026 commits"],
+          ["Reaction Commerce", "reactioncommerce/reaction", "GPL-3.0", "12,389", "2026-03-01", "Copyleft; moderate 2026 activity"],
+          ["Magento Open Source", "magento/magento2", "OSL-3.0", "12,250", "2026-12-17", "Copyleft; active December 2026 commits"],
+          ["WooCommerce OSS", "woocommerce/woocommerce", "GPL-2.0", "10,643", "2026-12-25", "Copyleft; pairs with B2BKing ($199–$449/yr)"],
+          ["EverShop", "evershopcommerce/evershop", "GPL-3.0", "10,601", "2026-12-01", "Copyleft; active December 2026 commits"],
+          ["Sylius", "Sylius/Sylius", "MIT", "8,587", "2026-12-25", "Permissive; pushed verification day"],
+          ["Solidus", "solidusio/solidus", "BSD-3-Clause", "5,352", "2026-12-23", "Permissive; active late-2026 commits"],
+          ["Shopware Community", "shopware/shopware", "MIT", "3,493", "2026-12-25", "Permissive; pushed verification day"],
+          ["Cezerin", "cezerin/cezerin", "MIT", "2,016", "2024-06-12", "Permissive; stale since mid-2024 — caution"],
+          ["Mercur", "mercurjs/mercur", "MIT", "1,967", "2026-12-23", "Permissive; active late-2026 commits"]
+        ]
+      }
+    },
+    {
+      "heading": "8. RFP Procurement Checklist and Contract Verification Protocol",
+      "paragraphs": [
+        "Running a disciplined headless or B2B wholesale RFP means forcing every custom-quote vendor onto the exact same cost sheet as the six public rate cards. Without normalized quotes, one vendor sends a year-one software license while another excludes ERP integration, sandbox environments, rep seats, API overages, and card processing.",
+        "Use the eight-item RFP checklist below during vendor evaluation and legal review. Every question maps directly to a verified cost trap seen in public 2026 rate cards — from Crystallize's extra-order metering and Swell's annual GMV bands to SparkLayer's $39/rep/mo seats and B2BKing's promotional-versus-list renewal spread.",
+        "Teams modeling multi-year scenarios internally can also download ShopMerganser's $12 one-time Pro Excel workbook (containing five sheets: Inputs, Model, Categories, OpenSource, and Catalog) to stress-test order volumes, rep headcount, and multi-store counts offline. Vendors wishing to feature verified public pricing inside the ShopMerganser directory can apply for a $29 one-time featured listing (48-hour review, verified badge, and dofollow link).",
+        "Finally, keep legal boundaries explicit throughout procurement: software rate cards and vendor quotes never substitute for PCI-DSS compliance attestation, multi-state or international sales-tax nexus advice, or payment-processor underwriting approval for high-ticket B2B net-terms transactions."
+      ],
+      "bullets": [
+        "Demand a 36-month total cost worksheet covering year one, year two, and year three renewals — separating implementation services from recurring license fees.",
+        "Define every billable unit in the contract schedule: order count, API call, GMV band, storefront instance, warehouse location, and active vs. named sales-rep seat.",
+        "Insist on written data-export rights (orders, catalogs, custom price lists, buyer credit balances) and transition windows before signing multi-year enterprise deals.",
+        "Benchmark every custom quote against public reference tiers: Medusa Cloud ($29–$299/mo), Zoey ($600–$1,400/mo), Crystallize ($949/mo base), and Shopify Plus ($2,300/mo base).",
+        "Confirm PCI-DSS scope, sales-tax calculation responsibility, and B2B ACH/net-terms underwriting terms independently with legal counsel and your acquirer."
+      ],
+      "table": {
+        "headers": ["RFP Contract Clause", "Exact Written Clarification to Request", "Why It Matters (2026 Verified Reference)", "Review Owner"],
+        "rows": [
+          ["Order & API overages", "What counts as a billable order, and what is the unit price above quota?", "Crystallize Atom extra orders run $2.50 down to $0.10/order by tier", "Finance / CTO"],
+          ["GMV band upgrades", "Do spikes trigger instant mid-year upgrades or next-year adjustments?", "Swell scales at $50K, $250K, $1M, and $5M annual sales bands", "Finance / VP Sales"],
+          ["Sales-rep seat rules", "Are brokers, inactive users, and inside CS reps billed per seat?", "SparkLayer adds $39/rep/mo — 15 reps overtake Zoey Base ($600/mo)", "Sales Ops / Finance"],
+          ["Promo vs. list renewal", "What is the contractual non-promotional renewal price & max % uplift?", "B2BKing Startup lists $199/yr vs. $299.50 list (+50.5% spread)", "Procurement / Legal"],
+          ["Multi-store & staging", "Are regional currencies, second brands, and sandboxes billed separately?", "Linear 5-store scaling turns Zoey Base into $3,000/mo ($36K/yr)", "CTO / Operations"],
+          ["ERP & base-store stack", "Which ERP, PIM, tax, and base-store licenses sit outside this quote?", "B2BKing needs WooCommerce hosting; SparkLayer needs a host store", "IT Architecture"],
+          ["OSS license compliance", "Does modifying copyleft code require disclosing proprietary changes?", "GPL-2.0/3.0 & OSL-3.0 differ from MIT, BSD-3-Clause, and Apache-2.0", "Legal Counsel"],
+          ["PCI, tax & underwriting", "Who certifies PCI-DSS, sales-tax nexus, and B2B net-terms credit risk?", "Pricing sheets are informational only, not legal or underwriting approval", "Legal / CFO"]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Why do 88.9 percent of B2B wholesale platforms refuse to publish public prices?",
+      "a": "Across ShopMerganser's 27 B2B wholesale listings verified December 25, 2026, 24 platforms (88.9%) use custom quotes because enterprise wholesale deals combine varying buyer/rep counts, ERP integrations, custom price books, net-terms credit underwriting, or marketplace commissions. Only B2BKing ($199–$449/yr), SparkLayer ($49–$299/mo plus $39/rep/mo), and Zoey ($600–$1,400/mo) publish verifiable USD entry rate cards."
+    },
+    {
+      "q": "How do Medusa Cloud and Swell compare if both start at $29 per month?",
+      "a": "Their entry numbers match, yet their scaling rules diverge completely. Medusa Cloud charges flat infrastructure tiers — Develop $29/mo, Launch $99/mo, Scale $299/mo, and custom Enterprise — without tying published entry rates to annual GMV. Swell Starter costs $29/mo billed yearly ($348/yr) up to $50,000 in annual sales ($4,166.67/mo avg), then steps into higher annual sales bands at $250K, $1M, and $5M. Confirm exact monthly fees for Swell's upper bands before committing."
+    },
+    {
+      "q": "What is the biggest budget risk with Crystallize Atom's pricing?",
+      "a": "Crystallize Atom starts at $949.00/mo ($11,388/yr) plus metered usage ranging from $2.50 down to $0.10 per extra order depending on tier. At 1,000 extra orders per month billed at $2.50, the monthly license bill climbs to $3,449.00 ($41,388/yr) — exceeding Shopify Plus's published $2,300/mo base. At $0.10 per extra order, the same 1,000 extra orders total $1,049.00/mo. Always confirm your included order allowance and volume tier rate in writing."
+    },
+    {
+      "q": "When does SparkLayer become more expensive than Zoey B2B Base ($600/mo)?",
+      "a": "On published license pricing alone (before adding SparkLayer's required underlying storefront fee), SparkLayer charges $39.00 per Sales Agent seat per month. SparkLayer Pro ($299/mo) crosses Zoey Base ($600/mo) between 7 reps ($572/mo) and 8 reps ($611/mo); Growth ($149/mo) crosses between 11 reps ($578/mo) and 12 reps ($617/mo); Starter/Pulse ($49/mo) crosses between 14 reps ($595/mo) and 15 reps ($634/mo). Confirm how many rep seats Zoey includes at $600 and $1,400 before finalizing."
+    },
+    {
+      "q": "Is B2BKing really $16.58 per month all-in for B2B wholesale?",
+      "a": "No. $16.58 per month is the amortized cost of B2BKing Startup's $199.00 annual plugin license (versus a published list price of $299.50/yr, with Business at $299/yr and Developer at $449/yr). Because B2BKing is a WooCommerce plugin, real total cost must include WordPress/WooCommerce server hosting, security updates, backups, payment processing fees, and developer maintenance."
+    },
+    {
+      "q": "Should a multi-brand group assume one license covers all regional storefronts?",
+      "a": "Never assume unlimited stores without written contract confirmation. Under linear per-store pricing, five stores on Zoey B2B Base cost $3,000/mo ($36,000/yr), five on SparkLayer Pro (before rep seats) cost $1,495/mo ($17,940/yr), and five on Medusa Cloud Launch cost $495/mo ($5,940/yr). For B2BKing Developer ($449/yr), confirm exact site-count activation limits directly with the vendor."
+    },
+    {
+      "q": "Can open-source headless engines replace custom-quote platforms like commercetools or Spryker?",
+      "a": "Often yes for engineering-led teams, though total savings depend on staffing. ShopMerganser verifies 12 clean-SPDX open-source repositories totaling 196,963 GitHub stars — led by macrozheng/mall (85,130 stars, Apache-2.0), Bagisto (28,632 stars, MIT), Spree Commerce (15,903 stars, BSD-3-Clause), Sylius (8,587 stars, MIT), and Magento Open Source (12,250 stars, OSL-3.0). Avoid unmaintained forks: Cezerin has not pushed commits since June 12, 2024, whereas WooCommerce OSS, Sylius, and Shopware Community pushed on December 25, 2026."
+    },
+    {
+      "q": "Which open-source licenses carry copyleft obligations for commercial B2B teams?",
+      "a": "Among the 12 audited repositories, WooCommerce OSS (GPL-2.0), EverShop (GPL-3.0), Reaction Commerce (GPL-3.0), and Magento Open Source (OSL-3.0) use copyleft licenses that can impose source-sharing obligations when distributing modified software. By contrast, Bagisto, Sylius, Shopware Community, Cezerin, and Mercur (MIT), Spree Commerce and Solidus (BSD-3-Clause), and macrozheng/mall (Apache-2.0) use permissive licenses. Confirm deployment implications with legal counsel."
+    },
+    {
+      "q": "How should buyers benchmark a custom quote from a quote-only vendor?",
+      "a": "Normalize every proposal onto a 36-month worksheet showing base license, renewal caps, per-order/GMV overages, rep seats, multi-store surcharges, implementation labor, and ERP connector fees. Compare the recurring license line against verified public reference points: Medusa Cloud ($1,044 to $10,764 over 3 years), Zoey ($21,600 Base to $50,400 Expanded over 3 years), Crystallize Atom ($34,164+ base over 3 years), and Shopify Plus ($82,800 base over 3 years)."
+    },
+    {
+      "q": "What major expenses are excluded from license-only TCO tables in this guide?",
+      "a": "License-only totals exclude storefront frontend engineering, cloud CDN/server hosting, ERP/CRM/PIM middleware, QA and security maintenance, B2B credit underwriting, ACH/card processing fees, PCI-DSS compliance validation, and sales-tax nexus filing software or advisory services. Treat software license totals as the floor of your total investment, never the full budget."
+    }
+  ],
+  "sources": [
+    { "label": "Medusa Cloud Pricing", "url": "https://medusajs.com/pricing/" },
+    { "label": "Swell Pricing", "url": "https://www.swell.is/pricing" },
+    { "label": "Crystallize Pricing", "url": "https://crystallize.com/pricing" },
+    { "label": "SparkLayer Pricing", "url": "https://www.sparklayer.io/pricing" },
+    { "label": "Zoey Pricing", "url": "https://www.zoey.com/pricing" },
+    { "label": "B2BKing Pricing", "url": "https://woocommerce-b2b-plugin.com/pricing/" },
+    { "label": "Shopify Plus Pricing Reference", "url": "https://www.shopify.com/pricing" },
+    { "label": "WooCommerce OSS GitHub", "url": "https://github.com/woocommerce/woocommerce" },
+    { "label": "Magento Open Source GitHub", "url": "https://github.com/magento/magento2" },
+    { "label": "Spree Commerce GitHub", "url": "https://github.com/spree/spree" },
+    { "label": "Bagisto GitHub", "url": "https://github.com/bagisto/bagisto" },
+    { "label": "Sylius GitHub", "url": "https://github.com/Sylius/Sylius" },
+    { "label": "Solidus GitHub", "url": "https://github.com/solidusio/solidus" },
+    { "label": "EverShop GitHub", "url": "https://github.com/evershopcommerce/evershop" },
+    { "label": "Shopware Community GitHub", "url": "https://github.com/shopware/shopware" },
+    { "label": "Mercur GitHub", "url": "https://github.com/mercurjs/mercur" },
+    { "label": "Reaction Commerce GitHub", "url": "https://github.com/reactioncommerce/reaction" },
+    { "label": "Cezerin GitHub", "url": "https://github.com/cezerin/cezerin" },
+    { "label": "macrozheng/mall GitHub", "url": "https://github.com/macrozheng/mall" }
+  ]
+}

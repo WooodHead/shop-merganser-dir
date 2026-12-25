@@ -1,0 +1,331 @@
+{
+  "slug": "storefront-and-transaction-fee-pricing-2026",
+  "title": "Storefront & Transaction Fee Pricing Guide 2026: 15 Verified Rate Cards, Card Math, and Break-Even GMV",
+  "subtitle": "A procurement-grade comparison of 15 public USD storefront rate cards across Shopify, BigCommerce, Squarespace, Wix, Webflow, Volusion, creator tools, and agency builders — verified December 25, 2026.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. Not PCI-DSS compliance certification, sales-tax nexus legal advice, or merchant underwriting approval. Confirm card processing rates and binding contracts directly with vendors.",
+  "sections": [
+    {
+      "heading": "1. Executive Overview and All 15 Verified Storefront Rate Cards",
+      "paragraphs": [
+        "Storefront software invoices look deceptively cheap at the entry tier. Across the 38 storefront platforms tracked by ShopMerganser as of December 25, 2026, only 15 publish verifiable USD entry rate cards — 10 commercial subscriptions and 5 freemium products. The remaining 23 platforms (60.5 percent of the category) operate on custom-quote sales processes where true monthly costs emerge only after discovery calls and contract negotiation.",
+        "This guide examines all 15 published storefront rate cards side by side, separates base subscription fees from percentage transaction charges and payment-card processing fees, models real monthly spend across six gross merchandise value (GMV) tiers from $1,000 to $100,000, and calculates exact break-even thresholds so finance and operations leads can pick the right tier before signing an annual agreement.",
+        "Every base price, transaction percentage, sales ceiling, and tier note in the table below reflects ShopMerganser's verified December 25, 2026 rate-card audit. Where a vendor advertises a 0 percent platform transaction fee, merchant card processing charges still apply externally unless stated otherwise. For Shopify Basic, the recorded 2.9 percent plus $0.30 rate represents the built-in online card processing rate rather than an extra platform surcharge.",
+        "Three structural patterns stand out immediately when reading all 15 rate cards together. First, monthly base subscriptions cluster tightly between $13 and $42 per month when billed annually, meaning the platform fee rarely decides total spend once a store crosses $5,000 in monthly sales. Second, percentage surcharges — such as Squarespace Commerce Basic's 2.0 percent online store transaction fee or Gumroad's 10.0 percent plus $0.50 direct transaction charge — quickly dwarf base subscription differences as order volume grows. Third, several low entry prices hide strict annual GMV caps (SendOwl Launch at $10,000 per year and Volusion Personal at $50,000 per year) or promotional first-year discounts (BigCommerce Standard at $19.50 per month in year one versus $39.00 regular).",
+        "Procurement teams should never compare raw headline prices without normalizing four items: billing cadence (annual prepayment versus monthly flexibility), card-processing inclusion, percentage platform fees, and growth-tier ceilings that trigger mandatory plan upgrades during peak seasons."
+      ],
+      "bullets": [
+        "Total storefront catalog size verified December 25, 2026: 38 platforms (10 commercial with public USD rate cards, 5 freemium with public USD rate cards, and 23 quote-only vendors representing 60.5 percent of the category).",
+        "Lowest paid annual entry price in the verified set: Weebly Personal at $13.00 per month billed annually ($156.00 per year), followed by Big Cartel Platinum, Fourthwall Pro, and Webflow Ecommerce Starter Site/Entry at $15.00 per month.",
+        "Highest base-fee entry among the 15 verified rate cards: Podia Mover at $42.00 per month ($504.00 billed annually, up to 100 email subscribers), followed by Volusion Personal at $35.00 per month.",
+        "Zero-dollar starting options available: Big Cartel, Weebly, Cartloom (Play), Fourthwall, and Gumroad all offer $0 monthly entry plans, though Gumroad offsets its $0 base with a 10.0 percent plus $0.50 direct transaction charge on every sale.",
+        "Steepest verified renewal jump: BigCommerce Standard moves from $19.50 per month during the published 50 percent first-year annual promotion to $39.00 per month at regular pricing — an extra $234.00 per year starting in year two."
+      ],
+      "table": {
+        "headers": ["Platform", "Model", "Entry Plan", "Annual / Mo", "Monthly / Mo", "Recorded GMV % / Order", "Verified Tier Ladder & Cap Notes"],
+        "rows": [
+          ["Shopify", "Commercial", "Basic", "$29.00", "$39.00", "2.9% + $0.30 (online card rate)", "Grow $89/mo, Advanced $359/mo, Plus from $2,300/mo"],
+          ["BigCommerce", "Commercial", "Standard (50% yr-1 promo)", "$19.50", "$39.00", "0% platform fee", "Yr-1 promo $19.50/mo vs $39/mo regular; Core/Growth/Scale by annual sales"],
+          ["Squarespace Commerce", "Commercial", "Basic", "$19.00", "$25.00", "2.0% tx fee (+ card from 2.9% + $0.30)", "Core $29/mo, Plus $49/mo, Advanced $99/mo"],
+          ["Wix eCommerce", "Commercial", "Core (promo)", "$29.77", "$29.77", "0% platform fee", "Business $39.77/mo, Business Elite $159.77/mo; non-commerce Light $17/mo"],
+          ["Webflow Ecommerce", "Commercial", "Starter Site/Entry", "$15.00", "$15.00", "0% recorded on entry", "Billed yearly at $15/mo; dedicated e-commerce add-ons carry higher limits and tx tiers"],
+          ["Volusion", "Commercial", "Personal", "$35.00", "$35.00", "0% platform fee", "Up to $50K annual GMV and 100 products; higher tiers at $100K, $400K, unlimited"],
+          ["Sellfy", "Commercial", "Starter", "$22.00", "$29.00", "0% platform fee", "Annual saves $7/mo ($84/yr); 0% platform transaction fees"],
+          ["SendOwl", "Commercial", "Launch", "$32.50", "$39.00", "0% platform fee", "Up to $10K annual sales; business plans start at $299/mo ($200K/yr)"],
+          ["Gumroad", "Freemium", "Pay-as-you-go", "$0.00", "$0.00", "10.0% + $0.50 (direct tx fee)", "Zero monthly base; applies to all direct sales"],
+          ["Podia", "Commercial", "Mover", "$42.00", "$42.00", "0% platform fee", "$504 billed annually up to 100 email subscribers; Shaker $84/mo ($1,008/yr)"],
+          ["Big Cartel", "Freemium", "Platinum (paid)", "$15.00", "$15.00", "0% platform fee", "Free $0 starter tier; Diamond $30/mo for larger shops"],
+          ["Weebly", "Freemium", "Personal", "$13.00", "$16.00", "0% platform fee", "Free $0/mo; Professional $15/mo annual ($20/mo monthly)"],
+          ["Duda eCommerce", "Commercial", "Basic", "$19.00", "$25.00", "0% platform fee", "Team $29/$39 and Agency $52/$69 for multi-site storefront builds"],
+          ["Cartloom", "Freemium", "Plus", "$24.95", "$24.95", "0% platform fee", "Play $0/mo free starter; Pro $39.95/mo for full digital store features"],
+          ["Fourthwall", "Freemium", "Pro", "$15.00", "$15.00", "0% platform fee", "Free $0/mo base tier; Pro includes annual shop credits and expanded catalog tools"]
+        ]
+      }
+    },
+    {
+      "heading": "2. Card Processing Fees vs. Platform Transaction Fees: Reading the Invoice Correctly",
+      "paragraphs": [
+        "The single most common budgeting error in e-commerce procurement is mixing up card processing fees with platform transaction fees. Those two charges sit in separate layers of every checkout, yet pricing pages frequently display them side by side or omit one of them from the main pricing card.",
+        "Layer one is the fixed software subscription paid monthly or annually to access the storefront builder, product catalog, hosting, and checkout interface. Layer two is the platform transaction surcharge — a percentage of GMV (and sometimes a flat cent amount) retained by the commerce vendor specifically for using its checkout or third-party payment gateways. Layer three is the payment card processing fee charged by the merchant processor or acquirer to move funds across card networks; in this dataset, Shopify Basic and Squarespace Commerce both cite an online card rate benchmark starting at 2.9 percent plus $0.30 per order.",
+        "Layer four covers optional extensions that sit outside every entry rate card: third-party app subscriptions, subscription billing add-ons, returns portals, custom theme development, international currency conversion, chargeback dispute charges, and sales-tax collection tooling. This guide keeps comparisons strict by modeling only verified software rates and applying the documented 2.9 percent plus $0.30 online card baseline uniformly when showing apples-to-apples checkout totals.",
+        "An important rate-card nuance applies to Squarespace Commerce Basic. Its verified catalog entry records a $19.00 annual monthly fee ($25.00 monthly), a 2.0 percent online store transaction fee, and a $0.30 per-order field alongside the pricing note stating that card fees start from 2.9 percent plus $0.30. Buyers must verify directly on Squarespace's pricing page whether upgrading to Core ($29/mo), Plus ($49/mo), or Advanced ($99/mo) lowers or removes that 2.0 percent online store transaction fee, and avoid double-counting the $0.30 per-order fee when summing the platform surcharge and card processing charge. Throughout the all-in tables below, Squarespace Basic is modeled transparently as $19.00 plus 2.0 percent platform transaction fee plus 2.9 percent and $0.30 online card processing (totaling $19.00 plus 4.9 percent plus $0.30 per order).",
+        "A similar verification rule applies to Gumroad. ShopMerganser's verified rate card documents $0 monthly base with a 10.0 percent plus $0.50 per direct transaction fee on all sales. Because Gumroad combines its platform take inside that published direct rate, our modeled scenarios compare Gumroad's published $0 + 10.0% + $0.50 fee directly against competitors' all-in card-included totals. Buyers selling through external payment methods or marketplace discovery should confirm directly on Gumroad's pricing page whether any additional processing charges apply in their region.",
+        "Finally, Webflow Ecommerce's published $15.00 per month figure represents the Starter Site/Entry tier billed annually; Webflow explicitly separates dedicated e-commerce add-on plans with higher catalog limits and transaction tiers. Merchants running active multi-SKU storefronts on Webflow should confirm the exact add-on fee percentage and item limit on Webflow's live pricing page before modeling multi-year costs."
+      ],
+      "bullets": [
+        "Never compare Shopify Basic ($29/mo + 2.9% + $0.30 card rate) against BigCommerce Standard ($19.50/mo + 0% platform fee) as if BigCommerce had free credit-card acceptance. Both stores pay card processing; Shopify publishes its card rate directly on the pricing card.",
+        "On a $10,000 monthly store processing 200 orders ($50 average order value), the baseline 2.9% + $0.30 card fee alone equals $350.00 ($290.00 percentage + $60.00 per-order). That single line item is 8 to 27 times larger than a typical entry SaaS subscription.",
+        "Platform transaction surcharges like Squarespace Basic's 2.0% online store fee add $200.00 per month at $10,000 GMV and $2,000.00 per month at $100,000 GMV — entirely on top of card processing.",
+        "Negotiated card-rate reductions require meaningful volume and underwriting approval; the 2.9% + $0.30 benchmark in this guide reflects standard published online entry pricing, not enterprise interchange-plus contracts.",
+        "Always check whether the vendor imposes an extra fee for using an external payment gateway instead of its native processor, since that surcharge behaves identically to a platform transaction tax."
+      ],
+      "table": {
+        "headers": ["Fee Architecture Type", "Example Verified Platforms", "Monthly Fixed Fee", "Platform Tx Surcharge", "Card Processing Assumption", "Primary Risk at Scale"],
+        "rows": [
+          ["Card-inclusive rate card", "Shopify Basic ($29 ann / $39 mo)", "$29.00–$39.00", "0% extra on native card rate", "2.9% + $0.30 published on card", "Higher tiers ($89 / $359 / $2,300+) needed for staff, features, lower card rates"],
+          ["Flat subscription + 0% platform fee", "BigCommerce, Wix, Volusion, Sellfy, SendOwl, Podia, Big Cartel, Weebly, Duda, Cartloom, Fourthwall", "$13.00–$42.00", "0% recorded", "External card processor (~2.9% + $0.30 benchmark)", "Annual GMV caps (SendOwl $10K, Volusion $50K) or email caps (Podia 100 subscribers)"],
+          ["Entry subscription + platform % fee", "Squarespace Commerce Basic", "$19.00–$25.00", "2.0% online store tx fee", "From 2.9% + $0.30 (combined ~4.9% + $0.30)", "Compounding 2% drag creates huge gap above $1,000/mo GMV"],
+          ["Base-free high-take rate", "Gumroad Pay-as-you-go", "$0.00", "Included in 10.0% + $0.50 direct fee", "Confirm payment-method extras with vendor", "Crosses paid plans at just $200–$560/mo GMV depending on alternative and AOV"],
+          ["Starter site + commerce add-on", "Webflow Ecommerce Starter Entry", "$15.00 (entry)", "Higher on dedicated e-commerce add-ons", "External card processor (~2.9% + $0.30 benchmark)", "Headline $15/mo understates live e-commerce add-on spend"]
+        ]
+      }
+    },
+    {
+      "heading": "3. Modeled All-In Monthly Cost Across $1K to $100K GMV ($50 AOV Benchmark)",
+      "paragraphs": [
+        "To evaluate real buyer spend across realistic growth stages, the table below calculates total monthly storefront plus card-processing cost at six monthly GMV levels: $1,000, $5,000, $10,000, $25,000, $50,000, and $100,000. All columns assume an illustrative $50.00 average order value (AOV), corresponding to 20, 100, 200, 500, 1,000, and 2,000 monthly orders respectively.",
+        "To keep the comparison mathematically honest, every 0 percent platform-fee vendor is paired with the same verified baseline online card rate of 2.9 percent plus $0.30 per order referenced in Shopify's and Squarespace's pricing notes. Squarespace Basic combines its $19.00 annual base, 2.0 percent platform transaction fee, and 2.9 percent plus $0.30 card fee (4.9 percent plus $0.30 per order). Gumroad shows its published $0 base plus 10.0 percent plus $0.50 per direct order charge.",
+        "Pay close attention to the sales-band ceiling markers inside the table. SendOwl Launch ($32.50 annual / $39.00 monthly) caps annual sales at $10,000 — an average of just $833.33 per month. Even the very first column ($1,000 per month, or $12,000 annualized) exceeds SendOwl Launch's cap, pushing a merchant toward SendOwl's business tier starting at $299.00 per month ($200,000 per year). Similarly, Volusion Personal ($35.00 per month) caps annual GMV at $50,000 ($4,166.67 per month average), so the $5,000 through $100,000 columns would require upgrading to Volusion's $100K, $400K, or unlimited sales bands.",
+        "Notice how tightly the 0 percent platform-fee group clusters at $100,000 monthly GMV. Between Weebly Personal ($3,513.00 per month, or 3.51 percent effective) and Podia Mover ($3,542.00 per month, or 3.54 percent effective), the entire spread across 13 platforms is only $29.00 per month — less than three basis points of revenue. At high GMV, software subscription tweaks matter far less than negotiating lower card processing rates, avoiding 2 percent or 10 percent platform fees, and managing sales-band upgrade cliffs.",
+        "By contrast, the two percentage-heavy models pull drastically away from the pack. At $10,000 GMV, Squarespace Basic all-in costs $569.00 per month (5.69 percent effective) — $190.00 above Shopify Basic annual ($379.00). At $100,000 GMV, Squarespace Basic reaches $5,519.00 per month (5.52 percent effective), adding $1,990.00 every single month ($23,880.00 per year) compared to Shopify Basic annual at $3,529.00. Gumroad hits $1,100.00 per month at $10,000 GMV and $11,000.00 per month (11.00 percent effective) at $100,000 GMV — $7,471.00 per month higher than Shopify Basic annual."
+      ],
+      "bullets": [
+        "At $1,000/mo GMV (20 orders at $50 AOV), entry subscription differences still show clearly: Weebly Personal ($48.00, 4.80%) saves $29.00/mo versus Podia Mover ($77.00, 7.70%) and $62.00/mo versus Gumroad ($110.00, 11.00%).",
+        "At $5,000/mo GMV (100 orders), the 0% platform-fee cluster runs from $188.00 (Weebly) to $217.00 (Podia). Squarespace Basic all-in jumps to $294.00 (5.88%), and Gumroad hits $550.00 (11.00%).",
+        "At $25,000/mo GMV (500 orders), total software + card spend crosses $888–$917/mo across flat-fee platforms, compared with $1,394.00 on Squarespace Basic all-in and $2,750.00 on Gumroad.",
+        "At $50,000/mo GMV (1,000 orders), annual software + card cost exceeds $21,156–$21,504 on standard flat-fee plans versus $33,228 on Squarespace Basic all-in and $66,000 on Gumroad.",
+        "Important caveat: the $25K–$100K columns model entry-tier base rates mathematically to expose fee slope. Live stores at $50K–$100K/mo typically upgrade to higher tiers (such as Shopify Grow $89 or Advanced $359, BigCommerce Growth/Scale, or SendOwl Business $299+) for staff seats, API limits, reporting, or GMV compliance."
+      ],
+      "table": {
+        "headers": ["Platform (Annual Entry Base)", "$1K GMV (20 ord)", "$5K GMV (100 ord)", "$10K GMV (200 ord)", "$25K GMV (500 ord)", "$50K GMV (1,000 ord)", "$100K GMV (2,000 ord)", "Effective % @ $1K / $100K"],
+        "rows": [
+          ["Weebly Personal ($13.00)", "$48.00", "$188.00", "$363.00", "$888.00", "$1,763.00", "$3,513.00", "4.80% / 3.51%"],
+          ["Big Cartel Platinum ($15.00)", "$50.00", "$190.00", "$365.00", "$890.00", "$1,765.00", "$3,515.00", "5.00% / 3.52%"],
+          ["Fourthwall Pro ($15.00)", "$50.00", "$190.00", "$365.00", "$890.00", "$1,765.00", "$3,515.00", "5.00% / 3.52%"],
+          ["Webflow Entry (add-on excl.) ($15.00)", "$50.00", "$190.00", "$365.00", "$890.00", "$1,765.00", "$3,515.00", "5.00% / 3.52%"],
+          ["Duda Basic ($19.00)", "$54.00", "$194.00", "$369.00", "$894.00", "$1,769.00", "$3,519.00", "5.40% / 3.52%"],
+          ["BigCommerce Std yr-1 ($19.50)", "$54.50", "$194.50", "$369.50", "$894.50", "$1,769.50", "$3,519.50", "5.45% / 3.52%"],
+          ["Sellfy Starter ($22.00)", "$57.00", "$197.00", "$372.00", "$897.00", "$1,772.00", "$3,522.00", "5.70% / 3.52%"],
+          ["Cartloom Plus ($24.95)", "$59.95", "$199.95", "$374.95", "$899.95", "$1,774.95", "$3,524.95", "6.00% / 3.52%"],
+          ["Shopify Basic ann ($29.00)", "$64.00", "$204.00", "$379.00", "$904.00", "$1,779.00", "$3,529.00", "6.40% / 3.53%"],
+          ["Wix Core promo ($29.77)", "$64.77", "$204.77", "$379.77", "$904.77", "$1,779.77", "$3,529.77", "6.48% / 3.53%"],
+          ["SendOwl Launch ($32.50, $10K/yr cap)", "$67.50 (cap)", "$207.50 (cap)", "$382.50 (cap)", "$907.50 (cap)", "$1,782.50 (cap)", "$3,532.50 (cap)", "6.75% / 3.53% (cap hit)"],
+          ["Volusion Personal ($35.00, $50K/yr cap)", "$70.00", "$210.00 (cap)", "$385.00 (cap)", "$910.00 (cap)", "$1,785.00 (cap)", "$3,535.00 (cap)", "7.00% / 3.54% (cap hit)"],
+          ["BigCommerce Std reg ($39.00)", "$74.00", "$214.00", "$389.00", "$914.00", "$1,789.00", "$3,539.00", "7.40% / 3.54%"],
+          ["Shopify Basic mo ($39.00)", "$74.00", "$214.00", "$389.00", "$914.00", "$1,789.00", "$3,539.00", "7.40% / 3.54%"],
+          ["Podia Mover ($42.00)", "$77.00", "$217.00", "$392.00", "$917.00", "$1,792.00", "$3,542.00", "7.70% / 3.54%"],
+          ["Squarespace Basic all-in ($19 + 2% tx)", "$74.00", "$294.00", "$569.00", "$1,394.00", "$2,769.00", "$5,519.00", "7.40% / 5.52%"],
+          ["Gumroad ($0 + 10% + $0.50)", "$110.00", "$550.00", "$1,100.00", "$2,750.00", "$5,500.00", "$11,000.00", "11.00% / 11.00%"]
+        ]
+      }
+    },
+    {
+      "heading": "4. Average Order Value (AOV) Sensitivity and Per-Order Fixed-Fee Drag",
+      "paragraphs": [
+        "Percentage fees attract the most attention in executive spreadsheets, yet fixed cents per transaction quietly erode margins on low-ticket catalogs. A $0.30 fixed fee represents just 0.12 percent of a $250 order, but it equals 2.00 percent of a $15 digital template or sticker pack. On Gumroad, the $0.50 fixed component adds 3.33 percent on top of the 10.0 percent base take for every $15 sale — pushing the effective fee to 13.33 percent.",
+        "The sensitivity matrix below holds monthly GMV constant at $10,000 and varies only AOV across five points: $15 (666.7 orders), $25 (400 orders), $50 (200 orders), $100 (100 orders), and $250 (40 orders). Revenue stays identical in every row, yet total monthly payment and platform costs shift by $188.00 to $313.33 purely because of order count.",
+        "This effect hits digital-download sellers, indie authors, print-on-demand shops, and DTC sample stores hardest. A brand selling $15 accessories on Shopify Basic pays $519.00 per month (5.19 percent effective) at $10,000 GMV — $188.00 more than a store generating the same $10,000 from forty $250 orders ($331.00, or 3.31 percent effective). On Gumroad, the same AOV drop pushes the bill from $1,020.00 (10.20 percent) to $1,333.33 (13.33 percent) — an extra $313.33 every month without selling a single additional dollar of merchandise.",
+        "Two operational levers directly reduce fixed-fee drag without changing software vendors: product bundling (raising cart size above $40–$60) and minimum order quantities or free-shipping thresholds that encourage multi-unit checkouts. For subscription businesses shipping low-dollar refills monthly, switching customers to quarterly multi-pack shipments cuts per-order fixed fees by 66 percent."
+      ],
+      "bullets": [
+        "At $15 AOV and $10,000 GMV (666.7 orders), fixed cents alone equal $200.00/mo on $0.30/order plans and $333.33/mo on Gumroad's $0.50/order fee.",
+        "Moving AOV from $15 to $50 cuts Shopify Basic's effective rate from 5.19% to 3.79% — a 140-basis-point margin recovery purely from basket size.",
+        "On Squarespace Basic all-in, $15 AOV consumes 7.09% of gross sales ($709.00/mo) versus 5.21% ($521.00/mo) at $250 AOV.",
+        "On Sellfy Starter ($22.00 annual + baseline 2.9% + $0.30 card fee), the $7.00 subscription savings over Shopify Basic stays flat regardless of AOV, so order count drives the exact same $188.00 spread between $15 and $250 baskets.",
+        "Digital micro-product sellers under $15 AOV should consider selling curated bundles or annual all-access passes to escape punitive per-order cents."
+      ],
+      "table": {
+        "headers": ["Average Order Value (AOV)", "Orders @ $10K GMV", "Shopify Basic Ann ($29)", "Sellfy Starter Ann ($22)", "Squarespace Basic All-In ($19 + 2%)", "Gumroad ($0 + 10% + $0.50)", "Spread: Gumroad vs. Shopify"],
+        "rows": [
+          ["$15.00", "666.7", "$519.00 (5.19%)", "$512.00 (5.12%)", "$709.00 (7.09%)", "$1,333.33 (13.33%)", "+$814.33/mo (+$9,772/yr)"],
+          ["$25.00", "400.0", "$439.00 (4.39%)", "$432.00 (4.32%)", "$629.00 (6.29%)", "$1,200.00 (12.00%)", "+$761.00/mo (+$9,132/yr)"],
+          ["$50.00", "200.0", "$379.00 (3.79%)", "$372.00 (3.72%)", "$569.00 (5.69%)", "$1,100.00 (11.00%)", "+$721.00/mo (+$8,652/yr)"],
+          ["$100.00", "100.0", "$349.00 (3.49%)", "$342.00 (3.42%)", "$539.00 (5.39%)", "$1,050.00 (10.50%)", "+$701.00/mo (+$8,412/yr)"],
+          ["$250.00", "40.0", "$331.00 (3.31%)", "$324.00 (3.24%)", "$521.00 (5.21%)", "$1,020.00 (10.20%)", "+$689.00/mo (+$8,268/yr)"]
+        ]
+      }
+    },
+    {
+      "heading": "5. Break-Even GMV Thresholds: Exact Crossovers for Upgrading Plans",
+      "paragraphs": [
+        "Every percentage-fee storefront eventually hits a mathematical crossover point where paying a fixed monthly subscription becomes cheaper than handing over a slice of revenue. Computing that crossover takes two inputs: the fixed monthly fee difference between two plans and the marginal percentage-plus-cents gap per dollar of GMV.",
+        "Between Gumroad ($0 + 10.0% + $0.50 per order) and any 0 percent platform-fee plan paired with the 2.9 percent plus $0.30 online card baseline (including Shopify Basic annual at $29.00), Gumroad charges an extra 7.1 percentage points plus $0.20 per order. Dividing the alternative's monthly base fee by (0.071 + $0.20 / AOV) yields the exact break-even GMV. At a $50 AOV, Gumroad loses its cost advantage against Big Cartel Platinum or Fourthwall Pro ($15/mo) at just $200.00 per month (4 orders), against Sellfy Starter ($22/mo) at $293.33 (5.9 orders), against Squarespace Basic all-in ($19/mo + 4.9% + $0.30) at $345.45 (6.9 orders), against Shopify Basic annual ($29/mo) at $386.67 (7.7 orders), against SendOwl Launch ($32.50/mo) at $433.33 (8.7 orders), against Shopify Basic monthly ($39/mo) at $520.00 (10.4 orders), and against Podia Mover ($42/mo) at $560.00 (11.2 orders).",
+        "The second set of crossovers involves Squarespace Commerce Basic's 2.0 percent online store transaction fee. Assuming identical baseline card processing (2.9 percent plus $0.30) on both sides, the card fee cancels out cleanly. The break-even GMV equals the difference in fixed monthly subscriptions divided by 0.02. Because 2 percent equals $20.00 for every $1,000 in sales, Squarespace Basic annual ($19.00 + 2.0 percent) becomes more expensive than BigCommerce Standard year-one promo ($19.50) at just $25.00 per month in sales, Sellfy Starter ($22.00) at $150.00 per month, Shopify Basic annual ($29.00) at $500.00 per month, Wix Core ($29.77) at $538.50 per month, BigCommerce Standard regular ($39.00) at $1,000.00 per month, and Podia Mover ($42.00) at $1,150.00 per month.",
+        "Even Shopify Grow at $89.00 per month breaks even against Squarespace Basic annual ($19.00 + 2.0 percent) at $3,500.00 per month in GMV — assuming the merchant stays on Squarespace Basic instead of upgrading to a higher Squarespace tier with lower transaction fees. When billed monthly, Squarespace Basic ($25.00 + 2.0 percent) crosses Shopify Basic monthly ($39.00) at $700.00 per month.",
+        "These numbers explain why zero-base or low-base percentage plans are ideal purely for validation, sporadic creator drops, and seasonal micro-shops under $300–$500 per month — not for recurring commercial operations. Once revenue stabilizes past $500 to $1,000 per month, migrating immediately recovers hundreds to thousands of dollars per year."
+      ],
+      "bullets": [
+        "Formula for Gumroad vs. card-baseline plan F (at 2.9% + $0.30): Break-even GMV = F / (0.071 + $0.20 / AOV).",
+        "Formula for Gumroad vs. Squarespace Basic all-in ($19 + 4.9% + $0.30): Break-even GMV = $19 / (0.051 + $0.20 / AOV).",
+        "Formula for Squarespace Basic annual ($19 + 2%) vs. any 0% platform-fee plan F: Break-even GMV = (F - $19) / 0.02.",
+        "Even at $15 AOV, Gumroad hits parity with Shopify Basic annual ($29) at only $343.87/mo (22.9 orders); at $250 AOV, parity lands at $403.90/mo (1.6 orders).",
+        "Migration timing rule: factor in 4 to 12 hours of migration labor plus URL redirect setup before switching off Gumroad or Squarespace, and prioritize switching once monthly fee savings surpass roughly $50–$100/mo."
+      ],
+      "table": {
+        "headers": ["Comparison Pair", "Fixed Diff / Mo", "Marginal Fee Diff", "Break-Even GMV ($25 AOV)", "Break-Even GMV ($50 AOV)", "Break-Even GMV ($100 AOV)", "Procurement Verdict"],
+        "rows": [
+          ["Gumroad vs. Big Cartel / Fourthwall ($15)", "$15.00", "7.1% + $0.20/ord", "$189.87/mo", "$200.00/mo", "$205.48/mo", "Leave Gumroad past $200/mo"],
+          ["Gumroad vs. Sellfy Starter ann ($22)", "$22.00", "7.1% + $0.20/ord", "$278.48/mo", "$293.33/mo", "$301.37/mo", "Leave Gumroad past $300/mo"],
+          ["Gumroad vs. Squarespace Basic all-in ($19)", "$19.00", "5.1% + $0.20/ord", "$322.03/mo", "$345.45/mo", "$358.49/mo", "Short interim step only"],
+          ["Gumroad vs. Shopify Basic ann ($29)", "$29.00", "7.1% + $0.20/ord", "$367.09/mo", "$386.67/mo", "$397.26/mo", "Switch at ~$400/mo steady GMV"],
+          ["Gumroad vs. SendOwl Launch ann ($32.50)", "$32.50", "7.1% + $0.20/ord", "$411.39/mo", "$433.33/mo", "$445.21/mo", "Watch SendOwl $833/mo cap"],
+          ["Gumroad vs. Shopify Basic mo ($39)", "$39.00", "7.1% + $0.20/ord", "$493.67/mo", "$520.00/mo", "$534.25/mo", "Switch at ~$520/mo even monthly"],
+          ["Gumroad vs. Podia Mover ($42)", "$42.00", "7.1% + $0.20/ord", "$531.65/mo", "$560.00/mo", "$575.34/mo", "Better if bundle email list <100"],
+          ["Squarespace Basic ann vs. BigCommerce yr-1 ($19.50)", "$0.50", "2.0% (cards equal)", "$25.00/mo", "$25.00/mo", "$25.00/mo", "BigCommerce cheaper on first order"],
+          ["Squarespace Basic ann vs. Sellfy ann ($22)", "$3.00", "2.0% (cards equal)", "$150.00/mo", "$150.00/mo", "$150.00/mo", "Sellfy wins past $150/mo"],
+          ["Squarespace Basic ann vs. Shopify Basic ann ($29)", "$10.00", "2.0% (cards equal)", "$500.00/mo", "$500.00/mo", "$500.00/mo", "Shopify wins past $500/mo"],
+          ["Squarespace Basic ann vs. Wix Core ($29.77)", "$10.77", "2.0% (cards equal)", "$538.50/mo", "$538.50/mo", "$538.50/mo", "Wix wins past $539/mo"],
+          ["Squarespace Basic mo vs. Shopify Basic mo ($39)", "$14.00", "2.0% (cards equal)", "$700.00/mo", "$700.00/mo", "$700.00/mo", "Shopify mo wins past $700/mo"],
+          ["Squarespace Basic ann vs. BigCommerce reg ($39)", "$20.00", "2.0% (cards equal)", "$1,000.00/mo", "$1,000.00/mo", "$1,000.00/mo", "BigCommerce reg wins past $1K/mo"],
+          ["Squarespace Basic ann vs. Podia Mover ($42)", "$23.00", "2.0% (cards equal)", "$1,150.00/mo", "$1,150.00/mo", "$1,150.00/mo", "Podia wins past $1,150/mo"],
+          ["Squarespace Basic ann vs. Shopify Grow ($89)", "$70.00", "2.0% (cards equal)", "$3,500.00/mo", "$3,500.00/mo", "$3,500.00/mo", "Check higher Squarespace tiers too"]
+        ]
+      }
+    },
+    {
+      "heading": "6. Annual vs. Monthly Billing Discounts and First-Year Promo Renewal Traps",
+      "paragraphs": [
+        "Most commercial storefront vendors reward annual upfront payment with 16.7 to 25.6 percent discounts off their published month-to-month rates. Across the dual-billed plans verified in ShopMerganser's December 2026 dataset, annual prepayments save between $36.00 and $204.00 per year per store — plus an extra $234.00 in year one for BigCommerce's 50 percent promotional rate.",
+        "However, annual billing carries a subtle cash-flow and lock-in risk. Most SaaS storefront vendors do not refund unused months if a store pivots, stalls, or outgrows a tier early (though many let you apply prorated credit toward a higher plan on the same platform). If your brand is running a 90-day product test, a holiday pop-up, or a migration trial, paying monthly for three months costs only $18.00 to $30.00 extra on Shopify Basic, Sellfy, Squarespace, or Duda — cheap insurance against locking up $228.00 to $390.00 upfront.",
+        "BigCommerce Standard deserves special attention in multi-year budgets. The verified December 25, 2026 pricing page lists a 50 percent first-year annual promotion ($19.50 per month, or $234.00 for year one) against the regular $39.00 per month rate ($468.00 per year). Over a three-year horizon assuming the store stays on Standard, year-one promo plus two regular renewal years totals $1,170.00 — $468.00 more than a naive spreadsheet multiplying $19.50 by 36 months ($702.00). Meanwhile, Shopify Basic billed annually over 36 months equals $1,044.00 (without promo expiration jumps).",
+        "Agencies building multiple client storefronts on Duda eCommerce see meaningful compounding savings from annual billing: on the Agency tier ($52.00 annual vs $69.00 monthly), annual commitment saves $17.00 per month or $204.00 per year per account (24.6 percent). Teams managing five client accounts on Duda Team save $600.00 annually ($120.00 per account) purely from switching billing cadence."
+      ],
+      "bullets": [
+        "Highest steady-state annual billing discount in the verified storefront group: Shopify Basic and Duda eCommerce Team both save 25.6% ($10.00/mo, $120.00/yr).",
+        "Weebly Professional saves 25.0% ($5.00/mo, $60.00/yr); Duda Agency saves 24.6% ($17.00/mo, $204.00/yr); Sellfy Starter saves 24.1% ($7.00/mo, $84.00/yr).",
+        "Squarespace Commerce Basic and Duda eCommerce Basic both save 24.0% ($6.00/mo, $72.00/yr); Weebly Personal saves 18.8% ($3.00/mo, $36.00/yr); SendOwl Launch saves 16.7% ($6.50/mo, $78.00/yr).",
+        "Note on single-price listings: Wix Core ($29.77 promo), Webflow Entry ($15.00 yearly), Podia Mover ($42.00, $504 billed annually), Volusion ($35.00), Big Cartel ($15.00), Cartloom ($24.95), and Fourthwall ($15.00) display one recorded rate in our verified entry dataset — confirm monthly surcharges directly before checkout if paying month-to-month.",
+        "Always record promotional end dates (such as BigCommerce's month-12 renewal) in procurement calendars 60 days prior to auto-renewal."
+      ],
+      "table": {
+        "headers": ["Platform & Plan", "Annual / Mo (Yr Total)", "Monthly / Mo (12-Mo Total)", "Monthly Savings", "Annual Savings", "Discount %", "Renewal / Lock-In Watchout"],
+        "rows": [
+          ["Shopify Basic", "$29.00 ($348.00/yr)", "$39.00 ($468.00/yr)", "$10.00", "$120.00", "25.6%", "Check app add-ons billed monthly alongside annual base"],
+          ["BigCommerce Standard (yr-1 promo)", "$19.50 ($234.00 yr-1)", "$39.00 ($468.00/yr)", "$19.50", "$234.00", "50.0% (yr-1)", "Promo expires after year 1; 3-yr total is $1,170 vs $702 naive"],
+          ["Squarespace Commerce Basic", "$19.00 ($228.00/yr)", "$25.00 ($300.00/yr)", "$6.00", "$72.00", "24.0%", "2.0% online store tx fee still applies on Basic"],
+          ["Sellfy Starter", "$22.00 ($264.00/yr)", "$29.00 ($348.00/yr)", "$7.00", "$84.00", "24.1%", "Confirm annual sales limit on live plan tier"],
+          ["SendOwl Launch", "$32.50 ($390.00/yr)", "$39.00 ($468.00/yr)", "$6.50", "$78.00", "16.7%", "$10K/yr cap makes annual prepay risky if sales jump mid-year"],
+          ["Weebly Personal", "$13.00 ($156.00/yr)", "$16.00 ($192.00/yr)", "$3.00", "$36.00", "18.8%", "Entry tier focuses on custom domain; check Pro $15/$20 for store extras"],
+          ["Weebly Professional", "$15.00 ($180.00/yr)", "$20.00 ($240.00/yr)", "$5.00", "$60.00", "25.0%", "Smallest dollar gap ($5/mo) makes monthly testing low-cost"],
+          ["Duda eCommerce Basic", "$19.00 ($228.00/yr)", "$25.00 ($300.00/yr)", "$6.00", "$72.00", "24.0%", "Agency-friendly site builder; confirm multi-site scaling"],
+          ["Duda eCommerce Team", "$29.00 ($348.00/yr)", "$39.00 ($468.00/yr)", "$10.00", "$120.00", "25.6%", "Saves $600/yr across 5 separate Team accounts"],
+          ["Duda eCommerce Agency", "$52.00 ($624.00/yr)", "$69.00 ($828.00/yr)", "$17.00", "$204.00", "24.6%", "Largest steady-state dollar discount per account in set"]
+        ]
+      }
+    },
+    {
+      "heading": "7. Creator and Digital-Product Platforms vs. Full DTC Storefronts",
+      "paragraphs": [
+        "Choosing between a creator-oriented platform and a full direct-to-consumer (DTC) storefront is rarely about entry price — most paid options sit within $15 to $42 per month. The decision hinges on product format, inventory logistics, email marketing bundling, scaling ceiling, and ecosystem depth for shipping, returns, subscriptions, and B2B wholesale.",
+        "Creator and digital-product tools — Gumroad, Podia, Sellfy, SendOwl, Cartloom, Fourthwall, and Big Cartel — optimize for fast launches, downloadable assets, courses, newsletters, artist merch drops, and compact catalogs. Podia Mover ($42.00/mo, $504.00/yr) explicitly bundles up to 100 email subscribers, scaling to Shaker at $84.00/mo ($1,008.00/yr). SendOwl Launch ($32.50/mo annual) focuses on secure digital checkout up to $10,000 per year before stepping up sharply to business plans starting at $299.00 per month ($200,000 per year). Fourthwall (Free $0/mo, Pro $15.00/mo) pairs creator storefronts with catalog tools and annual shop credits. Big Cartel (Free $0/mo, Platinum $15.00/mo, Diamond $30.00/mo) serves independent makers and artists needing clean, low-overhead shops.",
+        "Full DTC and multi-purpose web/agency storefronts — Shopify, BigCommerce, Squarespace Commerce, Wix eCommerce, Webflow Ecommerce, Volusion, Duda eCommerce, and Weebly — emphasize physical fulfillment, SKU variants, multi-tier growth ladders, design control, or agency client management. Shopify offers the widest verified published ladder: Basic ($29/$39), Grow ($89), Advanced ($359), and Plus (from $2,300/mo). Wix eCommerce lists Core ($29.77 promo), Business ($39.77), and Business Elite ($159.77), while carefully separating its non-commerce Light plan ($17.00/mo) so buyers do not underbudget checkout needs. BigCommerce scales across Core, Growth, and Scale annual sales bands. Duda targets agencies with Basic ($19/$25), Team ($29/$39), and Agency ($52/$69) plans.",
+        "Migration cost is the silent tiebreaker. Launching on Gumroad or SendOwl is effortless for day-one digital validation, yet physical brands that expect to add subscriptions, returns portals, multi-warehouse fulfillment, or B2B wholesale accounts within 12 to 18 months often spend far more re-platforming than they saved during months one through six on a cheaper creator tool."
+      ],
+      "bullets": [
+        "Watch the Wix Light trap: Wix Light ($17.00/mo) is non-commerce. Budget Wix Core ($29.77/mo promo) or Business ($39.77/mo) as the real e-commerce baseline.",
+        "Watch the SendOwl tier cliff: Launch ($32.50/mo annual) handles up to $10K/yr; business plans begin at $299.00/mo ($200K/yr) — confirm interim tiers directly with SendOwl before scaling digital sales past $833/mo.",
+        "Watch Podia's subscriber meter: Mover ($42/mo) includes up to 100 email subscribers, so list growth alone may move you toward Shaker ($84/mo, $1,008/yr).",
+        "Independent artist and print-drop catalogs thrive on Big Cartel (Platinum $15, Diamond $30) or Fourthwall (Free $0, Pro $15) without paying enterprise SaaS overhead.",
+        "Brands projecting >$50K/mo GMV should compare Shopify Advanced ($359/mo) and BigCommerce Growth/Scale bands rather than entry-tier teaser rates."
+      ],
+      "table": {
+        "headers": ["Segment", "Platform", "Primary Product Fit", "Verified Entry Tier", "Verified Upper Published Tiers", "Main Scaling Bottleneck"],
+        "rows": [
+          ["Creator / Digital", "Gumroad", "E-books, templates, quick launches", "$0/mo + 10% + $0.50", "Single flat take-rate card", "Fee reaches 10.2%–13.3% of gross sales"],
+          ["Creator / Digital", "Sellfy", "Digital downloads & simple merch", "$22/mo ann ($29 mo)", "0% platform tx fee", "Confirm live annual sales ceiling before scaling"],
+          ["Creator / Digital", "SendOwl", "Embedded digital delivery links", "$32.50/mo ann ($39 mo)", "Business from $299/mo ($200K/yr)", "Entry cap is just $10K/yr ($833/mo avg)"],
+          ["Creator / Digital", "Podia", "Courses, coaching, digital + email", "$42/mo ($504/yr)", "Shaker $84/mo ($1,008/yr)", "100 email subscriber ceiling on Mover"],
+          ["Creator / Digital", "Cartloom", "Lightweight responsive digital cart", "Free $0 / Plus $24.95/mo", "Pro $39.95/mo", "Smaller ecosystem for complex physical logistics"],
+          ["Creator / Merch", "Big Cartel", "Indie artists, small physical drops", "Free $0 / Platinum $15/mo", "Diamond $30/mo", "Built for compact catalogs, not huge SKU trees"],
+          ["Creator / Merch", "Fourthwall", "Creator merch & fan shops", "Free $0 / Pro $15/mo", "Pro includes annual shop credits", "Verify fulfillment/catalog limits on custom merch"],
+          ["Full DTC", "Shopify", "General DTC, omnichannel, global", "$29/mo ann ($39 mo)", "Grow $89, Advanced $359, Plus $2,300+", "Paid app stack & Plus jump from $359 to $2,300+"],
+          ["Full DTC", "BigCommerce", "Multi-SKU DTC & mid-market", "$19.50/mo yr-1 ($39 reg)", "Core / Growth / Scale sales bands", "Yr-1 promo doubles in yr-2; sales-band jumps"],
+          ["Full DTC", "Volusion", "Compact physical goods stores", "$35/mo ($50K/yr cap)", "Bands at $100K, $400K, unlimited", "100-product & $50K GMV limit on Personal"],
+          ["Web + Store", "Squarespace", "Design-led brands & services", "$19/mo ann ($25 mo)", "Core $29, Plus $49, Advanced $99", "2.0% online store tx fee on Basic tier"],
+          ["Web + Store", "Wix eCommerce", "SMB sites adding store checkout", "$29.77/mo Core promo", "Business $39.77, Elite $159.77", "Light ($17/mo) excludes e-commerce"],
+          ["Web + Store", "Webflow Ecom", "Custom visual design storefronts", "$15/mo Starter Entry", "Dedicated e-comm add-ons higher", "Entry site fee excludes active store add-on tiers"],
+          ["Web + Store", "Weebly", "Simple budget starter stores", "$13/mo ann ($16 mo)", "Professional $15 ann / $20 mo", "Basic feature depth for high-volume DTC ops"],
+          ["Agency Build", "Duda eCommerce", "Agencies managing client stores", "$19/mo ann ($25 mo)", "Team $29/$39, Agency $52/$69", "Multi-site agency tooling outweighs single-store extras"]
+        ]
+      }
+    },
+    {
+      "heading": "8. Quote-Tier Landscape and Procurement Checklist Before Signing",
+      "paragraphs": [
+        "Even inside the storefront category — historically the most transparent tier of e-commerce software — 23 out of 38 platforms (60.5 percent) publish no verifiable USD entry rate card on their public pricing page. That custom-quote majority includes enterprise suites (Adobe Commerce, Salesforce Commerce Cloud, VTEX), omnichannel POS-linked systems (Square Online, Lightspeed eCom, Ecwid by Lightspeed), hosted open-source options (Shopware Cloud, PrestaShop, Woo.com), and regional commerce vendors (Shoplazza).",
+        "When buyers evaluate quote-only vendors against the 15 transparent rate cards above, the smartest negotiation strategy is asking every sales team to quote on the same normalized schedule: base platform fee (year one and renewal year two/three), transaction surcharge if using a third-party gateway, sales-band or SKU upgrade triggers, included staff seats, and estimated annual card processing rate.",
+        "ShopMerganser also tracks 12 verified clean-SPDX open-source commerce repositories (196,963 combined GitHub stars) and offers a $12 one-time Pro Excel workbook (five sheets: Inputs, Model, Categories, OpenSource, and Catalog) for teams that want to plug in their exact GMV, AOV, and renewal assumptions offline. Vendors seeking highlighted placement in the directory can purchase a $29 one-time featured listing (48-hour review, verified badge, and dofollow link).",
+        "Before issuing final sign-off on any storefront contract, review the eight verification items in the table below. Skipping even one check — such as annual GMV band overages or promotional year-two jumps — routinely produces 30 to 100 percent unplanned cost variance inside the first 18 months."
+      ],
+      "bullets": [
+        "Ask every quote-only vendor for written year-two and year-three renewal caps, never just year-one onboarding incentives.",
+        "Confirm whether sales-band upgrades (BigCommerce, Volusion, SendOwl) apply automatically when trailing 12-month GMV crosses the ceiling or only at annual renewal.",
+        "Verify PCI-DSS scope, tax-nexus calculation responsibility, and merchant underwriting terms separately from software licensing; storefront pricing pages do not certify legal or payment compliance.",
+        "Keep clean product CSV, customer, and order export paths verified before committing to annual prepayments so switching costs remain bounded.",
+        "Cross-reference sister ShopMerganser guides before committing if your roadmap includes subscriptions, returns automation, headless APIs, or B2B wholesale portals."
+      ],
+      "table": {
+        "headers": ["Procurement Check", "Question to Confirm in Writing", "Verified Risk Example from 2026 Data", "Decision Owner"],
+        "rows": [
+          ["Year-2 renewal price", "What is the exact non-promotional monthly and annual rate after month 12?", "BigCommerce Standard rises from $19.50/mo promo to $39.00/mo regular (+$234/yr)", "Finance / Procurement"],
+          ["External gateway fee", "Does using a preferred third-party processor trigger a % surcharge?", "Squarespace Basic levies 2.0% online store tx fee alongside card fees", "Finance / Payments"],
+          ["Annual GMV band cap", "At what rolling 12-month GMV are we forced into the next tier?", "SendOwl Launch caps at $10K/yr; Volusion Personal caps at $50K/yr", "Operations / Finance"],
+          ["Non-commerce decoy tiers", "Does the quoted entry plan actually support live checkout and cart?", "Wix Light ($17/mo) is non-commerce; Webflow $15/mo is Starter Site/Entry", "Product / E-Commerce Lead"],
+          ["Audience / SKU meters", "Do email subscriber counts or SKU caps trigger paid upgrades?", "Podia Mover ($42/mo) caps at 100 email subscribers; Volusion Personal at 100 products", "Marketing / Merchandising"],
+          ["Card-rate parity", "Are domestic, international, debit, and Amex rates priced separately?", "Baseline 2.9% + $0.30 cited by Shopify/Squarespace covers standard online card rates", "Payments / CFO"],
+          ["Enterprise quote cliff", "What features require jumping to mid-market or enterprise contracts?", "Shopify jumps from Advanced ($359/mo) to Plus (from $2,300/mo)", "CTO / VP Commerce"],
+          ["Compliance boundary", "Who owns PCI-DSS attestation, sales-tax nexus filing, and underwriting?", "Software rate cards exclude legal tax advice, PCI certification, and underwriting approval", "Legal / Compliance"]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which storefront has the lowest verified monthly base fee in 2026?",
+      "a": "Among paid plans with verified USD rate cards as of December 25, 2026, Weebly Personal is the lowest at $13.00 per month billed annually ($16.00 monthly). Big Cartel Platinum, Fourthwall Pro, and Webflow Ecommerce Starter Site/Entry follow at $15.00 per month, though Webflow's $15.00 entry excludes dedicated e-commerce add-ons. Five platforms — Big Cartel, Weebly, Cartloom (Play), Fourthwall, and Gumroad — offer $0 starting tiers, with Gumroad charging 10.0 percent plus $0.50 per direct sale."
+    },
+    {
+      "q": "Why does Shopify Basic look more expensive than BigCommerce or Sellfy on a headline table?",
+      "a": "Shopify Basic's verified rate card lists $29.00 per month annually ($39.00 monthly) alongside the 2.9 percent plus $0.30 online card processing rate. Many competitors list 0 percent platform transaction fees while omitting credit-card processing from their headline rate card. When you add the same 2.9 percent plus $0.30 baseline card fee to BigCommerce Standard regular ($39.00) or Sellfy Starter ($22.00) at $10,000 monthly GMV ($50 AOV), Shopify Basic annual ($379.00) sits right in the middle between Sellfy ($372.00) and BigCommerce regular ($389.00)."
+    },
+    {
+      "q": "At exactly what monthly sales should a creator move off Gumroad?",
+      "a": "Using the verified 2.9 percent plus $0.30 baseline card rate for alternatives and a $50 average order value, Gumroad ($0 + 10.0% + $0.50) breaks even with Big Cartel Platinum or Fourthwall Pro ($15/mo) at $200.00 per month (4 orders), Sellfy Starter annual ($22/mo) at $293.33, Shopify Basic annual ($29/mo) at $386.67, SendOwl Launch annual ($32.50/mo) at $433.33, Shopify Basic monthly ($39/mo) at $520.00, and Podia Mover ($42/mo) at $560.00. At lower AOV ($25), break-even arrives even faster — $367.09 per month versus Shopify Basic annual."
+    },
+    {
+      "q": "How much does Squarespace Commerce Basic's 2.0 percent transaction fee actually cost?",
+      "a": "Every $1,000 of monthly GMV triggers $20.00 in Squarespace Basic's 2.0 percent online store transaction fee on top of standard card processing (from 2.9 percent plus $0.30). That equals $200.00 per month ($2,400.00 per year) at $10,000 GMV and $2,000.00 per month ($24,000.00 per year) at $100,000 GMV. Because of that surcharge, Squarespace Basic annual ($19.00 + 2.0%) crosses Shopify Basic annual ($29.00) at exactly $500.00 per month in GMV. Verify directly on Squarespace's pricing page whether Core ($29), Plus ($49), or Advanced ($99) lowers or removes that fee."
+    },
+    {
+      "q": "Does BigCommerce Standard really cost $19.50 per month long term?",
+      "a": "No. ShopMerganser's December 25, 2026 verification records $19.50 per month ($234.00/yr) as BigCommerce's published 50 percent first-year annual promotional rate. The regular rate is $39.00 per month ($468.00/yr). A store staying on Standard for 36 months pays $1,170.00 total ($234 in year one plus $468 in years two and three), not $702.00. BigCommerce also scales into Core, Growth, and Scale tiers as annual sales grow."
+    },
+    {
+      "q": "Which verified entry plans impose strict annual GMV or subscriber caps?",
+      "a": "Three caps stand out in the verified rate cards: SendOwl Launch ($32.50/mo annual, $39.00/mo monthly) limits sellers to $10,000 in annual sales ($833.33/mo average), with business plans starting at $299.00/mo ($200,000/yr); Volusion Personal ($35.00/mo) caps stores at $50,000 annual GMV ($4,166.67/mo average) and 100 products, scaling next to $100K, $400K, and unlimited bands; and Podia Mover ($42.00/mo, $504/yr) limits email lists to 100 subscribers before stepping up to higher plans such as Shaker ($84.00/mo)."
+    },
+    {
+      "q": "When should a buyer pick monthly billing over annual billing?",
+      "a": "Annual billing cuts steady-state base fees by 16.7 to 25.6 percent ($36 to $204 per year per store across verified dual-billed platforms, plus BigCommerce's 50 percent year-one promo). However, monthly billing is smarter for 60-to-90-day product validation tests, seasonal pop-up stores, or uncertain platform migrations where losing unused prepaid months would exceed the $3 to $17 monthly savings."
+    },
+    {
+      "q": "Why are 23 out of 38 storefront platforms listed as quote-only in ShopMerganser?",
+      "a": "Enterprise and omnichannel commerce vendors — such as Adobe Commerce, Salesforce Commerce Cloud, VTEX, Lightspeed eCom, and Shopware Cloud — tailor pricing to annual GMV, store count, ERP integration needs, hosting region, and support SLAs rather than publishing a flat USD card. Those 23 quote-only vendors represent 60.5 percent of the storefront directory, underscoring why normalizing proposals against the 15 public rate cards gives buyers stronger bargaining power before discovery calls."
+    },
+    {
+      "q": "How does Shopify pricing escalate past Basic?",
+      "a": "ShopMerganser's verified December 25, 2026 rate card lists Shopify Basic at $29.00/mo annual ($39.00/mo monthly), Grow at $89.00/mo, Advanced at $359.00/mo, and Plus starting from $2,300.00/mo. Notice the large step from Advanced ($359/mo) to Plus ($2,300+/mo) — an additional $1,941.00+ per month ($23,292+/yr) in base platform license fees alone, which typically pays off only once higher transaction volume, multi-store operations, B2B features, or checkout customization offset the fixed jump."
+    },
+    {
+      "q": "Does a published storefront rate card cover PCI-DSS certification, tax compliance, or merchant approval?",
+      "a": "No. Published pricing pages describe software license tiers and baseline card rates only. They do not serve as PCI-DSS compliance attestation, sales-tax nexus legal advice, or guaranteed merchant underwriting approval. Merchants selling regulated goods, operating across state or country borders, or handling high chargeback categories must confirm underwriting terms with their payment processor and seek qualified tax or legal guidance."
+    }
+  ],
+  "sources": [
+    { "label": "Shopify Pricing", "url": "https://www.shopify.com/pricing" },
+    { "label": "BigCommerce Essentials Pricing", "url": "https://www.bigcommerce.com/essentials/pricing/" },
+    { "label": "Squarespace Pricing", "url": "https://www.squarespace.com/pricing" },
+    { "label": "Wix Plans & Pricing", "url": "https://www.wix.com/plans" },
+    { "label": "Webflow Pricing", "url": "https://webflow.com/pricing" },
+    { "label": "Volusion Pricing", "url": "https://www.volusion.com/pricing" },
+    { "label": "Sellfy Pricing", "url": "https://sellfy.com/pricing/" },
+    { "label": "SendOwl Pricing", "url": "https://www.sendowl.com/pricing" },
+    { "label": "Gumroad Pricing", "url": "https://gumroad.com/pricing" },
+    { "label": "Podia Pricing", "url": "https://www.podia.com/pricing" },
+    { "label": "Big Cartel Pricing", "url": "https://www.bigcartel.com/pricing" },
+    { "label": "Weebly Pricing", "url": "https://www.weebly.com/pricing" },
+    { "label": "Duda Pricing", "url": "https://www.duda.co/pricing" },
+    { "label": "Cartloom Pricing", "url": "https://www.cartloom.com/pricing" },
+    { "label": "Fourthwall Pricing", "url": "https://fourthwall.com/pricing" }
+  ]
+}

@@ -1,0 +1,445 @@
+{
+  "slug": "open-source-ecommerce-engines-audit-2026",
+  "title": "Open-Source Ecommerce Engines Audit 2026: 12 Clean-SPDX Repositories, License Terms, and Maintenance Risks",
+  "subtitle": "A verified benchmark of all 12 clean-SPDX GitHub commerce repositories totaling 196,963 stars, comparing SPDX obligations, push freshness relative to 2026-12-25, core stacks, and managed commercial alternatives.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. Not PCI-DSS compliance certification, sales-tax nexus legal advice, or merchant underwriting approval. Open-source license notes summarize published SPDX terms for informational context only and do not constitute legal advice. Confirm card processing rates, license obligations, and binding contracts directly with vendors and qualified counsel.",
+  "sections": [
+    {
+      "heading": "Audit Scope: 12 Clean-SPDX Engines Inside the 168-Platform Benchmark",
+      "paragraphs": [
+        "ShopMerganser catalogs 168 ecommerce platforms across 5 categories as of 2026-12-25: storefronts (38), subscriptions-upsell (37), headless-commerce (34), returns-postpurchase (32), and b2b-wholesale (27). Broken down by pricing model, 28 platforms publish commercial USD rates, 10 publish freemium tiers, 118 sit behind custom enterprise quotes, and exactly 12 are clean-SPDX open-source GitHub repositories — all grouped inside the headless-commerce category alongside managed engines like Medusa Cloud, Swell, and Crystallize. Together, those 12 repositories hold 196,963 GitHub stars as verified on 2026-12-25.",
+        "This audit covers every single one of those 12 verified clean-SPDX repositories with zero omissions: woocommerce/woocommerce, magento/magento2, spree/spree, solidusio/solidus, bagisto/bagisto, Sylius/Sylius, evershopcommerce/evershop, mercurjs/mercur, shopware/shopware, cezerin/cezerin, reactioncommerce/reaction, and macrozheng/mall. Only repositories carrying an unambiguous, machine-readable SPDX license identifier recognized on GitHub are included in the 12-repository pool. Every star count, SPDX tag, and last-push timestamp below matches ShopMerganser's 2026-12-25 verification snapshot verbatim.",
+        "Open source removes upfront software license rent ($0/mo), yet it does not mean zero risk or zero cost. License type dictates whether modified code distributed to others or hosted as a service triggers source-code disclosure terms. Last-push freshness flags stalled or ended projects before engineering teams commit to them — most critically reactioncommerce/reaction (which explicitly notes project discontinuation and last pushed on 2026-03-01) and cezerin/cezerin (last pushed on 2024-06-12, 926 days prior to this audit). Use the tables below to separate actively maintained engines with permissive terms from higher-obligation or inactive codebases."
+      ],
+      "bullets": [
+        "Exact verified repository count: 12 clean-SPDX GitHub repositories totaling 196,963 stars on 2026-12-25.",
+        "Catalog share: 12 open-source entries represent 7.14% of all 168 cataloged platforms and 24.0% of the 50 priced-plus-OSS entries (28 commercial + 10 freemium + 12 OSS).",
+        "Explicit discontinuation flag: reactioncommerce/reaction (12,389 stars, GPL-3.0, pushed 2026-03-01) explicitly notes project discontinuation and must not be treated as an active greenfield choice.",
+        "Staleness flag: cezerin/cezerin (2,016 stars, MIT, pushed 2024-06-12) has gone 926 days without a recorded repository push relative to 2026-12-25.",
+        "Zero legal-advice claim: license summaries describe published SPDX obligations factually for early screening; confirm commercial use rules with qualified legal counsel."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Display Name",
+          "SPDX License",
+          "GitHub Stars",
+          "Share of 196,963",
+          "Last Pushed",
+          "Days Since Push",
+          "Audit Status"
+        ],
+        "rows": [
+          ["macrozheng/mall", "macrozheng/mall", "Apache-2.0", "85,130", "43.22%", "2026-09-15", "101", "Moderate gap (3+ mo)"],
+          ["bagisto/bagisto", "Bagisto", "MIT", "28,632", "14.54%", "2026-12-24", "1", "Active (<=8 days)"],
+          ["spree/spree", "Spree Commerce", "BSD-3-Clause", "15,903", "8.07%", "2026-12-24", "1", "Active (<=8 days)"],
+          ["reactioncommerce/reaction", "Reaction Commerce", "GPL-3.0", "12,389", "6.29%", "2026-03-01", "299", "Project discontinued"],
+          ["magento/magento2", "Magento Open Source", "OSL-3.0", "12,250", "6.22%", "2026-12-17", "8", "Active (<=8 days)"],
+          ["woocommerce/woocommerce", "WooCommerce OSS", "GPL-2.0", "10,643", "5.40%", "2026-12-25", "0", "Active (same day)"],
+          ["evershopcommerce/evershop", "EverShop", "GPL-3.0", "10,601", "5.38%", "2026-12-01", "24", "Active (<=30 days)"],
+          ["Sylius/Sylius", "Sylius", "MIT", "8,587", "4.36%", "2026-12-25", "0", "Active (same day)"],
+          ["solidusio/solidus", "Solidus", "BSD-3-Clause", "5,352", "2.72%", "2026-12-23", "2", "Active (<=8 days)"],
+          ["shopware/shopware", "Shopware Community", "MIT", "3,493", "1.77%", "2026-12-25", "0", "Active (same day)"],
+          ["cezerin/cezerin", "Cezerin", "MIT", "2,016", "1.02%", "2024-06-12", "926", "Stale (2.5+ years)"],
+          ["mercurjs/mercur", "Mercur", "MIT", "1,967", "1.00%", "2026-12-23", "2", "Active (<=8 days)"]
+        ]
+      }
+    },
+    {
+      "heading": "Star Concentration Analysis: Why 196,963 Stars Require Distribution Context",
+      "paragraphs": [
+        "Headline totals like 196,963 GitHub stars often mislead non-technical buyers into treating stars as a proxy for Western merchant market share or active production deployments. In reality, this 12-repository pool exhibits extreme top-heavy skew. One single repository — macrozheng/mall (85,130 stars, Apache-2.0, Spring Boot and MyBatis suite) — accounts for 43.22% of the entire star sum by itself. Combined with bagisto/bagisto (28,632 stars, 14.54%), the top 2 repositories hold 113,762 stars, or 57.76% of the entire 12-project pool. The top 5 repositories (adding spree/spree, reactioncommerce/reaction, and magento/magento2) capture 154,304 stars, or 78.34%.",
+        "That skew creates a wide gap between mean and median popularity. The arithmetic mean across all 12 repositories is 16,413.6 stars, yet 10 of the 12 engines sit below that average. The true median sits at 10,622.0 stars — the midpoint between evershopcommerce/evershop (10,601 stars) and woocommerce/woocommerce (10,643 stars). The case of WooCommerce OSS is especially striking: although WooCommerce is broadly recognized across WordPress stores, its GitHub mirror holds 10,643 stars (5.40% of the pool), roughly one-eighth of macrozheng/mall's star total, partly because WordPress merchants install packaged releases rather than starring source code on GitHub.",
+        "Adjusting the pool for lifecycle status also refines the usable benchmark. Excluding discontinued reactioncommerce/reaction (12,389 stars) trims the remaining 11-repo total to 184,574 stars. Further excluding stale cezerin/cezerin (2,016 stars) leaves 10 active or recently maintained repositories holding 182,558 stars. Excluding outlier macrozheng/mall leaves 11 repositories totaling 111,833 stars — a much clearer baseline when comparing international DTC, B2B, and headless commerce frameworks."
+      ],
+      "bullets": [
+        "Total sum check: 85,130 + 28,632 + 15,903 + 12,389 + 12,250 + 10,643 + 10,601 + 8,587 + 5,352 + 3,493 + 2,016 + 1,967 = 196,963 stars.",
+        "Single-repo skew: macrozheng/mall alone equals 43.22% of all stars (nearly 8.0x woocommerce/woocommerce and 43.3x mercurjs/mercur).",
+        "Rounded individual percentages in Table 1 sum to 99.99% due solely to two-decimal rounding across 12 entries.",
+        "GitHub stars signal developer bookmarking and tutorial interest — never verified GMV, store count, plugin revenue, or production SLA quality."
+      ],
+      "table": {
+        "headers": [
+          "Pool / Concentration Slice",
+          "Repositories Included",
+          "Repo Count",
+          "Total Stars",
+          "Share of 196,963",
+          "Interpretation Note"
+        ],
+        "rows": [
+          ["Full Verified Clean-SPDX Pool", "All 12 repos", "12", "196,963", "100.00%", "Exact 2026-12-25 ShopMerganser OSS total"],
+          ["Top 1 Repository", "macrozheng/mall", "1", "85,130", "43.22%", "Single Apache-2.0 Spring Boot outlier"],
+          ["Top 2 Repositories", "mall + bagisto", "2", "113,762", "57.76%", "Over half of all stars sit in 2 projects"],
+          ["Top 5 Repositories", "mall, bagisto, spree, reaction, magento2", "5", "154,304", "78.34%", "Includes discontinued reactioncommerce/reaction"],
+          ["Pool Excluding macrozheng/mall", "11 non-mall repos", "11", "111,833", "56.78%", "Removes single-repo skew for framework comparison"],
+          ["Pool Excluding Discontinued Repo", "Excludes reactioncommerce/reaction", "11", "184,574", "93.71%", "Removes 12,389 discontinued stars"],
+          ["Pool Excluding Discontinued & Stale", "Excludes reaction + cezerin", "10", "182,558", "92.69%", "Active or pushed within 2026-09 to 2026-12"],
+          ["Active Within 30 Days (<=30d)", "8 repos (<=8d) + evershop (24d)", "9", "97,428", "49.47%", "Under half of total stars but 75% of repo count"],
+          ["Active Within 8 Days (<=8d)", "woo, magento2, spree, solidus, bagisto, sylius, mercur, shopware", "8", "86,827", "44.08%", "Highest verified commit freshness as of 2026-12-25"],
+          ["Mean / Median Stars (12 repos)", "Arithmetic mean vs. #6/#7 midpoint", "12", "16,413.6 / 10,622.0", "n/a", "Mean is 54.5% higher than median due to skew"]
+        ]
+      }
+    },
+    {
+      "heading": "SPDX License Distribution: Permissive vs. Copyleft Shares",
+      "paragraphs": [
+        "Across all 12 verified clean-SPDX repositories, 6 distinct SPDX license identifiers appear: 3 permissive licenses (Apache-2.0, MIT, BSD-3-Clause) and 3 copyleft licenses (GPL-2.0, GPL-3.0, OSL-3.0). Counted by number of projects, permissive licenses dominate 8 to 4 (66.7% vs. 33.3%). Counted by GitHub stars across the full 196,963-star pool, permissive licenses represent 151,080 stars (76.70%), while copyleft licenses hold 45,883 stars (23.30%).",
+        "Removing macrozheng/mall (85,130 stars, Apache-2.0) shifts the license picture substantially. Across the remaining 11 repositories totaling 111,833 stars, permissive projects drop to 65,950 stars (58.97%): MIT leads with 5 repositories totaling 44,695 stars (39.97% of the ex-mall pool), followed by BSD-3-Clause with 2 repositories totaling 21,255 stars (19.01%). Copyleft rises to 45,883 stars (41.03% of the ex-mall pool): GPL-3.0 holds 22,990 stars (20.56%, split across evershopcommerce/evershop and discontinued reactioncommerce/reaction), OSL-3.0 holds 12,250 stars (10.95%, magento/magento2), and GPL-2.0 holds 10,643 stars (9.52%, woocommerce/woocommerce).",
+        "That split reflects how modern commerce vendors select licenses for developer ecosystems. Agencies and SaaS builders frequently favor MIT or BSD-3-Clause frameworks (bagisto/bagisto, Sylius/Sylius, shopware/shopware, mercurjs/mercur, spree/spree, solidusio/solidus) because proprietary extensions and white-label storefront deployments carry lower source-disclosure friction than copyleft licenses. Conversely, established ecosystems like woocommerce/woocommerce (GPL-2.0, matching WordPress core) and magento/magento2 (OSL-3.0) rely on copyleft provisions to keep core modifications open when redistributed or externally deployed."
+      ],
+      "bullets": [
+        "Permissive group (8 repos, 151,080 stars, 76.70%): Apache-2.0 (1 repo, 85,130), MIT (5 repos, 44,695), BSD-3-Clause (2 repos, 21,255).",
+        "Copyleft group (4 repos, 45,883 stars, 23.30%): GPL-3.0 (2 repos, 22,990), OSL-3.0 (1 repo, 12,250), GPL-2.0 (1 repo, 10,643).",
+        "MIT is the single most common license by project count (5 of 12 repositories), including 4 actively maintained engines pushed within 2 days of 2026-12-25.",
+        "BSD-3-Clause is concentrated exclusively in the two Ruby-ecosystem engines: spree/spree (15,903 stars) and solidusio/solidus (5,352 stars)."
+      ],
+      "table": {
+        "headers": [
+          "SPDX License",
+          "License Category",
+          "Repo Count",
+          "Total Stars",
+          "Share of 196,963",
+          "Share Ex-mall (111,833)",
+          "Verified Repositories"
+        ],
+        "rows": [
+          ["Apache-2.0", "Permissive", "1", "85,130", "43.22%", "0.00% (excluded)", "macrozheng/mall"],
+          ["MIT", "Permissive", "5", "44,695", "22.69%", "39.97%", "bagisto/bagisto, Sylius/Sylius, shopware/shopware, cezerin/cezerin, mercurjs/mercur"],
+          ["GPL-3.0", "Strong Copyleft", "2", "22,990", "11.67%", "20.56%", "reactioncommerce/reaction (discontinued), evershopcommerce/evershop"],
+          ["BSD-3-Clause", "Permissive", "2", "21,255", "10.79%", "19.01%", "spree/spree, solidusio/solidus"],
+          ["OSL-3.0", "Network-Scope Copyleft", "1", "12,250", "6.22%", "10.95%", "magento/magento2"],
+          ["GPL-2.0", "Strong Copyleft", "1", "10,643", "5.40%", "9.52%", "woocommerce/woocommerce"]
+        ]
+      }
+    },
+    {
+      "heading": "Factual SPDX License Obligations Summary (Informational Only, Not Legal Advice)",
+      "paragraphs": [
+        "Every SPDX identifier in Table 3 represents a formal legal text granting specific permissions alongside specific conditions. The comparison in Table 4 summarizes widely published factual terms of those 6 SPDX licenses solely to help technical buyers and finance teams recognize which questions to raise during legal review. It does not constitute legal advice, copyright clearance, or an opinion on any specific merchant deployment, SaaS wrapper, or proprietary plugin architecture.",
+        "The sharpest practical distinction between permissive licenses (MIT, BSD-3-Clause, Apache-2.0) and copyleft licenses (GPL-2.0, GPL-3.0, OSL-3.0) involves derivative-work and modification-disclosure obligations. Under MIT, BSD-3-Clause, and Apache-2.0, recipients are generally permitted to use, modify, and redistribute software inside proprietary commercial offerings provided original copyright notices, license text, and (for Apache-2.0) NOTICE files and state-change markings remain intact. Apache-2.0 additionally includes an explicit patent grant clause and termination provision if a licensee initiates patent litigation over the work, while BSD-3-Clause includes a non-endorsement clause barring use of contributor names for promotion without permission.",
+        "By contrast, copyleft licenses require reciprocal sharing under specific triggers. Under GPL-2.0 and GPL-3.0, distributing covered software or derivative works generally requires releasing corresponding source code under the same GPL terms; GPL-3.0 adds explicit patent licensing language and anti-tivoization provisions not present in GPL-2.0. Crucially for hosted web stores and ecommerce SaaS operators, OSL-3.0 (used by magento/magento2) explicitly defines external deployment over a computer network — including providing modified software to remote users as a hosted service — as a trigger for offering the modified source code to those users. Because merchant storefronts, theme overrides, and marketplace extensions interact differently with core code, teams building proprietary SaaS platforms or reselling modified binaries should obtain review from qualified intellectual-property counsel."
+      ],
+      "bullets": [
+        "Internal single-merchant store vs. redistributed SaaS: obligations differ dramatically when you only run your own store versus packaging code for paying third-party merchants.",
+        "Notice preservation still matters under permissive terms: removing copyright headers from MIT, BSD-3-Clause, or Apache-2.0 files violates published license conditions.",
+        "GPL-2.0 vs. GPL-3.0 compatibility: check exact license tags across every installed extension, theme, and library — ShopMerganser verifies the core repository SPDX only, not third-party plugins.",
+        "Always consult the canonical SPDX license text and qualified legal counsel before building commercial proprietary products on top of GPL-2.0, GPL-3.0, or OSL-3.0 codebases."
+      ],
+      "table": {
+        "headers": [
+          "SPDX Identifier",
+          "Commercial Use Permitted",
+          "Notice / Attribution Required",
+          "Source Disclosure Trigger (Factual Summary)",
+          "Explicit Patent Clause",
+          "Key Additional Clause"
+        ],
+        "rows": [
+          [
+            "MIT",
+            "Yes (subject to notice)",
+            "Yes (copyright + license text)",
+            "No reciprocal disclosure requirement on proprietary forks/modifications",
+            "No explicit patent grant clause",
+            "Provided as-is without warranty; minimal short text"
+          ],
+          [
+            "BSD-3-Clause",
+            "Yes (subject to notice)",
+            "Yes (copyright + disclaimer)",
+            "No reciprocal disclosure requirement on proprietary forks/modifications",
+            "No explicit patent grant clause",
+            "Non-endorsement clause restricts using contributor names for promotion"
+          ],
+          [
+            "Apache-2.0",
+            "Yes (subject to notice)",
+            "Yes (license, NOTICE, change log)",
+            "No reciprocal disclosure requirement; must document modified files",
+            "Yes (explicit grant + defensive termination)",
+            "Does not grant trademark rights"
+          ],
+          [
+            "GPL-2.0",
+            "Yes (subject to copyleft)",
+            "Yes (copyright + license text)",
+            "Distribution of covered binaries/derivatives triggers GPL-2.0 source release",
+            "No explicit patent grant text",
+            "Classic WordPress ecosystem license; no network-only SaaS trigger text"
+          ],
+          [
+            "GPL-3.0",
+            "Yes (subject to copyleft)",
+            "Yes (copyright + license text)",
+            "Conveying covered/modified works triggers GPL-3.0 source release",
+            "Yes (explicit patent license grant)",
+            "Includes anti-tivoization and updated termination language"
+          ],
+          [
+            "OSL-3.0",
+            "Yes (subject to copyleft)",
+            "Yes (attribution + license notice)",
+            "External deployment over a network to users triggers source-code offer obligation",
+            "Yes (explicit patent grant + reciprocity)",
+            "Specifically addresses hosted/ASP deployments (review with counsel)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Maintenance Freshness and End-of-Life Risk Relative to 2026-12-25",
+      "paragraphs": [
+        "Open-source licensing cost ($0) turns into hidden technical debt immediately if upstream maintainers stop patching security advisories, payment-gateway SDK updates, or language runtime upgrades. Measuring days elapsed between each repository's verified pushedAt date and ShopMerganser's audit date (2026-12-25) divides the 12 projects into 5 clear maintenance tiers.",
+        "Tier 1 comprises 8 repositories pushed within 0 to 8 days of 2026-12-25, accounting for 86,827 stars (44.08% of total): woocommerce/woocommerce, Sylius/Sylius, and shopware/shopware (all pushed same-day on 2026-12-25, 0 days elapsed); bagisto/bagisto and spree/spree (2026-12-24, 1 day); solidusio/solidus and mercurjs/mercur (2026-12-23, 2 days); and magento/magento2 (2026-12-17, 8 days). Tier 2 adds evershopcommerce/evershop (pushed 2026-12-01, 24 days elapsed, 10,601 stars). Together, those 9 engines active within 30 days represent 75.0% of the repository list and 97,428 stars (49.47%).",
+        "The remaining 3 repositories warrant specific diligence notes. Tier 3 holds macrozheng/mall (pushed 2026-09-15, 101 days elapsed, 85,130 stars) — not abandoned, yet showing noticeably slower commit cadence than daily-active core engines. Tier 4 holds reactioncommerce/reaction (pushed 2026-03-01, 299 days elapsed, 12,389 stars), where the repository explicitly notes project discontinuation; teams running legacy Reaction instances should plan migrations rather than feature expansions, and greenfield projects should exclude it immediately. Tier 5 holds cezerin/cezerin (pushed 2024-06-12, 926 days elapsed, 2,016 stars) — over 2.5 years without a push, exposing adopters to unpatched Node.js and React dependencies unless maintained internally."
+      ],
+      "bullets": [
+        "Same-day push verification (0 days elapsed on 2026-12-25): woocommerce/woocommerce, Sylius/Sylius, and shopware/shopware.",
+        "Near-continuous pushes (1 to 8 days elapsed): bagisto/bagisto, spree/spree, solidusio/solidus, mercurjs/mercur, and magento/magento2.",
+        "Discontinued warning: reactioncommerce/reaction explicitly states discontinuation; do not interpret its 12,389 historical stars or 2026-03-01 push as active development.",
+        "Unmaintained-gap warning: cezerin/cezerin's 926-day silence since 2024-06-12 places full security patching and dependency upgrade burdens on the adopting merchant."
+      ],
+      "table": {
+        "headers": [
+          "Activity Tier",
+          "Age Window (vs 2026-12-25)",
+          "Repo Count",
+          "Combined Stars",
+          "Share of 196,963",
+          "Repositories and Push Dates",
+          "Maintenance Assessment"
+        ],
+        "rows": [
+          [
+            "Tier 1: Rapidly Active",
+            "0 to 8 days",
+            "8",
+            "86,827",
+            "44.08%",
+            "woocommerce (12-25), Sylius (12-25), shopware (12-25), bagisto (12-24), spree (12-24), solidus (12-23), mercur (12-23), magento2 (12-17)",
+            "Strong current upstream activity; verify release branches separately"
+          ],
+          [
+            "Tier 2: Monthly Active",
+            "9 to 30 days",
+            "1",
+            "10,601",
+            "5.38%",
+            "evershopcommerce/evershop (2026-12-01, 24d)",
+            "Active within 30-day window; monitor minor release frequency"
+          ],
+          [
+            "Tier 3: Quarterly Gap",
+            "31 to 180 days",
+            "1",
+            "85,130",
+            "43.22%",
+            "macrozheng/mall (2026-09-15, 101d)",
+            "Large star count but slower recent cadence; inspect open issue/PR lag"
+          ],
+          [
+            "Tier 4: Discontinued",
+            "299 days",
+            "1",
+            "12,389",
+            "6.29%",
+            "reactioncommerce/reaction (2026-03-01, 299d)",
+            "Explicitly discontinued project; avoid for new launches, plan migration"
+          ],
+          [
+            "Tier 5: Stale / Dormant",
+            "926 days",
+            "1",
+            "2,016",
+            "1.02%",
+            "cezerin/cezerin (2024-06-12, 926d)",
+            "Over 2.5 years without pushes; full internal fork responsibility"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Core Technology Stack and Architectural Fit Matrix",
+      "paragraphs": [
+        "Language ecosystem dictates hiring pool availability, runtime operations, and plugin reuse far more directly than GitHub star totals. Grouping the 12 verified repositories strictly by the core stacks documented in ShopMerganser's catalog reveals 4 distinct runtime families: PHP (4 engines), JavaScript / TypeScript / Node.js (4 engines), Ruby (2 engines), and Java (1 engine), plus 1 open-source MIT marketplace stack (mercurjs/mercur) providing vendor panel, storefront, and admin console components.",
+        "PHP remains the deepest actively maintained pool in this audit: all 4 PHP repositories — woocommerce/woocommerce (WordPress), magento/magento2 (Magento 2 core), bagisto/bagisto (Laravel), and Sylius/Sylius (PHP, Symfony, API Platform) — plus shopware/shopware (Symfony and Vue) pushed commits within 0 to 8 days of 2026-12-25. Notice that 3 of those 5 PHP-adjacent engines (Bagisto, Sylius, Shopware Community) carry permissive MIT licenses, giving Symfony and Laravel teams clean commercial flexibility without WordPress GPL-2.0 or Magento OSL-3.0 constraints.",
+        "By contrast, the JavaScript/Node.js cohort in this clean-SPDX list shows sharply mixed maturity. Only evershopcommerce/evershop (TypeScript and GraphQL, GPL-3.0, 24 days since push) and mercurjs/mercur (MIT marketplace stack, 2 days since push) remain active inside 30 days. The other two legacy JavaScript repositories — reactioncommerce/reaction (Node.js, React, GraphQL, explicitly discontinued) and cezerin/cezerin (React and Node.js, 926 days stale) — carry major lifecycle risk. Meanwhile, Ruby teams get two active BSD-3-Clause frameworks (spree/spree and solidusio/solidus), and Java enterprise teams have macrozheng/mall (Spring Boot and MyBatis, Apache-2.0).",
+        "Practical staffing realities often override raw star counts during engine selection. PHP and WordPress agencies are widely available, making woocommerce/woocommerce, bagisto/bagisto (Laravel), Sylius/Sylius (Symfony and API Platform), and shopware/shopware (Symfony and Vue) easier to staff externally across mid-sized regions. Ruby commerce talent concentrates around fewer specialized shops, which suits teams already comfortable supporting spree/spree or solidusio/solidus internally. Meanwhile, Java teams running Spring Boot and MyBatis backends can evaluate macrozheng/mall for internal storefront-and-admin suites, while carefully verifying Chinese-versus-English documentation, localization hooks, and regional payment adapters before international rollout. Always match core runtime choice to the engineers who will apply security patches for the next three years rather than the language preferred during a weekend prototype."
+      ],
+      "bullets": [
+        "PHP / Symfony / Laravel / WordPress (5 active engines <=8d): woocommerce/woocommerce, magento/magento2, bagisto/bagisto, Sylius/Sylius, shopware/shopware.",
+        "Ruby (2 active BSD-3-Clause engines <=2d): spree/spree (15,903 stars, REST APIs and Next.js storefront) and solidusio/solidus (5,352 stars, custom checkout and high-volume catalogs).",
+        "JavaScript / TypeScript / Marketplace (2 active <=24d, 2 legacy/inactive): evershopcommerce/evershop and mercurjs/mercur active; reactioncommerce/reaction discontinued and cezerin/cezerin stale.",
+        "Java (1 suite): macrozheng/mall (85,130 stars, Spring Boot and MyBatis, Apache-2.0)."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "Verified Core Stack",
+          "Primary Commerce Positioning",
+          "SPDX License",
+          "Stars",
+          "Freshness Status"
+        ],
+        "rows": [
+          ["woocommerce/woocommerce", "WordPress (PHP)", "Physical and digital stores on WordPress", "GPL-2.0", "10,643", "0d (2026-12-25)"],
+          ["magento/magento2", "Magento 2 core (PHP)", "Self-hosted mid-market / custom commerce core", "OSL-3.0", "12,250", "8d (2026-12-17)"],
+          ["bagisto/bagisto", "Laravel (PHP)", "E-commerce and multi-vendor marketplace, large SKUs", "MIT", "28,632", "1d (2026-12-24)"],
+          ["Sylius/Sylius", "PHP, Symfony, API Platform", "Headless open-source commerce framework", "MIT", "8,587", "0d (2026-12-25)"],
+          ["shopware/shopware", "Symfony and Vue", "Open commerce engine with active extensions", "MIT", "3,493", "0d (2026-12-25)"],
+          ["spree/spree", "Ruby, REST APIs, Next.js", "DTC, B2B, and marketplace commerce framework", "BSD-3-Clause", "15,903", "1d (2026-12-24)"],
+          ["solidusio/solidus", "Ruby", "Custom checkout and high-volume catalogs", "BSD-3-Clause", "5,352", "2d (2026-12-23)"],
+          ["evershopcommerce/evershop", "TypeScript and GraphQL", "Modular extension-based TypeScript commerce", "GPL-3.0", "10,601", "24d (2026-12-01)"],
+          ["mercurjs/mercur", "Open-source marketplace stack", "Vendor panel, storefront, and admin console", "MIT", "1,967", "2d (2026-12-23)"],
+          ["macrozheng/mall", "Spring Boot and MyBatis", "Storefront and admin backend suite", "Apache-2.0", "85,130", "101d (2026-09-15)"],
+          ["reactioncommerce/reaction", "Node.js, React, GraphQL", "Legacy headless commerce (discontinued)", "GPL-3.0", "12,389", "299d (Discontinued)"],
+          ["cezerin/cezerin", "React and Node.js", "Legacy API and storefront commerce engine", "MIT", "2,016", "926d (Stale)"]
+        ]
+      }
+    },
+    {
+      "heading": "Open-Source $0 License Cost vs. Verified Managed Commercial Benchmarks",
+      "paragraphs": [
+        "Choosing between a $0/mo open-source engine and a commercial SaaS platform requires looking at published software rent side by side without fabricating opaque infrastructure or developer-hour estimates. Table 7 pairs the 12 clean-SPDX engines against verified USD pricing benchmarks from ShopMerganser's 2026-12-25 commercial catalog across storefronts, headless-commerce, and B2B wholesale. Every commercial price shown below is directly published by the vendor; actual self-hosting cloud compute, DevOps staffing, PCI-DSS scope, and payment gateway fees vary heavily by team and must be budgeted internally.",
+        "Managed headless options sit closer to entry storefront pricing than many buyers assume. Medusa Cloud publishes Develop from $29/mo ($348/yr), Launch from $99/mo ($1,188/yr), and Scale from $299/mo ($3,588/yr), with Enterprise custom-quoted. Swell publishes Starter at $29/mo billed yearly for up to $50K annual sales (scaling by sales bands at $250K, $1M, and $5M). At the opposite end, Crystallize Atom starts at $949/mo ($11,388/yr) plus metered usage ($2.50 down to $0.10 per extra order depending on tier). On standard storefronts, Shopify Basic costs $29/mo annual ($39/mo monthly) plus 2.9% + $0.30 online card rate — moving up to Grow ($89/mo), Advanced ($359/mo), and Plus (from $2,300/mo) — while BigCommerce lists a 50% first-year annual promo at $19.50/mo versus $39/mo regular.",
+        "For B2B wholesale requirements, self-hosted WooCommerce OSS pairs directly with commercial add-on plugins such as B2BKing: $199/yr Startup (approximately $16.58/mo amortized; list $299.50), $299/yr Business, and $449/yr Developer. Compare that low software floor against standalone B2B SaaS overlays like SparkLayer ($49/mo Starter/Pulse, $149/mo Growth, $299/mo Pro, plus $39/rep/mo Sales Agent seats) or dedicated B2B portals like Zoey ($600/mo base, $1,400/mo expanded). Open source pays off strongest when high GMV makes percentage platform fees painful, when custom workflows break SaaS limits, or when engineering teams already operate cloud infrastructure and security patching in-house."
+      ],
+      "bullets": [
+        "No fabricated TCO numbers: ShopMerganser tracks published vendor software rates only — add your own cloud hosting, payment processing, CDN, monitoring, and developer maintenance estimates before comparing total cost.",
+        "PCI-DSS & tax boundary: self-hosted open source places greater operational responsibility on the merchant for patch cycles, card tokenization configuration, and sales-tax calculation integrations; nothing here certifies PCI compliance.",
+        "Low-entry commercial headless: Medusa Cloud Develop ($29/mo) and Swell Starter ($29/mo up to $50K/yr sales) eliminate initial server setup for lean teams.",
+        "WooCommerce + B2BKing illustrates the open-core pattern: $0 GPL-2.0 core plus $199/yr to $449/yr B2B plugin licensing."
+      ],
+      "table": {
+        "headers": [
+          "Platform / Benchmark",
+          "Category & Model",
+          "Published Base Price / Mo",
+          "Annualized Base",
+          "Upper Tiers / Variable Notes",
+          "Primary Budget Comparison Note"
+        ],
+        "rows": [
+          ["12 Clean-SPDX OSS Engines", "headless-commerce / oss", "$0.00", "$0.00", "Self-hosting, patching & payment fees separate", "Zero license rent; verify SPDX obligations & upkeep"],
+          ["B2BKing (WooCommerce plugin)", "b2b-wholesale / commercial", "$16.58 (amortized)", "$199.00/yr", "List $299.50; Business $299/yr; Developer $449/yr", "Low-cost B2B layer atop GPL-2.0 WooCommerce OSS"],
+          ["BigCommerce Standard", "storefronts / commercial", "$19.50 ann promo ($39 reg)", "$234.00 yr 1 / $468.00 reg", "Scales by annual sales band (Core/Growth/Scale)", "50% first-year annual promo; $0 platform tx fee"],
+          ["Shopify Basic", "storefronts / commercial", "$29.00 ann ($39 mo)", "$348.00 base + card fee", "+ 2.9% + $0.30 card; Grow $89, Adv $359, Plus $2,300+", "Compare Plus ($27,600+/yr base) vs. self-hosted OSS"],
+          ["Medusa Cloud", "headless-commerce / commercial", "$29.00 (Develop)", "$348.00", "Launch $99/mo; Scale $299/mo; Enterprise custom", "Managed cloud path for headless architecture"],
+          ["Swell Starter", "headless-commerce / commercial", "$29.00 ann", "$348.00", "Up to $50K/yr sales; bands at $250K, $1M, $5M", "Hosted API-first alternative to DIY Ruby/PHP"],
+          ["SparkLayer", "b2b-wholesale / commercial", "$49.00 (Starter/Pulse)", "$588.00", "Growth $149/mo; Pro $299/mo; reps $39/rep/mo", "B2B overlay pricing vs. building custom OSS rules"],
+          ["Zoey B2B Base", "b2b-wholesale / commercial", "$600.00", "$7,200.00", "Expanded tier listed at $1,400/mo ($16,800/yr)", "Dedicated hosted B2B portal benchmark"],
+          ["Crystallize Atom", "headless-commerce / commercial", "$949.00", "$11,388.00", "+ $2.50 down to $0.10 per extra order by tier", "High-end API/content commerce benchmark"]
+        ]
+      }
+    },
+    {
+      "heading": "Commercial Due-Diligence Matrix and Pre-Deployment Checklist",
+      "paragraphs": [
+        "Before approving an engineering sprint around any of the 12 clean-SPDX engines, run a formal risk review across four dimensions: upstream maintenance risk, license compliance surface, third-party extension licensing, and internal team stack fit. Table 8 distills each repository's primary diligence focus without guessing unverified deployment budgets.",
+        "Teams transitioning from a discontinued stack (such as reactioncommerce/reaction) or an aging repository (such as cezerin/cezerin) face three distinct migration workstreams: catalog and order history export, customer identity and password-hash compatibility, and payment-token portability with the underlying gateway. Because active payment tokens cannot always move between providers without processor approval, scheduling a migration test early protects recurring revenue and prevents checkout downtime. Similarly, merchants upgrading from Shopify Basic ($29/mo annual + 2.9% + $0.30) or BigCommerce Standard ($19.50/mo year-one promo or $39/mo regular) into a self-hosted open-source core should measure not just monthly license savings, but also the ongoing operational workload of uptime monitoring, database backups, TLS certificate renewal, fraud filtering, and quarterly dependency upgrades.",
+        "Teams evaluating open-source commerce for client builds or multi-tenant SaaS should double-check extension boundaries separately from core repositories. For example, woocommerce/woocommerce (GPL-2.0) and magento/magento2 (OSL-3.0) maintain massive commercial plugin ecosystems whose individual extensions may ship under proprietary, dual, or copyleft terms. Similarly, permissive MIT/BSD-3-Clause/Apache-2.0 core engines (bagisto/bagisto, Sylius/Sylius, shopware/shopware, mercurjs/mercur, spree/spree, solidusio/solidus, macrozheng/mall) still pull transitive package dependencies that legal and security scanners should audit inside your actual build tree.",
+        "Vendors maintaining commercial cloud hosting or verified extensions for any of these ecosystems can submit pricing updates to ShopMerganser's featured listing program ($29 one-time, 48-hour review, verified badge, and dofollow link). Architects modeling side-by-side platform decisions across all 168 records can open the OpenSource and Catalog sheets inside ShopMerganser's $12 one-time Pro Excel workbook."
+      ],
+      "bullets": [
+        "Confirm repository status before committing: exclude reactioncommerce/reaction (explicitly discontinued) for new builds, and treat cezerin/cezerin (926 days since 2024-06-12 push) as requiring full internal ownership.",
+        "Inspect LICENSE and NOTICE files at the exact release tag you deploy, not only the repository landing page, and scan transitive npm/Composer/Bundler/Maven dependencies.",
+        "For external SaaS or agency redistribution, flag GPL-2.0, GPL-3.0, and especially OSL-3.0 (external network deployment disclosure trigger) for qualified legal counsel review.",
+        "Match runtime skills directly: do not select Ruby (Spree/Solidus), Java (macrozheng/mall), or Symfony (Sylius/Shopware) unless you can hire or retain maintainers for security patches.",
+        "Isolate PCI-DSS scope using hosted card fields or gateway tokenization, and confirm payment underwriting and sales-tax nexus rules independently from software licensing.",
+        "Re-verify GitHub push freshness quarterly: active 0–8 day repositories today can slow down over time, just as reactioncommerce/reaction transitioned to discontinued status."
+      ],
+      "table": {
+        "headers": [
+          "Repository",
+          "License Review Surface",
+          "Maintenance Risk Level",
+          "Key Ecosystem / Architecture Check",
+          "Due-Diligence Action"
+        ],
+        "rows": [
+          ["bagisto/bagisto", "Low (MIT notice preservation)", "Low (1d since push)", "Multi-vendor modules & Laravel version compatibility", "Audit paid add-on licenses separately"],
+          ["Sylius/Sylius", "Low (MIT notice preservation)", "Low (0d since push)", "Symfony & API Platform upgrade path", "Verify community vs. commercial plugin terms"],
+          ["shopware/shopware", "Low (MIT notice preservation)", "Low (0d since push)", "Extension marketplace licensing & Vue frontend stack", "Check core Community vs. paid extension terms"],
+          ["mercurjs/mercur", "Low (MIT notice preservation)", "Low (2d since push)", "Smaller star base (1,967); marketplace workflows", "Check contributor depth & release stability"],
+          ["spree/spree", "Low (BSD-3-Clause + non-endorse)", "Low (1d since push)", "REST API + Next.js frontend & Ruby ops", "Confirm non-endorsement compliance in branding"],
+          ["solidusio/solidus", "Low (BSD-3-Clause + non-endorse)", "Low (2d since push)", "Ruby checkout customization & upgrade effort", "Validate in-house Ruby engineering staffing"],
+          ["macrozheng/mall", "Low (Apache-2.0 + NOTICE + patent)", "Moderate (101d gap)", "Spring Boot/MyBatis suite; heavy star skew (85,130)", "Inspect commit velocity & localization readiness"],
+          ["woocommerce/woocommerce", "Moderate (GPL-2.0 copyleft)", "Low (0d since push)", "WordPress core & third-party plugin stack", "Review GPL obligations if redistributing forks"],
+          ["evershopcommerce/evershop", "Moderate (GPL-3.0 copyleft)", "Low (24d since push)", "TypeScript/GraphQL modular extension model", "Review GPL-3.0 terms for proprietary SaaS builds"],
+          ["magento/magento2", "Elevated (OSL-3.0 network trigger)", "Low (8d since push)", "Magento 2 resource footprint & extension stack", "Legal review mandatory for SaaS/modified hosting"],
+          ["reactioncommerce/reaction", "Moderate (GPL-3.0) + EOL risk", "Critical (Discontinued)", "Repository notes project discontinuation (299d)", "Avoid greenfield use; budget migration off legacy"],
+          ["cezerin/cezerin", "Low (MIT notice preservation)", "High (926d stale)", "Unpatched React/Node.js era dependencies", "Do not deploy without full internal fork & audit"]
+        ]
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How many clean-SPDX open-source commerce repositories are verified in ShopMerganser?",
+      "a": "Exactly 12 clean-SPDX GitHub repositories are verified in ShopMerganser as of 2026-12-25, totaling 196,963 GitHub stars. All 12 are categorized under headless-commerce alongside commercial platforms such as Medusa Cloud, Swell, and Crystallize."
+    },
+    {
+      "q": "Why does macrozheng/mall distort the 196,963 total star count?",
+      "a": "macrozheng/mall holds 85,130 stars under Apache-2.0 — equal to 43.22% of the entire 12-repository pool by itself. Excluding macrozheng/mall drops the remaining 11 repositories to 111,833 stars, shifting the arithmetic mean dramatically down from the 12-repo average of 16,413.6 stars (the 12-repo median is 10,622.0 stars)."
+    },
+    {
+      "q": "Is reactioncommerce/reaction safe to pick for a new ecommerce build in 2026?",
+      "a": "No. Although reactioncommerce/reaction still shows 12,389 GitHub stars and a last push date of 2026-03-01 (299 days before 2026-12-25), the repository explicitly notes project discontinuation. Treat it as a legacy migration risk rather than an active greenfield candidate."
+    },
+    {
+      "q": "Which verified repository has the longest gap without updates?",
+      "a": "cezerin/cezerin (MIT, 2,016 stars) last pushed on 2024-06-12 — 926 days prior to 2026-12-25. Any team using Cezerin assumes complete responsibility for updating dependencies, patching security issues, and maintaining React and Node.js compatibility."
+    },
+    {
+      "q": "What is the practical difference between MIT, BSD-3-Clause, and Apache-2.0?",
+      "a": "All three are permissive SPDX licenses summarized factually (not legal advice): they generally allow commercial modification and proprietary redistribution provided copyright and license notices are preserved. BSD-3-Clause adds a non-endorsement restriction against using contributor names for promotion, and Apache-2.0 adds an explicit patent license grant, defensive patent termination, and modified-file notice requirements."
+    },
+    {
+      "q": "How does OSL-3.0 on magento/magento2 differ from GPL-2.0 and GPL-3.0?",
+      "a": "As a factual informational summary (not legal advice), GPL-2.0 (woocommerce/woocommerce) and GPL-3.0 (evershopcommerce/evershop, reactioncommerce/reaction) trigger source-disclosure obligations when covered or derivative works are distributed/conveyed. OSL-3.0 explicitly defines external deployment over a computer network to users as a trigger requiring the modified source code to be offered — an important point for hosted SaaS operators to review with qualified legal counsel."
+    },
+    {
+      "q": "Which verified open-source engines are both permissive-licensed AND pushed within 8 days of 2026-12-25?",
+      "a": "Six verified repositories meet both criteria: bagisto/bagisto (MIT, 28,632 stars, 2026-12-24), spree/spree (BSD-3-Clause, 15,903 stars, 2026-12-24), Sylius/Sylius (MIT, 8,587 stars, 2026-12-25), solidusio/solidus (BSD-3-Clause, 5,352 stars, 2026-12-23), shopware/shopware (MIT, 3,493 stars, 2026-12-25), and mercurjs/mercur (MIT, 1,967 stars, 2026-12-23)."
+    },
+    {
+      "q": "Why does WooCommerce OSS show only 10,643 GitHub stars despite broad adoption?",
+      "a": "woocommerce/woocommerce holds 10,643 stars (5.40% of the 196,963-star pool) because GitHub stars track developer bookmarking rather than live store counts. WordPress merchants largely install packaged plugin builds from the WordPress directory rather than interacting with source code on GitHub."
+    },
+    {
+      "q": "Are open-source engines actually free to operate in production?",
+      "a": "License fees are $0/mo, not total cost of ownership. Self-hosted merchants still pay for cloud hosting, database administration, security patching, monitoring, CDN delivery, payment processing, and developer maintenance — plus any paid extensions such as B2BKing ($199/yr Startup amortized at ~$16.58/mo for WooCommerce). Compare internal engineering budgets against managed benchmarks like Medusa Cloud ($29–$299/mo), Swell ($29/mo Starter), or Shopify Basic ($29/mo + 2.9% + $0.30)."
+    },
+    {
+      "q": "Does using a clean-SPDX open-source engine simplify PCI-DSS compliance?",
+      "a": "No. An open-source license governs software copyright permissions only; it provides zero PCI-DSS compliance certification, sales-tax nexus advice, or merchant underwriting approval. Self-hosted operators must configure gateway tokenization, TLS security, and patch management directly with their payment processor and qualified compliance advisors."
+    }
+  ],
+  "sources": [
+    { "label": "woocommerce/woocommerce on GitHub (GPL-2.0)", "url": "https://github.com/woocommerce/woocommerce" },
+    { "label": "magento/magento2 on GitHub (OSL-3.0)", "url": "https://github.com/magento/magento2" },
+    { "label": "spree/spree on GitHub (BSD-3-Clause)", "url": "https://github.com/spree/spree" },
+    { "label": "solidusio/solidus on GitHub (BSD-3-Clause)", "url": "https://github.com/solidusio/solidus" },
+    { "label": "bagisto/bagisto on GitHub (MIT)", "url": "https://github.com/bagisto/bagisto" },
+    { "label": "Sylius/Sylius on GitHub (MIT)", "url": "https://github.com/Sylius/Sylius" },
+    { "label": "evershopcommerce/evershop on GitHub (GPL-3.0)", "url": "https://github.com/evershopcommerce/evershop" },
+    { "label": "mercurjs/mercur on GitHub (MIT)", "url": "https://github.com/mercurjs/mercur" },
+    { "label": "shopware/shopware on GitHub (MIT)", "url": "https://github.com/shopware/shopware" },
+    { "label": "cezerin/cezerin on GitHub (MIT)", "url": "https://github.com/cezerin/cezerin" },
+    { "label": "reactioncommerce/reaction on GitHub (GPL-3.0, discontinued)", "url": "https://github.com/reactioncommerce/reaction" },
+    { "label": "macrozheng/mall on GitHub (Apache-2.0)", "url": "https://github.com/macrozheng/mall" },
+    { "label": "SPDX License List: MIT", "url": "https://spdx.org/licenses/MIT.html" },
+    { "label": "SPDX License List: BSD-3-Clause", "url": "https://spdx.org/licenses/BSD-3-Clause.html" },
+    { "label": "SPDX License List: Apache-2.0", "url": "https://spdx.org/licenses/Apache-2.0.html" },
+    { "label": "SPDX License List: GPL-2.0-only", "url": "https://spdx.org/licenses/GPL-2.0-only.html" },
+    { "label": "SPDX License List: GPL-3.0-only", "url": "https://spdx.org/licenses/GPL-3.0-only.html" },
+    { "label": "SPDX License List: OSL-3.0", "url": "https://spdx.org/licenses/OSL-3.0.html" },
+    { "label": "Medusa Cloud Official Pricing", "url": "https://medusajs.com/pricing/" },
+    { "label": "Swell Official Pricing", "url": "https://www.swell.is/pricing" },
+    { "label": "Shopify Official Pricing", "url": "https://www.shopify.com/pricing" },
+    { "label": "B2BKing Official Pricing", "url": "https://woocommerce-b2b-plugin.com/pricing/" }
+  ]
+}

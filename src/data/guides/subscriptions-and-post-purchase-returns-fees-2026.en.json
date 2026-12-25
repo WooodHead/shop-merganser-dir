@@ -1,0 +1,1086 @@
+{
+  "slug": "subscriptions-and-post-purchase-returns-fees-2026",
+  "title": "Subscription Billing and Post-Purchase Returns Fees: 2026 Rate Card Audit and Break-Even Guide",
+  "subtitle": "A verified USD audit of 10 subscription and checkout apps plus 7 returns and tracking platforms, with flat-fee versus percentage break-even tables and return-overage sensitivity models.",
+  "publishedDate": "2026-12-25",
+  "disclaimer": "Informational software pricing reference only. Not PCI-DSS compliance certification, sales-tax nexus legal advice, or merchant underwriting approval. Confirm card processing rates and binding contracts directly with vendors.",
+  "sections": [
+    {
+      "heading": "Executive Pricing Map: 17 Verified Recurring and Post-Purchase Rate Cards",
+      "paragraphs": [
+        "Across the 168 commerce platforms tracked by ShopMerganser as of 2026-12-25, recurring billing and post-purchase workflows represent two of the largest add-on categories: subscriptions-upsell contains 37 platforms and returns-postpurchase contains 32 platforms. Together, those 69 vendors account for 41.1% of the catalog. Yet only 17 of those 69 platforms publish transparent, verifiable USD entry rates on public pricing pages without forcing a sales call: 10 subscription and upsell platforms plus 7 returns and post-purchase tools. The remaining majority sit behind custom enterprise quotes.",
+        "This audit examines every verified USD rate card published by those 17 vendors as of 2026-12-25. Two structural pricing patterns dominate merchant spending after storefront launch. On the subscription side, brands choose between capped flat monthly tiers such as Loop Subscriptions ($99/mo), Seal Subscriptions ($24.95/mo to $89.95/mo), and Subi ($29.99/mo to $59.99/mo) versus percentage-plus-per-order hybrids such as Skio ($499/mo annual or $599/mo monthly plus 1.25% and $0.20 per transaction), Stay Ai ($499/mo plus 1.0% and $0.19 per order), and PayWhirl ($0 to $249/mo plus 3.0% down to 0.5%). On the returns and tracking side, flat monthly portals such as Loop Returns ($340/mo), ReturnGO ($147/mo to $297/mo), and ParcelWILL Returns ($99/mo) compete against allowance-based overage meters such as Rich Returns ($19/mo with 10 returns included, then $1.00 extra) and Return Prime ($100/mo with 200 returns included, then $0.49 to $0.79 extra), alongside Redo's per-order checkout optimization model ($0/mo base plus $0.40 per order).",
+        "The financial gap between pricing models widens rapidly as order counts climb. At $100,000 in monthly recurring gross merchandise value (GMV) and a $50 average order value (2,000 monthly orders), the published fee spread between flat-rate Loop Subscriptions ($99/mo) and Skio on annual billing ($2,149/mo) reaches $2,050 per month, or $24,600 per year, before accounting for base storefront or card processing fees. On the returns side, crossing 200 monthly returns turns Rich Returns Standard ($209/mo) more than double ParcelWILL Returns ($99/mo) and more than twice Return Prime's $100/mo base plan. Every number in this guide is derived strictly from the verified public rate cards listed below, with contract caveats flagged explicitly so buyers know what to confirm before signing."
+      ],
+      "bullets": [
+        "10 verified subscription and upsell rate cards audited: Recharge, Skio, Stay Ai, Loop Subscriptions, SamCart, PayWhirl, Cratejoy, Seal Subscriptions, Subi, and Subbly.",
+        "7 verified returns and post-purchase rate cards audited: Loop Returns, ReturnGO, Redo, Rich Returns, ParcelWILL, 17TRACK, and Return Prime.",
+        "Zero unverified card-rate assumptions: where a vendor requires contract confirmation (such as Recharge per-order processing terms or Loop Returns Checkout+ eligibility), tables display published base rates and flag the direct-quote dependency.",
+        "Illustrative full-stack comparisons pair add-on fees against Shopify Basic ($29/mo annual or $39/mo monthly plus 2.9% + $0.30 online card rate) solely as a verified baseline.",
+        "All break-even figures use exact published rates verified on 2026-12-25; no custom enterprise discounts or promotional side letters are assumed."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Category",
+          "Entry Plan",
+          "Pricing Model",
+          "Annualized Base / Mo",
+          "Monthly Base",
+          "Variable Fee / Allowance",
+          "Verified Rate Card Summary"
+        ],
+        "rows": [
+          [
+            "Recharge",
+            "subscriptions-upsell",
+            "Starter",
+            "commercial / flat_tier",
+            "$149.00",
+            "$149.00",
+            "Published $0 / confirm contract",
+            "Starter $149/mo; Scale $499/mo; confirm per-order processing terms directly"
+          ],
+          [
+            "Skio",
+            "subscriptions-upsell",
+            "Core",
+            "commercial / base_plus_gmv",
+            "$499.00",
+            "$599.00",
+            "1.25% + $0.20/tx",
+            "$499/mo annual ($599/mo monthly) plus 1.25% + $0.20 per subscription transaction"
+          ],
+          [
+            "Stay Ai",
+            "subscriptions-upsell",
+            "Standard",
+            "commercial / base_plus_gmv",
+            "$499.00",
+            "$499.00",
+            "1.0% + $0.19/order",
+            "$499/mo base platform fee plus 1.0% + $0.19 per subscription order"
+          ],
+          [
+            "Loop Subscriptions",
+            "subscriptions-upsell",
+            "Growth",
+            "commercial / per_store",
+            "$99.00",
+            "$99.00",
+            "0% + $0.00/order",
+            "Flat monthly plans from $99/mo with $0 per-order transaction fees and free migration"
+          ],
+          [
+            "SamCart",
+            "subscriptions-upsell",
+            "Launch",
+            "commercial / per_store",
+            "$79.00",
+            "$79.00",
+            "0% + $0.00/order",
+            "Published checkout and digital sales plans start at $79/mo"
+          ],
+          [
+            "PayWhirl",
+            "subscriptions-upsell",
+            "Starter",
+            "freemium / base_plus_gmv",
+            "$0.00",
+            "$0.00",
+            "3.0%/tx (drops on paid tiers)",
+            "Starter $0 + 3.0%; Pro $49 + 2.0%; Business Plus $149 + 1.0%; Ultimate $249 + 0.5%"
+          ],
+          [
+            "Cratejoy",
+            "subscriptions-upsell",
+            "Marketplace Only",
+            "commercial / per_store",
+            "$24.99",
+            "$29.00",
+            "0% + $0.00/order",
+            "Marketplace Only $24.99/mo annual ($29/mo monthly); Essentials $59/mo; Advanced $159/mo yearly"
+          ],
+          [
+            "Seal Subscriptions",
+            "subscriptions-upsell",
+            "Legend",
+            "freemium / per_store",
+            "$24.95",
+            "$24.95",
+            "0% (tier subscriber caps)",
+            "Free $0 up to 50 subs; Legend $24.95/mo (500 subs); Leader $89.95/mo (2,000 subs)"
+          ],
+          [
+            "Subbly",
+            "subscriptions-upsell",
+            "Checkout/Site",
+            "commercial / per_store",
+            "$79.00",
+            "$79.00",
+            "0% + $0.00/order",
+            "Published subscription commerce plans start at $79/mo (unlimited tier available)"
+          ],
+          [
+            "Subi",
+            "subscriptions-upsell",
+            "Established",
+            "freemium / per_store",
+            "$29.99",
+            "$29.99",
+            "0% (free up to $50 total sales)",
+            "Free $0 up to $50 total subscription sales; Established $29.99/mo; Large $59.99/mo"
+          ],
+          [
+            "Loop Returns",
+            "returns-postpurchase",
+            "Returns",
+            "commercial / per_store",
+            "$340.00",
+            "$340.00",
+            "0% / Checkout+ conditional",
+            "Returns starts at $340/mo; Checkout+ free option depends on order and return volume eligibility"
+          ],
+          [
+            "ReturnGO",
+            "returns-postpurchase",
+            "Core",
+            "commercial / per_store",
+            "$147.00",
+            "$147.00",
+            "0% + $0.00/return",
+            "Core returns management starts at $147/mo; Premium tier listed at $297/mo"
+          ],
+          [
+            "Redo",
+            "returns-postpurchase",
+            "Checkout Optimization",
+            "freemium / base_plus_gmv",
+            "$0.00",
+            "$0.00",
+            "$0.40/order (+$0.06 upsell)",
+            "$0/mo base plus $0.40/order checkout optimization; one-click upsell $0.06/order; SMS from $0.002/send"
+          ],
+          [
+            "Rich Returns",
+            "returns-postpurchase",
+            "Standard",
+            "commercial / base_plus_order",
+            "$19.00",
+            "$19.00",
+            "10 returns incl; $1.00/extra",
+            "Standard $19/mo (10 returns incl, $1.00/extra); Professional $39/mo ($0.75/extra return)"
+          ],
+          [
+            "ParcelWILL",
+            "returns-postpurchase",
+            "Tracking",
+            "commercial / per_store",
+            "$35.00",
+            "$35.00",
+            "Modular per-app fee",
+            "Tracking $35/mo, Returns $99/mo, Loyalty $99/mo, Reviews $49/mo, SEO $59/mo"
+          ],
+          [
+            "17TRACK",
+            "returns-postpurchase",
+            "Starter (paid)",
+            "freemium / per_store",
+            "$9.00",
+            "$9.00",
+            "Free up to 50 shipments",
+            "Free $0/mo up to 50 tracked shipments; paid shipment plans start at $9/mo billed yearly"
+          ],
+          [
+            "Return Prime",
+            "returns-postpurchase",
+            "Growth",
+            "commercial / base_plus_order",
+            "$100.00",
+            "$100.00",
+            "200 returns incl; $0.49-$0.79/extra",
+            "$100/mo includes 200 monthly returns; extra requests billed at $0.49-$0.79 depending on tier"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Subscription Tier Architecture: Free Caps, Flat Platforms, and Percentage Hybrids",
+      "paragraphs": [
+        "Evaluating subscription apps solely by entry-tier sticker price hides critical tier ceilings and transaction mechanics. Two vendors listed under $30/mo illustrate opposite scaling caps. Seal Subscriptions anchors its freemium tier at $0/mo for up to 50 subscriptions with a 0% transaction fee, then scales by active subscriber count: Legend costs $24.95/mo for up to 500 subscriptions ($0.0499 per subscriber slot at full utilization), and Leader costs $89.95/mo for up to 2,000 subscriptions ($0.0450 per subscriber slot at full utilization). By contrast, Subi caps its $0/mo free tier by cumulative lifetime dollar sales ($50 total subscription sales), not subscriber count, before moving merchants to Established ($29.99/mo) and Large ($59.99/mo). A store testing low-ticket products crosses Subi's $50 cap almost immediately, whereas Seal lets a brand run up to 50 active subscribers at zero software charge regardless of order value.",
+        "Dedicated subscription-box and checkout platforms cluster in the middle flat-fee band. Cratejoy prices marketplace access at $24.99/mo billed annually ($299.88/yr) versus $29.00/mo billed monthly ($348.00/yr), saving $48.12 per year on annual commitment, while Essentials ($59/mo) and Advanced ($159/mo) billed yearly add full storefront capabilities. Both SamCart (Launch) and Subbly (Checkout/Site) publish $79/mo entry points ($948/yr) with zero listed platform percentage fee in ShopMerganser's verified base record; Subbly also advertises an unlimited tier. Loop Subscriptions positions its Growth entry at $99/mo ($1,188/yr) explicitly highlighting $0 per-order transaction fees and free migration. Recharge occupies the upper flat-fee catalog listings at $149/mo (Starter, $1,788/yr) and $499/mo (Scale, $5,988/yr), though its verified pricing note explicitly warns buyers to confirm per-order processing terms directly before assuming zero variable fees.",
+        "Three subscription vendors explicitly bundle variable percentage fees into their published rate cards. PayWhirl operates a four-step sliding scale that rewards merchants who upgrade their monthly base to reduce percentage drag: Starter ($0/mo + 3.0%), Pro ($49/mo + 2.0%), Business Plus ($149/mo + 1.0%), and Ultimate ($249/mo + 0.5%). Meanwhile, Skio and Stay Ai target higher-volume recurring brands with $499/mo annual bases plus both percentage and fixed per-order charges. Skio publishes $499/mo billed annually ($5,988/yr) versus $599/mo billed monthly ($7,188/yr) — an annual billing discount of $1,200 per year — plus 1.25% + $0.20 per subscription transaction. Stay Ai publishes $499/mo base plus 1.0% + $0.19 per subscription order. Because both vendors share the same $499/mo base on annual billing, Skio's published formula exceeds Stay Ai's by exactly 0.25% of GMV plus $0.01 per subscription order at every positive sales level, though feature depth, retention tooling, and negotiated contract caps should be evaluated alongside list price."
+      ],
+      "bullets": [
+        "Annual billing savings verified on list prices: Skio saves $100/mo ($1,200/yr) moving from $599/mo monthly to $499/mo annual; Cratejoy Marketplace Only saves $4.01/mo ($48.12/yr) moving from $29.00/mo to $24.99/mo.",
+        "Subscriber-slot unit economics: fully utilizing Seal Legend ($24.95 / 500) yields $0.0499 per subscriber per month; Leader ($89.95 / 2,000) yields $0.0450 per subscriber per month.",
+        "PayWhirl internal upgrade rule: each step down in percentage fee justifies upgrading only once monthly recurring GMV passes the exact ratio of base-fee increase divided by rate reduction ($4,900, $10,000, and $20,000 GMV/mo).",
+        "Direct contract verification flag: Recharge publishes $149/mo and $499/mo base tiers without an inline percentage, but buyers must verify any per-order processing terms directly in Recharge order forms."
+      ],
+      "table": {
+        "headers": [
+          "Platform",
+          "Free / Entry Tier",
+          "Mid Tier",
+          "Upper Published Tier",
+          "Annualized Base Range",
+          "Cap / Variable Structure"
+        ],
+        "rows": [
+          [
+            "Seal Subscriptions",
+            "Free $0/mo (50 subs)",
+            "Legend $24.95/mo (500 subs)",
+            "Leader $89.95/mo (2,000 subs)",
+            "$0 to $1,079.40/yr",
+            "0% tx fee; capped by active subscription count"
+          ],
+          [
+            "Subi",
+            "Free $0/mo ($50 total sales)",
+            "Established $29.99/mo",
+            "Large $59.99/mo",
+            "$0 to $719.88/yr",
+            "0% tx fee on listed tiers; free tier capped by lifetime sales"
+          ],
+          [
+            "Cratejoy",
+            "Marketplace $24.99/mo ann ($29 mo)",
+            "Essentials $59/mo ann",
+            "Advanced $159/mo ann",
+            "$299.88 to $1,908.00/yr",
+            "0% platform tx fee in base card; annual billing discount on entry"
+          ],
+          [
+            "SamCart",
+            "Launch $79/mo",
+            "Not listed in verified extract",
+            "Not listed in verified extract",
+            "$948.00/yr entry",
+            "Checkout and digital sales platform; flat published entry"
+          ],
+          [
+            "Subbly",
+            "Checkout/Site $79/mo",
+            "Unlimited tier available",
+            "Confirm current upper rate",
+            "$948.00/yr entry",
+            "Subscription commerce site and checkout bundle"
+          ],
+          [
+            "Loop Subscriptions",
+            "Growth $99/mo",
+            "Higher tiers quote/confirm",
+            "Not listed in verified extract",
+            "$1,188.00/yr entry",
+            "$0 per-order transaction fees and free migration"
+          ],
+          [
+            "PayWhirl",
+            "Starter $0/mo + 3.0%",
+            "Pro $49 + 2.0% / Biz Plus $149 + 1.0%",
+            "Ultimate $249/mo + 0.5%",
+            "$0 to $2,988.00/yr base + %",
+            "Pure GMV percentage sliding scale; $0 fixed per-order fee"
+          ],
+          [
+            "Recharge",
+            "Starter $149/mo",
+            "Not listed in verified extract",
+            "Scale $499/mo",
+            "$1,788.00 to $5,988.00/yr base",
+            "Confirm any per-order processing terms directly with vendor"
+          ],
+          [
+            "Stay Ai",
+            "Standard $499/mo + 1.0% + $0.19",
+            "Custom above Standard",
+            "Confirm directly",
+            "$5,988.00/yr base + variable",
+            "Base fee + 1.0% GMV + $0.19 per subscription order"
+          ],
+          [
+            "Skio",
+            "Core $499/mo ann ($599 mo)",
+            "Custom above Core",
+            "Confirm directly",
+            "$5,988.00 ($7,188 mo)/yr base + var",
+            "Base fee + 1.25% GMV + $0.20 per subscription transaction"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Subscription Break-Even Analysis: Flat Monthly Fees vs. Percentage Cuts",
+      "paragraphs": [
+        "Percentage-based subscription pricing looks low-risk during launch because base fees start at $0 (PayWhirl Starter) while flat plans demand $24.95 to $499 every month regardless of order flow. However, every percentage point translates directly into rising monthly cash outflow as recurring GMV scales. Table 3 models exact monthly software charges from $2,000 to $500,000 in monthly recurring GMV, holding average order value (AOV) constant at $50 (so $100,000 GMV equals 2,000 monthly subscription orders). This reveals exactly how rapidly PayWhirl's tiers, Skio, and Stay Ai separate from flat-fee plans.",
+        "Within PayWhirl's four tiers, no single tier wins at every revenue level, and exact crossover thresholds govern when upgrading saves money immediately. Starter ($0 + 3.0%) stays cheapest only below $4,900/mo in recurring GMV. At exactly $4,900/mo, both Starter and Pro ($49 + 2.0%) cost $147.00/mo. Between $4,900 and $10,000/mo, Pro wins, dropping effective cost from 3.00% down to 2.49% at $10,000/mo ($249.00/mo, where Pro ties Business Plus). Between $10,000 and $20,000/mo, Business Plus ($149 + 1.0%) wins, tying Ultimate ($249 + 0.5%) at exactly $20,000/mo ($349.00/mo, or 1.75% effective). Above $20,000/mo, Ultimate dominates the PayWhirl ladder, costing $499.00/mo (1.00%) at $50,000 GMV, $749.00/mo (0.75%) at $100,000 GMV, and $1,499.00/mo (0.60%) at $250,000 GMV.",
+        "Comparing PayWhirl against flat-fee competitors exposes surprisingly low break-even thresholds. Against Seal Legend ($24.95/mo), PayWhirl Starter exceeds the flat fee at just $831.67/mo in GMV. Against Cratejoy Marketplace Only annual ($24.99/mo), break-even hits $833.00/mo ($966.67/mo vs. monthly $29.00). Against Subi Established ($29.99/mo), break-even sits at $999.67/mo. Against SamCart or Subbly ($79/mo), PayWhirl Starter breaks even at $2,633.33/mo. Against Loop Subscriptions Growth ($99/mo flat, $0 tx fee), PayWhirl Starter breaks even at $3,300.00/mo — and PayWhirl Pro breaks even even sooner, at $2,500.00/mo. Even against Recharge Scale's $499/mo base tier (assuming no extra per-order contract fees), PayWhirl Business Plus crosses above $499/mo at $35,000/mo GMV and PayWhirl Ultimate crosses above $499/mo at $50,000/mo GMV. Meanwhile, Skio Core and Stay Ai carry both a $499/mo base and percentage-plus-per-order fees, so on list prices alone their variable layers stack on top of Recharge Scale's base from the very first dollar of revenue."
+      ],
+      "bullets": [
+        "At $10,000/mo GMV ($50 AOV, 200 orders), Loop Subscriptions ($99) costs 0.99% of GMV, PayWhirl Pro or Business Plus ($249) costs 2.49%, Stay Ai ($637) costs 6.37%, and Skio annual ($664) costs 6.64%.",
+        "At $100,000/mo GMV ($50 AOV, 2,000 orders), PayWhirl Ultimate ($749) saves $1,130/mo versus Stay Ai ($1,879) and $1,400/mo versus Skio annual ($2,149) on published list fees.",
+        "At $500,000/mo GMV ($50 AOV, 10,000 orders), Skio annual reaches $8,749/mo ($104,988/yr) and Stay Ai reaches $7,399/mo ($88,788/yr) — an annual spread of $16,200 between the two.",
+        "Skio monthly billing ($599 base) adds a flat $100/mo ($1,200/yr) above Skio annual billing ($499 base) at every GMV level, pushing $100,000/mo GMV cost to $2,249.00/mo."
+      ],
+      "table": {
+        "headers": [
+          "Platform / Tier ($50 AOV)",
+          "$2K GMV (40 ord)",
+          "$5K GMV (100 ord)",
+          "$10K GMV (200 ord)",
+          "$25K GMV (500 ord)",
+          "$50K GMV (1,000 ord)",
+          "$100K GMV (2,000 ord)",
+          "$250K GMV (5,000 ord)",
+          "$500K GMV (10,000 ord)"
+        ],
+        "rows": [
+          [
+            "PayWhirl Starter ($0 + 3.0%)",
+            "$60.00",
+            "$150.00",
+            "$300.00",
+            "$750.00",
+            "$1,500.00",
+            "$3,000.00",
+            "$7,500.00",
+            "$15,000.00"
+          ],
+          [
+            "PayWhirl Pro ($49 + 2.0%)",
+            "$89.00",
+            "$149.00",
+            "$249.00",
+            "$549.00",
+            "$1,049.00",
+            "$2,049.00",
+            "$5,049.00",
+            "$10,049.00"
+          ],
+          [
+            "PayWhirl Business Plus ($149 + 1.0%)",
+            "$169.00",
+            "$199.00",
+            "$249.00",
+            "$399.00",
+            "$649.00",
+            "$1,149.00",
+            "$2,649.00",
+            "$5,149.00"
+          ],
+          [
+            "PayWhirl Ultimate ($249 + 0.5%)",
+            "$259.00",
+            "$274.00",
+            "$299.00",
+            "$374.00",
+            "$499.00",
+            "$749.00",
+            "$1,499.00",
+            "$2,749.00"
+          ],
+          [
+            "Loop Subscriptions ($99 flat)",
+            "$99.00",
+            "$99.00",
+            "$99.00",
+            "$99.00",
+            "$99.00",
+            "$99.00",
+            "$99.00",
+            "$99.00"
+          ],
+          [
+            "Recharge Starter ($149 base*)",
+            "$149.00",
+            "$149.00",
+            "$149.00",
+            "$149.00",
+            "$149.00",
+            "$149.00",
+            "$149.00",
+            "$149.00"
+          ],
+          [
+            "Recharge Scale ($499 base*)",
+            "$499.00",
+            "$499.00",
+            "$499.00",
+            "$499.00",
+            "$499.00",
+            "$499.00",
+            "$499.00",
+            "$499.00"
+          ],
+          [
+            "Stay Ai ($499 + 1.0% + $0.19)",
+            "$526.60",
+            "$568.00",
+            "$637.00",
+            "$844.00",
+            "$1,189.00",
+            "$1,879.00",
+            "$3,949.00",
+            "$7,399.00"
+          ],
+          [
+            "Skio Annual ($499 + 1.25% + $0.20)",
+            "$532.00",
+            "$581.50",
+            "$664.00",
+            "$911.50",
+            "$1,324.00",
+            "$2,149.00",
+            "$4,624.00",
+            "$8,749.00"
+          ],
+          [
+            "Skio Monthly ($599 + 1.25% + $0.20)",
+            "$632.00",
+            "$681.50",
+            "$764.00",
+            "$1,011.50",
+            "$1,424.00",
+            "$2,249.00",
+            "$4,724.00",
+            "$8,849.00"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Exact Subscription Crossover Thresholds and Quick Decision Rules",
+      "paragraphs": [
+        "Finance and ecommerce leads often need one clean number to approve a tier upgrade or platform migration: at what exact monthly recurring GMV does Plan B become cheaper than Plan A? Table 4 collects 14 exact pairwise crossover thresholds computed algebraically from the verified 2026-12-25 rate cards. Because PayWhirl charges 0% fixed per-order fees and Recharge/Loop/Seal/Subi/Cratejoy/SamCart/Subbly publish flat tiers, these thresholds are completely independent of average order value — they depend strictly on monthly recurring GMV (subject to subscriber or order caps such as Seal's 500 or 2,000 active subscription limits).",
+        "Two practical insights stand out. First, zero-base percentage tiers are only optimal for micro-scale experiments under $832 to $3,300 in monthly recurring revenue. Once a subscription program reliably exceeds $3,300/mo ($39,600/yr), every percentage-only competitor costs more than Loop Subscriptions' $99/mo flat rate, and every program crossing $5,000/mo exceeds Recharge Starter's $149/mo base tier. Second, when a brand uses PayWhirl today, skipping straight over Pro or Business Plus is a common miscalculation; staying on Starter past $4,900/mo wastes exactly $0.01 per incremental dollar, while staying on Pro past $10,000/mo wastes $0.01 per dollar until switching to Business Plus, and staying on Business Plus past $20,000/mo wastes $0.005 per dollar.",
+        "Keep in mind the important Recharge asterisk whenever using Table 4: Recharge's verified public record lists Starter at $149/mo and Scale at $499/mo while explicitly advising buyers to confirm per-order processing terms directly. If a specific merchant contract adds a percentage or per-order charge on top of $149/mo or $499/mo, the true crossover against PayWhirl shifts upward accordingly."
+      ],
+      "bullets": [
+        "Sub-$832/mo recurring GMV: PayWhirl Starter ($0 + 3.0%) beats every paid flat tier including Seal Legend ($24.95/mo), though Seal's Free plan ($0 up to 50 subs) remains cheaper until you hit 51 active subscribers.",
+        "$833 to $3,300/mo recurring GMV: capped flat apps (Seal Legend, Cratejoy Marketplace Only, Subi Established, SamCart, Subbly) undercut PayWhirl Starter quickly; watch subscriber or lifetime-sales limits closely.",
+        "$3,300 to $20,000/mo recurring GMV: flat-fee Loop Subscriptions ($99/mo) saves $1,800/yr at $10K/mo compared to PayWhirl Pro/Biz Plus ($249/mo) and $3,000/yr at $20K/mo compared to PayWhirl Biz Plus/Ultimate ($349/mo).",
+        "Above $50,000/mo recurring GMV: every published PayWhirl tier exceeds Recharge Scale's $499/mo base plan, making negotiated flat or capped contracts essential to control take-rate creep."
+      ],
+      "table": {
+        "headers": [
+          "Lower-Base Plan (A)",
+          "Higher-Base Plan (B)",
+          "Exact GMV Break-Even / Mo",
+          "Monthly Cost at Tie",
+          "Formula Basis",
+          "Which Wins Above Tie"
+        ],
+        "rows": [
+          [
+            "PayWhirl Pro ($49 + 2.0%)",
+            "Cratejoy Essentials ($59 flat)",
+            "$500.00",
+            "$59.00",
+            "($59 - $49) / 0.02",
+            "Cratejoy Essentials"
+          ],
+          [
+            "PayWhirl Pro ($49 + 2.0%)",
+            "Subi Large ($59.99 flat)",
+            "$549.50",
+            "$59.99",
+            "($59.99 - $49) / 0.02",
+            "Subi Large"
+          ],
+          [
+            "PayWhirl Starter ($0 + 3.0%)",
+            "Seal Legend ($24.95 flat, 500 subs)",
+            "$831.67",
+            "$24.95",
+            "$24.95 / 0.03",
+            "Seal Legend (up to 500 subs)"
+          ],
+          [
+            "PayWhirl Starter ($0 + 3.0%)",
+            "Cratejoy Mkt Only Annual ($24.99)",
+            "$833.00",
+            "$24.99",
+            "$24.99 / 0.03",
+            "Cratejoy Mkt Only Annual"
+          ],
+          [
+            "PayWhirl Starter ($0 + 3.0%)",
+            "Cratejoy Mkt Only Monthly ($29.00)",
+            "$966.67",
+            "$29.00",
+            "$29.00 / 0.03",
+            "Cratejoy Mkt Only Monthly"
+          ],
+          [
+            "PayWhirl Starter ($0 + 3.0%)",
+            "Subi Established ($29.99 flat)",
+            "$999.67",
+            "$29.99",
+            "$29.99 / 0.03",
+            "Subi Established"
+          ],
+          [
+            "PayWhirl Pro ($49 + 2.0%)",
+            "Seal Leader ($89.95, 2,000 subs)",
+            "$2,047.50",
+            "$89.95",
+            "($89.95 - $49) / 0.02",
+            "Seal Leader (up to 2,000 subs)"
+          ],
+          [
+            "PayWhirl Pro ($49 + 2.0%)",
+            "Loop Subscriptions ($99 flat)",
+            "$2,500.00",
+            "$99.00",
+            "($99 - $49) / 0.02",
+            "Loop Subscriptions"
+          ],
+          [
+            "PayWhirl Starter ($0 + 3.0%)",
+            "SamCart / Subbly ($79 flat)",
+            "$2,633.33",
+            "$79.00",
+            "$79.00 / 0.03",
+            "SamCart / Subbly"
+          ],
+          [
+            "PayWhirl Starter ($0 + 3.0%)",
+            "Loop Subscriptions ($99 flat)",
+            "$3,300.00",
+            "$99.00",
+            "$99.00 / 0.03",
+            "Loop Subscriptions"
+          ],
+          [
+            "PayWhirl Starter ($0 + 3.0%)",
+            "PayWhirl Pro ($49 + 2.0%)",
+            "$4,900.00",
+            "$147.00",
+            "$49.00 / 0.01",
+            "PayWhirl Pro"
+          ],
+          [
+            "PayWhirl Starter ($0 + 3.0%)",
+            "Recharge Starter ($149 base*)",
+            "$4,966.67",
+            "$149.00",
+            "$149.00 / 0.03",
+            "Recharge Starter (confirm terms)"
+          ],
+          [
+            "PayWhirl Pro ($49 + 2.0%)",
+            "PayWhirl Business Plus ($149 + 1.0%)",
+            "$10,000.00",
+            "$249.00",
+            "$100.00 / 0.01",
+            "PayWhirl Business Plus"
+          ],
+          [
+            "PayWhirl Business Plus ($149 + 1.0%)",
+            "PayWhirl Ultimate ($249 + 0.5%)",
+            "$20,000.00",
+            "$349.00",
+            "$100.00 / 0.005",
+            "PayWhirl Ultimate"
+          ],
+          [
+            "PayWhirl Business Plus ($149 + 1.0%)",
+            "Recharge Scale ($499 base*)",
+            "$35,000.00",
+            "$499.00",
+            "$350.00 / 0.01",
+            "Recharge Scale (confirm terms)"
+          ],
+          [
+            "PayWhirl Ultimate ($249 + 0.5%)",
+            "Recharge Scale ($499 base*)",
+            "$50,000.00",
+            "$499.00",
+            "$250.00 / 0.005",
+            "Recharge Scale (confirm terms)"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Average Order Value Sensitivity and Full-Stack Checkout Cost",
+      "paragraphs": [
+        "Percentage-only fees hurt high-ticket brands most, whereas per-order fixed fees punish low-AOV consumable brands selling $20 to $35 refills. Both Skio ($499/mo + 1.25% + $0.20/tx) and Stay Ai ($499/mo + 1.0% + $0.19/order) charge a dual variable fee, which makes effective percentage take-rate highly sensitive to AOV. Holding recurring GMV fixed at $100,000/mo, Table 5 shows that dropping AOV from $150 (667 orders) to $25 (4,000 orders) adds $666.67 per month in extra per-transaction charges on Skio ($1,882.33 rising to $2,549.00, shifting effective fee from 1.88% to 2.55%) and adds $633.33 per month on Stay Ai ($1,625.67 rising to $2,259.00, shifting effective fee from 1.63% to 2.26%). Over a full year, a $25-AOV brand pays $8,000 more on Skio than a $150-AOV brand processing the exact same $1.2 million in annual recurring revenue.",
+        "Subscription software never runs in isolation; merchants still pay storefront subscription fees and payment processing fees underneath. Using Shopify Basic's verified published rate ($29/mo annual billing plus 2.9% + $0.30 online card rate) as a clean benchmark at $50 AOV, storefront plus card processing alone consumes $379/mo (3.79%) at $10,000 GMV, $1,779/mo (3.56%) at $50,000 GMV, $3,529/mo (3.53%) at $100,000 GMV, and $8,779/mo (3.51%) at $250,000 GMV. Note that upgrading to Shopify Grow ($89/mo), Advanced ($359/mo), or Plus (from $2,300/mo) changes fixed platform rent and negotiated card processing rates, which must be confirmed directly.",
+        "Layering subscription software onto that Shopify Basic baseline shows total payment-plus-subscription drag. At $10,000/mo GMV ($50 AOV), combining Shopify Basic with Skio annual consumes $1,043.00/mo — 10.43% of recurring revenue — before shipping, packaging, returns, or ad spend. With Stay Ai, combined drag hits $1,016.00/mo (10.16%). Switching to Loop Subscriptions ($99/mo) trims that combined ratio to 4.78% ($478.00/mo). Even at $250,000/mo GMV ($50 AOV, 5,000 orders), Skio annual pushes combined storefront-plus-subscription fees to $13,403.00/mo (5.36%) versus $8,878.00/mo (3.55%) on Loop Subscriptions — a gap of $4,525.00 per month, or $54,300 per year."
+      ],
+      "bullets": [
+        "Per-order fixed fees amplify low-AOV pressure: at $100K/mo GMV, $0.20 per order equals 0.80% of GMV when AOV is $25, versus just 0.13% of GMV when AOV is $150.",
+        "Across all positive volumes at annual billing, Skio's published Core rate exceeds Stay Ai's published Standard rate by exactly 0.25% × GMV + $0.01 × orders ($256.67 to $290.00/mo spread at $100K GMV depending on AOV).",
+        "Always inspect combined take-rate (storefront + card processing + subscription app + returns app) rather than evaluating one app's percent fee independently.",
+        "Higher-tier Shopify plans (Grow $89/mo, Advanced $359/mo, Plus from $2,300/mo) have different processing terms than Basic; confirm actual card rates with Shopify or your processor before modeling net margin."
+      ],
+      "table": {
+        "headers": [
+          "Scenario / Stack Basis",
+          "Monthly GMV & AOV",
+          "Monthly Orders",
+          "Sub App Fee / Mo",
+          "Shopify Basic Baseline*",
+          "Combined Total / Mo",
+          "Combined % of GMV"
+        ],
+        "rows": [
+          [
+            "AOV Check: Skio Annual ($499+1.25%+$0.20)",
+            "$100,000 @ $25 AOV",
+            "4,000",
+            "$2,549.00 (2.55%)",
+            "Sub app only row",
+            "$2,549.00",
+            "2.55% (sub only)"
+          ],
+          [
+            "AOV Check: Stay Ai ($499+1.0%+$0.19)",
+            "$100,000 @ $25 AOV",
+            "4,000",
+            "$2,259.00 (2.26%)",
+            "Sub app only row",
+            "$2,259.00",
+            "2.26% (sub only)"
+          ],
+          [
+            "AOV Check: Skio Annual ($499+1.25%+$0.20)",
+            "$100,000 @ $100 AOV",
+            "1,000",
+            "$1,949.00 (1.95%)",
+            "Sub app only row",
+            "$1,949.00",
+            "1.95% (sub only)"
+          ],
+          [
+            "AOV Check: Stay Ai ($499+1.0%+$0.19)",
+            "$100,000 @ $100 AOV",
+            "1,000",
+            "$1,689.00 (1.69%)",
+            "Sub app only row",
+            "$1,689.00",
+            "1.69% (sub only)"
+          ],
+          [
+            "AOV Check: Skio Annual ($499+1.25%+$0.20)",
+            "$100,000 @ $150 AOV",
+            "667",
+            "$1,882.33 (1.88%)",
+            "Sub app only row",
+            "$1,882.33",
+            "1.88% (sub only)"
+          ],
+          [
+            "AOV Check: Stay Ai ($499+1.0%+$0.19)",
+            "$100,000 @ $150 AOV",
+            "667",
+            "$1,625.67 (1.63%)",
+            "Sub app only row",
+            "$1,625.67",
+            "1.63% (sub only)"
+          ],
+          [
+            "Full Stack: Loop Subscriptions ($99)",
+            "$10,000 @ $50 AOV",
+            "200",
+            "$99.00 (0.99%)",
+            "$379.00",
+            "$478.00",
+            "4.78%"
+          ],
+          [
+            "Full Stack: Skio Annual",
+            "$10,000 @ $50 AOV",
+            "200",
+            "$664.00 (6.64%)",
+            "$379.00",
+            "$1,043.00",
+            "10.43%"
+          ],
+          [
+            "Full Stack: Stay Ai",
+            "$10,000 @ $50 AOV",
+            "200",
+            "$637.00 (6.37%)",
+            "$379.00",
+            "$1,016.00",
+            "10.16%"
+          ],
+          [
+            "Full Stack: Loop Subscriptions ($99)",
+            "$50,000 @ $50 AOV",
+            "1,000",
+            "$99.00 (0.20%)",
+            "$1,779.00",
+            "$1,878.00",
+            "3.76%"
+          ],
+          [
+            "Full Stack: Recharge Scale base*",
+            "$50,000 @ $50 AOV",
+            "1,000",
+            "$499.00 (1.00%)",
+            "$1,779.00",
+            "$2,278.00",
+            "4.56%"
+          ],
+          [
+            "Full Stack: Skio Annual",
+            "$50,000 @ $50 AOV",
+            "1,000",
+            "$1,324.00 (2.65%)",
+            "$1,779.00",
+            "$3,103.00",
+            "6.21%"
+          ],
+          [
+            "Full Stack: Loop Subscriptions ($99)",
+            "$100,000 @ $50 AOV",
+            "2,000",
+            "$99.00 (0.10%)",
+            "$3,529.00",
+            "$3,628.00",
+            "3.63%"
+          ],
+          [
+            "Full Stack: Stay Ai",
+            "$100,000 @ $50 AOV",
+            "2,000",
+            "$1,879.00 (1.88%)",
+            "$3,529.00",
+            "$5,408.00",
+            "5.41%"
+          ],
+          [
+            "Full Stack: Skio Annual",
+            "$100,000 @ $50 AOV",
+            "2,000",
+            "$2,149.00 (2.15%)",
+            "$3,529.00",
+            "$5,678.00",
+            "5.68%"
+          ],
+          [
+            "Full Stack: Loop Subscriptions ($99)",
+            "$250,000 @ $50 AOV",
+            "5,000",
+            "$99.00 (0.04%)",
+            "$8,779.00",
+            "$8,878.00",
+            "3.55%"
+          ],
+          [
+            "Full Stack: Stay Ai",
+            "$250,000 @ $50 AOV",
+            "5,000",
+            "$3,949.00 (1.58%)",
+            "$8,779.00",
+            "$12,728.00",
+            "5.09%"
+          ],
+          [
+            "Full Stack: Skio Annual",
+            "$250,000 @ $50 AOV",
+            "5,000",
+            "$4,624.00 (1.85%)",
+            "$8,779.00",
+            "$13,403.00",
+            "5.36%"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Returns Management Pricing: Flat Monthly Portals vs. Return-Allowance Overages",
+      "paragraphs": [
+        "Reverse-logistics software follows a sharply different cost driver from subscriptions: monthly return requests rather than GMV dollars. Among the 7 verified returns and post-purchase rate cards, 4 dedicated returns portals anchor the primary decision: Rich Returns ($19/mo Standard with 10 returns included and $1.00 per extra return; Professional $39/mo with $0.75 per extra return), ParcelWILL Returns ($99/mo standalone module), Return Prime ($100/mo Growth with 200 monthly returns included and $0.49 to $0.79 per extra return depending on tier), ReturnGO ($147/mo Core; $297/mo Premium), and Loop Returns ($340/mo Returns; Checkout+ free option depends on merchant order and return volume eligibility). Notice that Rich Returns' published summary specifies 10 included returns on Standard ($19/mo) and lists $39/mo with $0.75/extra on Professional without stating whether Professional keeps 10 included returns or raises that allowance; therefore, Table 6 models Standard exactly and flags Professional as confirm-allowance-with-vendor.",
+        "Return-allowance overages create steep seasonal spikes during post-holiday peaks or apparel launch windows. On Rich Returns Standard, a quiet month with 25 returns costs just $34.00/mo, easily beating ParcelWILL Returns ($99/mo), Return Prime ($100/mo), ReturnGO Core ($147/mo), and Loop Returns ($340/mo). Once return volume hits 90 returns/mo, however, Rich Returns Standard hits exactly $99.00/mo ($19 + 80 × $1.00), tying ParcelWILL Returns. At 200 returns/mo, Rich Returns Standard climbs to $209.00/mo — more than double Return Prime's $100.00/mo (which covers up to 200 returns inside its base). At 500 returns/mo, Rich Returns Standard reaches $509.00/mo, exceeding even Loop Returns ($340/mo) by $169.00/mo. At 1,000 returns/mo, Rich Returns Standard hits $1,009.00/mo — nearly triple Loop Returns.",
+        "Return Prime illustrates why inspecting both endpoints of a published overage band matters. At $0.49 per extra return, Return Prime remains cheaper than ReturnGO Core ($147/mo) up to 295 returns/mo, cheaper than ReturnGO Premium ($297/mo) up to 602 returns/mo, and cheaper than Loop Returns ($340/mo) up to 689 returns/mo. At the $0.79 per extra return upper end, however, those exact crossover ceilings compress sharply: 259 returns/mo versus ReturnGO Core, 449 returns/mo versus ReturnGO Premium, and 503 returns/mo versus Loop Returns. A merchant receiving 700 returns/mo pays $345.00/mo at $0.49 overage versus $495.00/mo at $0.79 overage — a $150/mo ($1,800/yr) swing determined entirely by the overage rate assigned to the tier."
+      ],
+      "bullets": [
+        "Table 6 treats ParcelWILL Returns ($99/mo), ReturnGO Core ($147/mo), ReturnGO Premium ($297/mo), and Loop Returns ($340/mo) at their verified published flat entry bases; verify whether higher volume caps apply in vendor contracts.",
+        "Rich Returns Professional ($39/mo, $0.75/extra): if confirmed to include 10 returns like Standard, it ties Standard at 90 returns/mo ($99.00) and saves $0.25 per extra return above 90; confirm its exact included count before modeling.",
+        "Seasonal stress test: if normal volume averages 80 returns/mo but December jumps to 300 returns/mo, a Rich Returns Standard merchant faces a sudden $309.00 invoice ($220 jump in one month).",
+        "Loop Returns' Checkout+ option can offset base software cost for eligible merchants depending on order and return volume — always request written eligibility criteria before excluding $340/mo from budgets."
+      ],
+      "table": {
+        "headers": [
+          "Monthly Returns",
+          "Rich Returns Std ($19 + $1.00 >10)",
+          "ParcelWILL Returns ($99 base)",
+          "Return Prime ($100 + $0.49 >200)",
+          "Return Prime ($100 + $0.79 >200)",
+          "ReturnGO Core ($147 base)",
+          "ReturnGO Premium ($297 base)",
+          "Loop Returns ($340 base*)"
+        ],
+        "rows": [
+          ["10", "$19.00", "$99.00", "$100.00", "$100.00", "$147.00", "$297.00", "$340.00"],
+          ["25", "$34.00", "$99.00", "$100.00", "$100.00", "$147.00", "$297.00", "$340.00"],
+          ["50", "$59.00", "$99.00", "$100.00", "$100.00", "$147.00", "$297.00", "$340.00"],
+          ["75", "$84.00", "$99.00", "$100.00", "$100.00", "$147.00", "$297.00", "$340.00"],
+          ["90", "$99.00", "$99.00", "$100.00", "$100.00", "$147.00", "$297.00", "$340.00"],
+          ["91", "$100.00", "$99.00", "$100.00", "$100.00", "$147.00", "$297.00", "$340.00"],
+          ["100", "$109.00", "$99.00", "$100.00", "$100.00", "$147.00", "$297.00", "$340.00"],
+          ["150", "$159.00", "$99.00", "$100.00", "$100.00", "$147.00", "$297.00", "$340.00"],
+          ["200", "$209.00", "$99.00", "$100.00", "$100.00", "$147.00", "$297.00", "$340.00"],
+          ["250", "$259.00", "$99.00", "$124.50", "$139.50", "$147.00", "$297.00", "$340.00"],
+          ["300", "$309.00", "$99.00", "$149.00", "$179.00", "$147.00", "$297.00", "$340.00"],
+          ["400", "$409.00", "$99.00", "$198.00", "$258.00", "$147.00", "$297.00", "$340.00"],
+          ["500", "$509.00", "$99.00", "$247.00", "$337.00", "$147.00", "$297.00", "$340.00"],
+          ["690", "$699.00", "$99.00", "$340.10", "$487.10", "$147.00", "$297.00", "$340.00"],
+          ["700", "$709.00", "$99.00", "$345.00", "$495.00", "$147.00", "$297.00", "$340.00"],
+          ["1,000", "$1,009.00", "$99.00", "$492.00", "$732.00", "$147.00", "$297.00", "$340.00"]
+        ]
+      }
+    },
+    {
+      "heading": "Exact Returns Break-Even Thresholds, Tracking Tools, and Redo Per-Order Math",
+      "paragraphs": [
+        "To turn Table 6 into repeatable procurement rules, Table 7 lists every exact return-volume crossover point alongside Redo's order-volume crossover points. Notice the crucial unit difference: Rich Returns and Return Prime bill per return request, whereas Redo bills per total store order ($0.40/order checkout optimization, optional $0.06/order one-click upsell, SMS from $0.002/send). Because a store typically generates many more orders than returns, Redo's bill grows linearly with total order volume regardless of whether your return rate is 2% or 15%.",
+        "Redo is attractive for low-order stores testing checkout optimization with zero monthly commitment: at 50 orders/mo it costs $20.00/mo ($23.00 with one-click upsell), and at 100 orders/mo it costs $40.00/mo ($46.00 with upsell). Yet it reaches ParcelWILL Tracking ($35/mo) at just 88 orders/mo, ParcelWILL Returns ($99/mo) at 248 orders/mo, Return Prime's base ($100/mo) at 250 orders/mo, ReturnGO Core ($147/mo) at 368 orders/mo, ReturnGO Premium ($297/mo) at 743 orders/mo, and Loop Returns ($340/mo) at exactly 850 orders/mo — or 739 orders/mo when adding the $0.06/order upsell. At 5,000 monthly orders, Redo's $0.40/order checkout optimization reaches $2,000.00/mo ($24,000/yr), plus $300.00/mo if enabling the $0.06 upsell. Meanwhile, 10,000 SMS sends at $0.002/send cost $20.00, and 50,000 sends cost $100.00.",
+        "For shipment tracking and modular post-purchase bundles, 17TRACK and ParcelWILL occupy distinct budget brackets. 17TRACK gives stores up to 50 tracked shipments per month at $0, then starts paid plans at $9/mo billed yearly ($108/yr). ParcelWILL prices post-purchase tools modularly: Tracking $35/mo ($420/yr), Reviews $49/mo ($588/yr), SEO $59/mo ($708/yr), Returns $99/mo ($1,188/yr), and Loyalty $99/mo ($1,188/yr). Pairing ParcelWILL Tracking + Returns equals $134/mo ($1,608/yr) — still $13/mo under ReturnGO Core ($147/mo) — while enabling all 5 ParcelWILL modules totals exactly $341/mo ($4,092/yr), just $1/mo above Loop Returns' standalone $340/mo entry price."
+      ],
+      "bullets": [
+        "ParcelWILL module arithmetic: Tracking ($35) + Returns ($99) = $134/mo; adding Reviews ($49) = $183/mo; adding Loyalty ($99) + SEO ($59) = $341/mo full suite.",
+        "17TRACK vs. ParcelWILL Tracking spread: $9/mo ($108/yr) vs. $35/mo ($420/yr) equals a $26/mo ($312/yr) difference; verify included monthly shipment caps before deciding.",
+        "SMS cost benchmark: Redo's published floor of $0.002/send scales linearly ($20 per 10,000 sends, $100 per 50,000 sends); carrier pass-through or destination surcharges should be confirmed directly.",
+        "All break-even figures below use strict integer rounding direction explained in the note column so operators know the exact month to switch."
+      ],
+      "table": {
+        "headers": [
+          "Metered Plan (A)",
+          "Comparison Plan (B)",
+          "Driver Unit",
+          "Exact Mathematical Tie",
+          "Plan B Wins Starting At",
+          "Monthly Cost at Tie"
+        ],
+        "rows": [
+          ["Rich Returns Std ($19+$1.00 >10)", "ParcelWILL Returns ($99)", "Returns / mo", "90.00 returns", "91 returns/mo", "$99.00"],
+          ["Rich Returns Std ($19+$1.00 >10)", "Return Prime ($100, <=200 incl)", "Returns / mo", "91.00 returns", "92 returns/mo", "$100.00"],
+          ["Rich Returns Std ($19+$1.00 >10)", "ReturnGO Core ($147)", "Returns / mo", "138.00 returns", "139 returns/mo", "$147.00"],
+          ["Return Prime ($100+$0.79 >200)", "ReturnGO Core ($147)", "Returns / mo", "259.49 returns", "260 returns/mo", "$147.00"],
+          ["Rich Returns Std ($19+$1.00 >10)", "ReturnGO Premium ($297)", "Returns / mo", "288.00 returns", "289 returns/mo", "$297.00"],
+          ["Return Prime ($100+$0.49 >200)", "ReturnGO Core ($147)", "Returns / mo", "295.92 returns", "296 returns/mo", "$147.00"],
+          ["Rich Returns Std ($19+$1.00 >10)", "Loop Returns ($340)", "Returns / mo", "331.00 returns", "332 returns/mo", "$340.00"],
+          ["Return Prime ($100+$0.79 >200)", "ReturnGO Premium ($297)", "Returns / mo", "449.37 returns", "450 returns/mo", "$297.00"],
+          ["Return Prime ($100+$0.79 >200)", "Loop Returns ($340)", "Returns / mo", "503.80 returns", "504 returns/mo", "$340.00"],
+          ["Return Prime ($100+$0.49 >200)", "ReturnGO Premium ($297)", "Returns / mo", "602.04 returns", "603 returns/mo", "$297.00"],
+          ["Return Prime ($100+$0.49 >200)", "Loop Returns ($340)", "Returns / mo", "689.80 returns", "690 returns/mo", "$340.00"],
+          ["Redo ($0.40/order)", "ParcelWILL Tracking ($35)", "Orders / mo", "87.50 orders", "88 orders/mo", "$35.00"],
+          ["Redo ($0.40/order)", "ParcelWILL Returns ($99)", "Orders / mo", "247.50 orders", "248 orders/mo", "$99.00"],
+          ["Redo ($0.40/order)", "Return Prime base ($100)", "Orders / mo", "250.00 orders", "251 orders/mo", "$100.00"],
+          ["Redo ($0.40/order)", "ReturnGO Core ($147)", "Orders / mo", "367.50 orders", "368 orders/mo", "$147.00"],
+          ["Redo ($0.46/order w/ upsell)", "Loop Returns ($340)", "Orders / mo", "739.13 orders", "740 orders/mo", "$340.00"],
+          ["Redo ($0.40/order)", "ReturnGO Premium ($297)", "Orders / mo", "742.50 orders", "743 orders/mo", "$297.00"],
+          ["Redo ($0.40/order)", "Loop Returns ($340)", "Orders / mo", "850.00 orders", "851 orders/mo", "$340.00"]
+        ]
+      }
+    },
+    {
+      "heading": "Combined Post-Purchase and Subscription Stack Budgeting Across 6 Merchant Archetypes",
+      "paragraphs": [
+        "Most ecommerce budgets fail because teams approve one subscription tool and one returns tool separately without adding up combined annualized software spend. Table 8 constructs 6 realistic recurring-brand archetypes using exclusively verified 2026-12-25 USD rate cards — showing side-by-side how pricing-model choices shift annual add-on spend from $228/yr at launch up to $59,568/yr at $250,000/mo recurring GMV. None of these figures include core storefront fees (such as Shopify Basic's $29/mo + 2.9% + $0.30) or shipping labels; they isolate strictly the subscription plus post-purchase software layer.",
+        "Look closely at the mid-market and high-volume comparisons. At $100,000/mo recurring GMV, 2,000 orders, and 250 returns/mo, pairing Skio annual ($2,149) with Loop Returns ($340) totals $2,489.00/mo ($29,868.00/yr). Switching to Stay Ai ($1,879) plus Return Prime at $0.49 overage ($124.50) trims annual spend by $5,826.00 to $24,042.00/yr. Meanwhile, Recharge Scale base ($499) plus ReturnGO Premium ($297) sits at $796.00/mo ($9,552.00/yr) — illustrating why confirming Recharge's exact per-order contract terms is critical before picking between flat and percentage vendors.",
+        "At $250,000/mo recurring GMV, 5,000 orders, and 500 returns/mo, the annual spread balloons dramatically. Skio annual ($4,624) plus Loop Returns ($340) runs $4,964.00/mo ($59,568.00/yr), whereas Stay Ai ($3,949) plus Return Prime at $0.49 overage ($247) runs $4,196.00/mo ($50,352.00/yr), and flat-rate Loop Subscriptions ($99) plus the entire 5-module ParcelWILL suite ($341) totals just $440.00/mo ($5,280.00/yr). Features, exchange recovery, subscriber retention, and integrations must justify any $45,000 to $54,000 annual software premium through measurable margin gains — never by inertia."
+      ],
+      "bullets": [
+        "Archetype 1 (Bootstrapped Launch): <=50 active subscribers, <=50 tracked shipments, <=10 returns/mo — $19.00/mo ($228.00/yr) using Seal Free ($0) + 17TRACK Free ($0) + Rich Returns Standard ($19).",
+        "Archetype 2 (Early Niche Box): $2,000 GMV, 40 orders, 150 tracked shipments, 20 returns/mo — $62.99/mo ($755.88/yr) using Cratejoy Marketplace annual ($24.99) + 17TRACK Starter ($9) + Rich Returns Std ($29).",
+        "Archetype 3 (Growing Brand): $10,000 GMV, 200 orders, 40 returns/mo — Loop Subscriptions ($99) + ParcelWILL Tracking ($35) + Rich Returns Std ($49) = $183.00/mo ($2,196.00/yr), saving $1,992.00/yr versus PayWhirl Starter ($300) + Rich Returns Std ($49).",
+        "Procurement action: model every candidate in ShopMerganser's Pro Excel workbook ($12 one-time, 5 sheets: Inputs, Model, Categories, OpenSource, Catalog) using your actual 12-month order count, AOV, and peak December return volume."
+      ],
+      "table": {
+        "headers": [
+          "Merchant Archetype",
+          "Illustrative Stack Combination",
+          "Subscription Cost / Mo",
+          "Returns / Post-Purchase / Mo",
+          "Combined / Mo",
+          "Combined / Yr"
+        ],
+        "rows": [
+          [
+            "1. Bootstrapped (<=50 subs, <=10 ret)",
+            "Seal Free + 17TRACK Free + Rich Returns Std",
+            "$0.00",
+            "$19.00",
+            "$19.00",
+            "$228.00"
+          ],
+          [
+            "2. Early Box ($2K GMV, 20 ret)",
+            "Cratejoy Mkt Ann + 17TRACK Starter + Rich Returns Std",
+            "$24.99",
+            "$38.00",
+            "$62.99",
+            "$755.88"
+          ],
+          [
+            "3A. Growing ($10K GMV, 40 ret)",
+            "Loop Sub + ParcelWILL Tracking + Rich Returns Std",
+            "$99.00",
+            "$84.00",
+            "$183.00",
+            "$2,196.00"
+          ],
+          [
+            "3B. Growing Alt ($10K GMV, 40 ret)",
+            "PayWhirl Starter (3.0%) + Rich Returns Std",
+            "$300.00",
+            "$49.00",
+            "$349.00",
+            "$4,188.00"
+          ],
+          [
+            "4A. Scaling ($50K GMV, 100 ret)",
+            "Loop Sub + ReturnGO Core",
+            "$99.00",
+            "$147.00",
+            "$246.00",
+            "$2,952.00"
+          ],
+          [
+            "4B. Scaling Alt ($50K GMV, 100 ret)",
+            "Recharge Starter base* + ParcelWILL Track+Ret",
+            "$149.00",
+            "$134.00",
+            "$283.00",
+            "$3,396.00"
+          ],
+          [
+            "5A. Mid-Market ($100K, 250 ret)",
+            "Recharge Scale base* + ReturnGO Premium",
+            "$499.00",
+            "$297.00",
+            "$796.00",
+            "$9,552.00"
+          ],
+          [
+            "5B. Mid-Market ($100K, 250 ret)",
+            "Stay Ai + Return Prime ($0.49 overage)",
+            "$1,879.00",
+            "$124.50",
+            "$2,003.50",
+            "$24,042.00"
+          ],
+          [
+            "5C. Mid-Market ($100K, 250 ret)",
+            "Skio Annual + Loop Returns",
+            "$2,149.00",
+            "$340.00",
+            "$2,489.00",
+            "$29,868.00"
+          ],
+          [
+            "6A. High-Volume ($250K, 500 ret)",
+            "Loop Sub + ParcelWILL All 5 Modules",
+            "$99.00",
+            "$341.00",
+            "$440.00",
+            "$5,280.00"
+          ],
+          [
+            "6B. High-Volume ($250K, 500 ret)",
+            "Stay Ai + Return Prime ($0.49 overage)",
+            "$3,949.00",
+            "$247.00",
+            "$4,196.00",
+            "$50,352.00"
+          ],
+          [
+            "6C. High-Volume ($250K, 500 ret)",
+            "Skio Annual + Loop Returns",
+            "$4,624.00",
+            "$340.00",
+            "$4,964.00",
+            "$59,568.00"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "Procurement Checklist: Contract Terms and Billing Traps to Confirm Before Signing",
+      "paragraphs": [
+        "Published rate cards provide an essential benchmark, yet binding SaaS order forms regularly carry clauses that change effective annual cost. Before signing an annual subscription or returns contract, verify every variable component below in writing with the vendor's account or billing team. Equally important: remember that this guide is an informational software pricing reference only. Software pricing pages never constitute PCI-DSS compliance certification, sales-tax nexus legal advice, or merchant underwriting approval for high-risk subscription products.",
+        "Pay special attention to three common blind spots uncovered during this 2026-12-25 audit. First, separate storefront processing fees (for example, Shopify Basic's 2.9% + $0.30 card fee) from subscription-app transaction fees (such as Skio's 1.25% + $0.20 or Stay Ai's 1.0% + $0.19) — both apply to every recurring order unless negotiated otherwise. Second, verify whether annual billing discounts lock you into minimum monthly commitments or non-refundable overage packs if order volume drops. Third, confirm peak-season burst rules for returns apps so one high-return holiday month does not automatically upgrade your plan into a higher permanent annual tier.",
+        "SaaS vendors who update public USD pricing, migration terms, or included allowance counts can submit a verified update through ShopMerganser's featured listing program ($29 one-time, 48-hour review, verified badge, and dofollow link). Finance teams running multi-scenario comparisons across all 168 platforms can use the ShopMerganser Pro Excel workbook ($12 one-time, covering Inputs, Model, Categories, OpenSource, and Catalog sheets)."
+      ],
+      "bullets": [
+        "Recharge: confirm in writing whether Starter ($149/mo) or Scale ($499/mo) includes any per-order processing fee or revenue cap for your payment gateway.",
+        "Skio & Stay Ai: confirm whether percentage fees apply to gross order value (including shipping and tax) or net product subtotal, plus verify Skio annual ($499/mo) vs. monthly ($599/mo) cancellation terms.",
+        "Loop Returns: verify exact order-volume and return-volume thresholds required for Checkout+ fee offset eligibility before budgeting $0/mo instead of $340/mo.",
+        "Return Prime: confirm the exact per-return overage rate ($0.49 vs. $0.79) attached to your contract tier above 200 monthly returns, and whether unused returns roll over.",
+        "Rich Returns: confirm the exact included return allowance on Professional ($39/mo, $0.75/extra return) and verify whether exchanges, store-credit claims, and rejected requests count toward the cap.",
+        "Seal Subscriptions & Subi: track active subscriber count (Seal: 50 / 500 / 2,000) versus cumulative dollar sales (Subi: $50 free ceiling) so checkout never pauses unexpectedly.",
+        "Redo & SMS add-ons: confirm which orders trigger the $0.40 checkout optimization fee and $0.06 one-click upsell fee, plus verify carrier/regional SMS surcharges above the $0.002/send base.",
+        "17TRACK & ParcelWILL: confirm monthly tracked-shipment caps, multi-store licensing rules, and whether bundling Tracking + Returns unlocks discounted pricing vs. $35 + $99 = $134/mo."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which subscription apps in this 2026 audit charge $0 monthly base fees?",
+      "a": "Three verified subscription platforms offer a $0/mo entry tier with distinct limits: PayWhirl Starter charges $0/mo plus 3.0% per transaction; Seal Subscriptions Free charges $0/mo with 0% transaction fees up to 50 active subscriptions; and Subi Free charges $0/mo up to $50 in cumulative total subscription sales. Above those limits, PayWhirl scales via percentage tiers while Seal and Subi step up to flat monthly tiers."
+    },
+    {
+      "q": "At what monthly recurring GMV is Loop Subscriptions cheaper than PayWhirl?",
+      "a": "Loop Subscriptions Growth ($99/mo flat, $0 per-order fee) beats PayWhirl Starter ($0 + 3.0%) above $3,300.00/mo in recurring GMV, and beats PayWhirl Pro ($49 + 2.0%) above $2,500.00/mo in recurring GMV. At $10,000/mo recurring GMV, Loop Subscriptions saves $150.00/mo ($1,800.00/yr) compared to PayWhirl Pro or Business Plus ($249/mo)."
+    },
+    {
+      "q": "How does Skio pricing compare directly against Stay Ai on published list rates?",
+      "a": "On annual billing, both vendors publish a $499/mo base fee. Skio adds 1.25% + $0.20 per subscription transaction, whereas Stay Ai adds 1.0% + $0.19 per subscription order. At every positive revenue level, Skio's published formula exceeds Stay Ai's by 0.25% of GMV plus $0.01 per order — equal to $270.00/mo ($3,240.00/yr) at $100,000 GMV and $50 AOV. On monthly billing, Skio's base rises to $599/mo, adding another $100/mo ($1,200/yr)."
+    },
+    {
+      "q": "Does Recharge charge percentage or per-order fees above $149/mo or $499/mo?",
+      "a": "ShopMerganser's verified 2026-12-25 rate card records Starter at $149/mo and Scale at $499/mo for subscription management with no inline percentage listed, and explicitly flags buyers to confirm per-order processing terms directly with Recharge. Do not finalize a multi-year budget assuming $0 variable fees until confirmed in your signed order form."
+    },
+    {
+      "q": "How sensitive are Skio and Stay Ai fees to average order value (AOV)?",
+      "a": "Very sensitive because both include fixed per-order fees ($0.20 on Skio; $0.19 on Stay Ai). Holding recurring GMV constant at $100,000/mo, dropping AOV from $150 (667 orders) to $25 (4,000 orders) raises Skio annual from $1,882.33/mo (1.88%) to $2,549.00/mo (2.55%) — a $666.67/mo jump — and raises Stay Ai from $1,625.67/mo (1.63%) to $2,259.00/mo (2.26%)."
+    },
+    {
+      "q": "When should a store upgrade off Rich Returns Standard ($19/mo)?",
+      "a": "Rich Returns Standard includes 10 returns/mo and bills $1.00 per extra return. At exactly 90 returns/mo it hits $99.00/mo, tying ParcelWILL Returns ($99/mo). At 91 returns/mo it hits $100.00/mo, tying Return Prime's Growth base ($100/mo, covering up to 200 returns). It passes ReturnGO Core ($147/mo) after 138 returns/mo and Loop Returns ($340/mo) after 331 returns/mo."
+    },
+    {
+      "q": "How much difference does Return Prime's $0.49 vs. $0.79 overage rate make?",
+      "a": "Both rates apply only after the 200 included monthly returns on the $100/mo Growth plan. At 500 returns/mo (300 extras), $0.49 costs $247.00/mo while $0.79 costs $337.00/mo — a $90/mo difference. At 1,000 returns/mo (800 extras), the spread reaches $240/mo ($492.00 vs. $732.00). The $0.49 rate crosses Loop Returns ($340) at 690 returns/mo, whereas $0.79 crosses Loop at 504 returns/mo."
+    },
+    {
+      "q": "Is Loop Returns really free with Checkout+?",
+      "a": "Loop Returns publishes a base Returns plan starting at $340/mo and notes that its Checkout+ free option depends on merchant order and return volume eligibility. Stores below eligibility thresholds — or those preferring not to run shopper-funded checkout coverage — must budget the $340/mo base rate and confirm contract terms in writing."
+    },
+    {
+      "q": "Why can Redo cost more than flat returns software for high-order brands?",
+      "a": "Redo charges $0/mo base plus $0.40 per order for checkout optimization (plus $0.06/order for one-click upsells and SMS from $0.002/send), scaling with total store orders rather than return requests. It is cheaper than ParcelWILL Returns ($99) below 248 orders/mo, cheaper than ReturnGO Core ($147) below 368 orders/mo, and cheaper than Loop Returns ($340) below 850 orders/mo (or 739 orders/mo with the $0.06 upsell). At 5,000 orders/mo, $0.40/order equals $2,000/mo."
+    },
+    {
+      "q": "How do 17TRACK and ParcelWILL compare for post-purchase shipment tracking?",
+      "a": "17TRACK offers a free tier up to 50 tracked shipments per month and starts paid shipment plans at $9/mo billed yearly ($108/yr). ParcelWILL prices its Tracking module at $35/mo ($420/yr), with optional modular add-ons for Reviews ($49/mo), SEO ($59/mo), Returns ($99/mo), and Loyalty ($99/mo). Enabling all 5 ParcelWILL modules equals $341/mo ($4,092/yr)."
+    }
+  ],
+  "sources": [
+    { "label": "Recharge Official Pricing", "url": "https://getrecharge.com/pricing/" },
+    { "label": "Skio Official Pricing", "url": "https://skio.com/pricing/" },
+    { "label": "Stay Ai Official Pricing", "url": "https://stay.ai/pricing/" },
+    { "label": "Loop Subscriptions Official Pricing", "url": "https://www.loopwork.co/pricing" },
+    { "label": "SamCart Official Pricing", "url": "https://www.samcart.com/pricing" },
+    { "label": "PayWhirl Official Pricing", "url": "https://paywhirl.com/pricing" },
+    { "label": "Cratejoy Official Pricing", "url": "https://sell.cratejoy.com/pricing" },
+    { "label": "Seal Subscriptions Official Pricing", "url": "https://www.sealsubscriptions.com/pricing" },
+    { "label": "Subbly Official Pricing", "url": "https://www.subbly.co/pricing" },
+    { "label": "Subi Official Pricing", "url": "https://www.subi.co/pricing" },
+    { "label": "Loop Returns Official Pricing", "url": "https://www.loopreturns.com/pricing/" },
+    { "label": "ReturnGO Official Pricing", "url": "https://returngo.ai/pricing/" },
+    { "label": "Redo Official Pricing", "url": "https://www.getredo.com/pricing" },
+    { "label": "Rich Returns Official Pricing", "url": "https://www.richreturns.io/pricing" },
+    { "label": "ParcelWILL (ParcelPanel) Official Pricing", "url": "https://www.parcelpanel.com/pricing" },
+    { "label": "17TRACK Official Pricing", "url": "https://www.17track.net/en/pricing" },
+    { "label": "Return Prime Official Pricing", "url": "https://www.returnprime.com/pricing" },
+    { "label": "Shopify Official Pricing (Stack Baseline)", "url": "https://www.shopify.com/pricing" }
+  ]
+}
